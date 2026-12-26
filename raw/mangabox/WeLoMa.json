@@ -1,0 +1,214 @@
+{
+  "manh_ConfigName": "WeLoMa",
+  "manh_LanuageType": "1",
+  "manh_ConfigUrl": "https://weloma.art",
+  "manh_ConfigId": "457",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=action&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adult",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=adult&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=adventure&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=comedy&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=drama&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=ecchi&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=fantasy&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Gender Bender",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=gender-bender&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=harem&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Historical",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=historical&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=horror&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Martial Art",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=martial-art&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mature",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=mature&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mecha",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=mecha&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=mystery&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Psychological",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=psychological&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Romance",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=romance&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "School Life",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=school-life&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sci-fi",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=sci-fi&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Seinen",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=seinen&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shoujo",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=shoujo&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shounen",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=shounen&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sports",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=sports&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Supernatural",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=supernatural&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Tragedy",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=tragedy&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Yuri",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=yuri&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Josei",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=josei&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Smut",
+        "manh_ItemUrl": "https://weloma.art/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=smut&ungenre=&magazine=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://weloma.art@",
+    "manh_ImgPreUrl": "http@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='history']/div",
+      "manh_ParName": "div[2]/a",
+      "manh_ParIntro": "div/div/div/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/div/@style&http(.*?)'#1",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://weloma.art/manga-list.html?name=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://weloma.art@",
+    "manh_ImgPreUrl": "http@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='history']/div",
+      "manh_ParName": "div[2]/a",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div/div/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/div/@style&http(.*?)'#1",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://weloma.art@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='list-chapters at-series']/a",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//meta[@name='description']/@content",
+      "manh_ParChapterName": "li/div",
+      "manh_ParChpaterUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
+      "Cookie": "_ga=GA1.1.1836343392.1756775619; history=%7B%222316%22%3A%22214138%22%7D; dsq__u=3ba6jm22j0p1uk; dsq__s=3ba6jm22j0p1uk; _lc2_fpi=cb4f696253b5--01k454w0hrhrvvwq9c6wd05t3v; _li_ss=CgA; SITE_TOTAL_ID=28b0db94cfc08908a4e7ee77450cdeeb; X_CACHE_KEY=5d1ad6bd459f0b73b8016b5734983437; PHPSESSID=ui65665tfrfh65g9m03iouipun; _ga_F25E2V6K17=GS2.1.s1761292347$o5$g1$t1761292365$j42$l0$h0; smartlink_shown=1"
+    },
+    "manh_ParserType": "get",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://weloma.art/",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParBase64": "1",
+      "manh_ParList": "//img[@class='chapter-img lazyload']",
+      "manh_ParImg": "./@data-img",
+      "manh_ParFifterArr": [
+        "weloma.art"
+      ]
+    }
+  }
+}

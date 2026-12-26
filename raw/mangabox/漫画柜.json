@@ -1,0 +1,335 @@
+{
+  "manh_ConfigName": "漫画柜",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "301",
+  "manh_ConfigUrl": "https://m.manhua111.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "连载",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/lianzai/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "完结",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/wanjie/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日本",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/japan/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "港台",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/hongkong/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其它",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/other/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/europe/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "内地",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/china/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩国",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/korea/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/rexue/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/maoxian/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/mohuan/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/shengui/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/gaoxiao/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/mengxi/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/aiqing/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/kehuan/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/mofa/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/gedou/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/wuxia/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机战",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/jizhan/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/zhanzheng/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/jingji/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "体育",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/tiyu/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/xiaoyuan/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/shenghuo/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/lizhi/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/lishi/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "伪娘",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/weiniang/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宅男",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/zhainan/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "腐女",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/funv/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/danmei/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/baihe/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/hougong/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/zhiyu/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美食",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/meishi/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/tuili/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/xuanyi/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/kongbu/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "四格",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/sige/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/zhichang/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/zhentan/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "社会",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/shehui/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "音乐",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/yinyue/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "舞蹈",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/wudao/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "杂志",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/zazhi/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "黑道",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/heidao/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少女",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/shaonv/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/shaonian/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青年",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/qingnian/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "儿童",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/ertong/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "通用",
+        "manh_ItemUrl": "https://m.manhuagui.com/list/tongyong/?page=@&catid=0&ajax=1&order=",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://m.manhuagui.com@",
+    "manh_ImgPreUrl": "https:@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//li",
+      "manh_ParName": "a/h3",
+      "manh_ParIntro": "a/dl[3]/dd",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://m.manhuagui.com/s/@.html",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://m.manhuagui.com@",
+    "manh_ImgPreUrl": "https:@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='detail']/li",
+      "manh_ParName": "a/h3",
+      "manh_ParUpdateState": "a/dl/dd",
+      "manh_ParIntro": "a/dl[3]/dd",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.manhuagui.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapterList']/ul/li",
+      "manh_ParAuthor": "//div[@class='cont-list']/dl[3]/dd/a",
+      "manh_ParUpdate": "//div[@class='cont-list']/dl[2]/dd",
+      "manh_ParIntro": "//div[@id='bookIntro']/p",
+      "manh_ParChapterName": "a/b",
+      "manh_ParChpaterUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "web",
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+      "Referer": "https://www.manhuagui.com/"
+    },
+    "manh_ReferType": 1,
+    "manh_ReferUrl": "https://www.manhuagui.com/",
+    "manh_ImgReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36",
+      "Referer": "https://www.manhuagui.com/"
+    },
+    "manh_ContentParser": {
+      "manh_ParWebIsFin": 1,
+      "manh_WebUserAgent": 1,
+      "manh_ParList": "document.location.href",
+      "manh_ParImg": "(() => {\n  // Manhuagui embeds the chapter manifest in an inline packed script.\n  function chapterData(script) {\n    const call = /\\.imgData\\s*\\(\\s*(\\{[\\s\\S]*?\\})\\s*\\)\\s*\\.preInit\\s*\\(/.exec(script);\n    return call && JSON.parse(call[1]);\n  }\n\n  function expandDictionary(input) {\n    const alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';\n    let cursor = 0;\n    function read(bits) {\n      let value = 0;\n      for (let i = 0; i < bits; i++, cursor++) {\n        const digit = alphabet.indexOf(input.charAt(Math.floor(cursor / 6)));\n        if (cursor >= input.length * 6 || digit < 0) throw Error('Incomplete chapter dictionary');\n        value |= ((digit >> (5 - cursor % 6)) & 1) << i;\n      }\n      return value;\n    }\n    function literal(tag) { return String.fromCharCode(read(tag === 0 ? 8 : 16)); }\n    const first = read(2);\n    if (first > 1) return '';\n    let previous = literal(first);\n    const dictionary = [null, null, null, previous], output = [previous];\n    let width = 3, remaining = 4, length = previous.length;\n    function consume() { if (--remaining === 0) { remaining = 2 ** width; width++; } }\n    while (length < 2097152) {\n      let code = read(width);\n      if (code === 2) return output.join('');\n      if (code < 2) { code = dictionary.push(literal(code)) - 1; consume(); }\n      const entry = code === dictionary.length ? previous + previous[0] : dictionary[code];\n      if (!entry) throw Error('Invalid chapter dictionary');\n      output.push(entry);\n      length += entry.length;\n      dictionary.push(previous + entry[0]);\n      consume();\n      previous = entry;\n    }\n    throw Error('Chapter dictionary too large');\n  }\n\n  function unpack(script) {\n    const args = /\\}\\s*\\(\\s*'((?:\\\\.|[^'\\\\])*)'\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*'([^']+)'/.exec(script);\n    if (!args) return '';\n    const radix = Number(args[2]), count = Number(args[3]);\n    if (radix < 2 || radix > 62) return '';\n    const words = (args[4].includes('|') ? args[4] : expandDictionary(args[4])).split('|');\n    const digits = '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';\n    const payload = args[1].replace(/\\\\(['\\\\])/g, '$1');\n    return payload.replace(/\\b[0-9a-zA-Z]+\\b/g, token => {\n      if (token.length > 1 && token[0] === '0') return token;\n      let index = 0;\n      for (const ch of token) {\n        const digit = digits.indexOf(ch);\n        if (digit >= radix) return token;\n        index = index * radix + digit;\n        if (index >= count) return token;\n      }\n      return words[index] || token;\n    });\n  }\n\n  for (const tag of document.scripts) {\n    const script = tag.textContent;\n    if (!script) continue;\n    try {\n      const info = chapterData(unpack(script)) || chapterData(script);\n      if (!info || typeof info.path !== 'string' || !Array.isArray(info.files) || !info.files.length) continue;\n      if (!info.files.every(name => typeof name === 'string' && name.length > 0)) continue;\n      const root = 'https://i.hamreus.com/' + info.path.replace(/^\\/+|\\/+$/g, '');\n      return info.files.map(name => new URL(root.replace(/\\/$/, '') + '/' + name.replace(/^\\/+/, '')).href);\n    } catch (_) { /* Try the next inline script. */ }\n  }\n  return [];\n})()",
+      "manh_ParFifterArr": [
+        "manhuagui.com"
+      ]
+    }
+  }
+}

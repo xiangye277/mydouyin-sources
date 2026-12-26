@@ -1,0 +1,105 @@
+{
+  "manh_ConfigName": "艾米免费漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "224",
+  "manh_ConfigUrl": "https://www.aymry.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.aymry.com/lists/9/全部/3/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.aymry.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_UrlParseType": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_Params": {},
+    "manh_NodeArr": [],
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='J_comicList']/li",
+      "manh_ParName": "div/h3/a",
+      "manh_ParAuthor": "div/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "div/h3/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.aymry.com/api/front/index/search",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.aymry.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsPost": "1",
+    "manh_RequestIsGet": "0",
+    "manh_RequestIsHtml": "0",
+    "manh_SearchWordParseType": "1",
+    "searchWordOriginalIsYes": "1",
+    "manh_Params": {
+      "key": "@"
+    },
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "name",
+      "manh_ParAuthor": "author",
+      "manh_ParUpdateState": "lastchapter",
+      "manh_ParIntro": "intro",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover",
+      "manh_ParDetailUrl": "info_url"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.aymry.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ol[@id='j_chapter_list']/li",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//span[@class='desc-content']",
+      "manh_ParChapterName": "a/p",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.aymry.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='swiper-slide']/div/ul/li",
+      "manh_ParName": "div/div[2]/h3/a",
+      "manh_ParAuthor": "div/div/a/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/img/@data-src",
+      "manh_ParDetailUrl": "div/div[2]/h3/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "0",
+    "manh_ReferUrl": "https://www.aymry.com/",
+    "manh_NextPreUrl": "https://www.aymry.com",
+    "manh_PreUrl": "",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='acgn-reader-chapter__item-box']/div",
+      "manh_ParImg": "div/img/@src",
+      "manh_ParNextChapterUrl": "//div[@class='chapter-page-nav']/div[@class='btn-media btn-nextChapter']/a/@href",
+      "manh_ParNextSep": "_",
+      "manh_ParFifterArr": [
+        "aymry.com"
+      ]
+    }
+  }
+}

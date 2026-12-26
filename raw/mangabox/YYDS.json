@@ -1,0 +1,295 @@
+{
+  "manh_ConfigName": "YYDS",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "216",
+  "manh_ConfigUrl": "https://www.yydsmh.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "长条",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/长条/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/大女主/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/百合/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/耽美/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/纯爱/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "後宫",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/後宫/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/韩漫/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/奇幻/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "轻小说",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/轻小说/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/生活/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/悬疑/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/格斗/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/搞笑/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "伪娘",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/伪娘/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/竞技/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/职场/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/萌系/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/冒险/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/治愈/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/都市/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "霸总",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/霸总/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/神鬼/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/侦探/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/爱情/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/古风/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欢乐向",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/欢乐向/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/科幻/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/穿越/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "性转换",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/性转换/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/校园/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美食",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/美食/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/悬疑/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/剧情/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/热血/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "节操",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/节操/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异世界",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/异世界/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/9/恐怖/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/1/全部/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/4/全部/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.yydsmh.com/manga-lists/5/全部/3/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.yydsmh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='J_comicList']/li",
+      "manh_ParName": "div/h3/a",
+      "manh_ParAuthor": "div/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "div/h3/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.yydsmh.com/api/front/index/search",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.yydsmh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsPost": "1",
+    "manh_RequestIsHtml": "0",
+    "manh_SearchWordParseType": "0",
+    "manh_Params": {
+      "key": "@"
+    },
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "name",
+      "manh_ParAuthor": "author",
+      "manh_ParUpdateState": "lastchapter",
+      "manh_ParIntro": "intro",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover",
+      "manh_ParDetailUrl": "info_url"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.yydsmh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ol[@id='j_chapter_list']/li",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//span[@class='desc-content']",
+      "manh_ParChapterName": "a/p",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.yydsmh.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='swiper-slide']/div/ul/li",
+      "manh_ParName": "div/div[2]/h3/a",
+      "manh_ParAuthor": "div/div/a/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/img/@data-src",
+      "manh_ParDetailUrl": "div/div[2]/h3/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.yydsmh.com/",
+    "manh_NextPreUrl": "https://www.yydsmh.com",
+    "manh_PreUrl": "",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@id='img-box']/div",
+      "manh_ParImg": "div/img/@src",
+      "manh_ParNextChapterUrl": "//div[@class='action']/a/@href",
+      "manh_ParNextSep": "_",
+      "manh_ParFifterArr": [
+        "yydsmh.com"
+      ]
+    }
+  }
+}

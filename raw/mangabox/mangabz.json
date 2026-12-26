@@ -1,0 +1,137 @@
+{
+  "manh_ConfigName": "mangabz",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "31",
+  "manh_ConfigUrl": "https://mangabz.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "人气",
+        "manh_ItemUrl": "https://mangabz.com/manga-list/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "最新",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-0-0-2/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-31-0-10/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-28-0-10/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-26-0-10/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-1-0-10/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-2-0-10/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-25-0-10/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-11-0-10/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-17-0-10/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-15-0-10/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "运动",
+        "manh_ItemUrl": "https://mangabz.com/manga-list-34-0-10/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://mangabz.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='mh-list']/li",
+      "manh_ParName": "div/div/h2/a",
+      "manh_ParAuthor": "div/div/p/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/div/h2/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://mangabz.com/search?title=@&page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://mangabz.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='mh-list']/*",
+      "manh_ParName": "div/div/h2/a",
+      "manh_ParAuthor": "div/div/p/span",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div/p/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://mangabz.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_WwwRepM": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapterlistload']/*",
+      "manh_ParAuthor": "//p[@class='detail-info-tip']/span/a",
+      "manh_ParUpdate": "//p[@class='detail-info-tip']/span[2]/span",
+      "manh_ParIntro": "//p[@class='detail-info-content']",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://mangabz.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "999",
+      "manh_WebUserAgent": "1",
+      "manh_ParBeforeTime": "3",
+      "manh_ParSep": "https://image.mangabz.com",
+      "manh_ParFifterArr": [
+        "mangabz.com"
+      ]
+    }
+  }
+}

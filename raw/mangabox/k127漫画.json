@@ -1,0 +1,412 @@
+{
+  "manh_ConfigName": "127漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "391",
+  "manh_ConfigUrl": "https://www.127manhua.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/6/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/7/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/8/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "霸总",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/9/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/10/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/11/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/12/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/13/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/14/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/15/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/16/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/17/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/18/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/19/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/20/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "动作",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/21/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同人",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/22/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/23/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/24/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "架空",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/25/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/26/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/27/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/28/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/29/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "真人",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/30/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/31/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/48/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/49/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/50/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "惊栗",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/51/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/52/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/53/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机战",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/54/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/55/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "图片",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/56/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/57/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "港漫",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/58/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "3D",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/61/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "伪娘",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/63/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "经典",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/64/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "厨艺",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/65/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "亲情",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/66/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/67/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "English",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/68/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "系统",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/69/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/70/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大陆",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/71/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青春",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/72/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/73/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女神",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/74/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宅斗",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/75/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "逆袭",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/76/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/77/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "彩虹",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/152/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "TS",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/153/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "橘味",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/158/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "BL",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/174/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "ゆり",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/176/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同居",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/179/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "调教",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/182/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "巨乳",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/184/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大尺度",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/185/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "肉慾",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/186/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "正妹",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/187/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "好友",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/190/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://www.127manhua.com/category/tags/191/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.127manhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='clearfix catagory-list']/li",
+      "manh_ParName": "div/p",
+      "manh_ParIntro": "div/p[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.127manhua.com/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.127manhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='search-result']/div",
+      "manh_ParName": "div/p/a",
+      "manh_ParUpdateState": "div/p[2]",
+      "manh_ParIntro": "div/p[3]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.127manhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='catalog-list']/ul/li",
+      "manh_ParAuthor": "//div[@class='au-name']",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//span[@class='comic-intro']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.127manhua.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='comic-recommend']/ul/li",
+      "manh_ParName": "p",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@data-src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//ul[@class='comic-list']/li",
+      "manh_ParImg": "img/@src",
+      "manh_ParFifterArr": [
+        "127manhua.com"
+      ]
+    }
+  }
+}

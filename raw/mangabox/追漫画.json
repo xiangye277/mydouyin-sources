@@ -1,0 +1,234 @@
+{
+  "manh_ConfigName": "追漫画",
+  "manh_ConfigUrl": "https://www.ycymh.com",
+  "manh_ConfigId": "365",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/867/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/868/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机甲",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/869/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/870/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/871/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/874/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/875/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/876/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/877/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异世界",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/878/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/879/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/880/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/881/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "浪漫",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/882/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "逆袭",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/883/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "脑洞",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/884/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日常",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/885/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/886/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/887/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/888/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/889/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/891/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "非现代",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/892/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/893/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "腹黑",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/894/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/895/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/896/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "复仇",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/898/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/899/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "惊悚",
+        "manh_ItemUrl": "https://www.ycymh.com/category/tags/900/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.ycymh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='tbox_m']/li",
+      "manh_ParName": "h4/a",
+      "manh_ParIntro": "a/span",
+      "manh_ParImg": "a/mip-img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.ycymh.com/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.ycymh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='tbox_m']/li",
+      "manh_ParName": "h4/a",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "a/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/mip-img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.ycymh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='list_block show']/li",
+      "manh_ParAuthor": "//p[@class='yac']",
+      "manh_ParUpdate": "//p[@class='dir']",
+      "manh_ParIntro": "//div[@class='tbox_js']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.ycymh.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//ul[@class='tbox_m']/li",
+      "manh_ParName": "h4/a",
+      "manh_ParIntro": "a/span",
+      "manh_ParImg": "a/mip-img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "https://img1.baipiaoguai.org",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.ycymh.com/",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParBeforeTime": "3",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "params.images.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "ycymh.com"
+      ]
+    }
+  }
+}

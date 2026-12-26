@@ -1,0 +1,187 @@
+{
+  "manh_ConfigName": "鸟鸟韩漫6x",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "291",
+  "manh_ConfigUrl": "https://nnhanman6.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "正妹",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/正妹/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/恋爱/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "出版漫",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/出版漫/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "肉慾",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/肉慾/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "浪漫",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/浪漫/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大尺度",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/大尺度/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "巨乳",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/巨乳/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "有夫婦",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/有夫婦/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女大生",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/女大生/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "狗血劇",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/狗血劇/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同居",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/同居/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "好友",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/好友/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "調教",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/調教/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "动作",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/动作/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "後宮",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/後宮/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "不倫",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/不倫/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "3D",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/3D/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校園",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/校園/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/耽美/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://nnhanman6.com/comics/日漫/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://nnhanman6.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='imgBox']/ul/li",
+      "manh_ParName": "a[2]",
+      "manh_ParAuthor": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/picture/source/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://nnhanman6.com/search/@/page/#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://nnhanman6.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='imgBox']/ul/li",
+      "manh_ParName": "a[2]",
+      "manh_ParAuthor": "",
+      "manh_ParIntro": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/picture/source/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://nnhanman6.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='list']/ul/li",
+      "manh_ParAuthor": "//p[@class='txtItme']",
+      "manh_ParUpdate": "//p[@class='txtItme'][3]/span[2]",
+      "manh_ParIntro": "//p[@class='txtDesc autoHeight']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://nnhanman6.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='imgBox']/ul/li",
+      "manh_ParName": "a[2]",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/picture/source/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://nnhanman6.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='img-wrap']",
+      "manh_ParImg": "img/@data-src",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "nnhanman6.com"
+      ]
+    }
+  }
+}

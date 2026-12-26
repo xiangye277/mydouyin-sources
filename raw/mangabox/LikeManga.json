@@ -1,0 +1,342 @@
+{
+  "manh_ConfigName": "LikeManga",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "439",
+  "manh_ConfigUrl": "https://likemanga.ink",
+  "manh_CflareType": "1",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=action&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adult",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=adult&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[adaptation]=action&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=adventure&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Anime",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=anime&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=comedy&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Completed",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=completed&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Cooking",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=cooking&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Crime",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=crime&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Crossdressin",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=crossdressin&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Delinquents",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=delinquents&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Demons",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=demons&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Detective",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=detective&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=drama&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=ecchi&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=fantasy&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Game",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=game&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ghosts",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=ghosts&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=harem&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Historical",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=historical&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=horror&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Isekai",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=isekai&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Josei",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=josei&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Magic",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=magic&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Magical",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=magical&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Manhua",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=manhua&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Manhwa",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=manhwa&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Martial Arts",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=martial-arts&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mature",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=mature&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mecha",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=mecha&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Medical",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=medical&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Military",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=military&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Moder",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=moder&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Monsters",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=monsters&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Music",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=music&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=mystery&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Office Workers",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=office-workers&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "One shot",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=one-shot&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Philosophical",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=philosophical&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Police",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=police&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Reincarnation",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=reincarnation&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Reverse",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=reverse&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Reverse harem",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=reverse-harem&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Romance",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=romance&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Royal family",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=royal-family&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "School Life",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=school-life&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sci-fi",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=scifi&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Seinen",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=seinen&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shoujo",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=shoujo&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Smut",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=smut&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shoujo Ai",
+        "manh_ItemUrl": "https://likemanga.ink/?act=search&f[genres]=shoujo-ai&&pageNum=@#pages",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://likemanga.ink@",
+    "manh_ImgPreUrl": "https://likemanga.ink/@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='col-lg-3 col-md-4 col-sm-4 col-6 video position-relative mb-2']/div",
+      "manh_ParName": "div[2]/p/a",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "ul/li/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://likemanga.ink/?act=search&f[status]=all&f[sortby]=lastest-chap&f[keyword]=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://likemanga.ink@",
+    "manh_ImgPreUrl": "https://likemanga.ink/@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='col-lg-3 col-md-4 col-sm-4 col-6 video position-relative mb-2']/div",
+      "manh_ParName": "div[2]/p/a",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "ul/li/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://likemanga.ink@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@id='list_chapter_id_detail']/li",
+      "manh_ParAuthor": "//meta[@name='author']/@content",
+      "manh_ParUpdate": "//article[@id='item-detail']/time",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://likemanga.ink@",
+    "manh_ImgPreUrl_Recom": "https://likemanga.ink/@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='col-lg-3 col-md-4 col-sm-4 col-6 video position-relative mb-2']/div",
+      "manh_ParName": "div[2]/p/a",
+      "manh_ParAuthor": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://likemanga.ink/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='reading-detail box_doc']/div/div",
+      "manh_ParImg": "img/@src",
+      "manh_ParFifterArr": [
+        "likemanga.ink"
+      ]
+    }
+  }
+}

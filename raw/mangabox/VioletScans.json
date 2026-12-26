@@ -1,0 +1,80 @@
+{
+  "manh_ConfigName": "VioletScans",
+  "manh_ConfigId": 17634009,
+  "manh_LanuageType": 1,
+  "manh_ConfigUrl": "https://violetmanga.com",
+  "manh_CflareType": 1,
+  "manh_SearchCflareType": 1,
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": 1,
+    "manh_RequestIsGet": 1,
+    "manh_ClassParser": {
+      "manh_ParListStr": "//*[(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))]//*[(contains(concat(' ',normalize-space(@class),' '),' bsx '))]",
+      "manh_ParName": ".//a/@title",
+      "manh_ParImg": "(.//img/@data-lazy-src[normalize-space(.)!=''] | .//img[not(@data-lazy-src) or normalize-space(@data-lazy-src)='']/@data-src[normalize-space(.)!=''] | .//img[(not(@data-lazy-src) or normalize-space(@data-lazy-src)='') and (not(@data-src) or normalize-space(@data-src)='')]/@src)[1]",
+      "manh_ParDetailUrl": ".//a/@href"
+    },
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "最新更新",
+        "manh_ItemUrl": "https://violetmanga.com/comics/?page=@&order=update",
+        "manh_ItemPageN": 1
+      }
+    ]
+  },
+  "manh_SearchConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": 1,
+    "manh_RequestIsGet": 1,
+    "manh_ClassParser": {
+      "manh_ParListStr": "//*[(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))]//*[(contains(concat(' ',normalize-space(@class),' '),' bsx '))]",
+      "manh_ParName": ".//a/@title",
+      "manh_ParImg": "(.//img/@data-lazy-src[normalize-space(.)!=''] | .//img[not(@data-lazy-src) or normalize-space(@data-lazy-src)='']/@data-src[normalize-space(.)!=''] | .//img[(not(@data-lazy-src) or normalize-space(@data-lazy-src)='') and (not(@data-src) or normalize-space(@data-src)='')]/@src)[1]",
+      "manh_ParDetailUrl": ".//a/@href"
+    },
+    "manh_SearchUrl": "https://violetmanga.com/comics/?page=#&title=@",
+    "manh_PageN": 1,
+    "manh_SearchWordParseType": 1
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": 1,
+    "manh_RequestHtml": 1,
+    "manh_ListSort": 1,
+    "manh_DetailParser": {
+      "manh_ParImg": "(//*[contains(concat(' ',normalize-space(@class),' '),' thumb ')]//img/@data-lazy-src[normalize-space(.)!=''] | //*[contains(concat(' ',normalize-space(@class),' '),' thumb ')]//img[not(@data-lazy-src) or normalize-space(@data-lazy-src)='']/@data-src[normalize-space(.)!=''] | //*[contains(concat(' ',normalize-space(@class),' '),' thumb ')]//img[(not(@data-lazy-src) or normalize-space(@data-lazy-src)='') and (not(@data-src) or normalize-space(@data-src)='')]/@src)[1]",
+      "manh_ParIntro": "//*[contains(concat(' ',normalize-space(@class),' '),' desc ')] | //*[@itemprop='description']",
+      "manh_ParAuthor": "//*[contains(concat(' ',normalize-space(@class),' '),' tsinfo ')]//*[contains(concat(' ',normalize-space(@class),' '),' imptdt ')][contains(.,'Author')]/i | //tr[contains(.,'Author')]/td[last()] | //div[contains(concat(' ',normalize-space(@class),' '),' fmed ')]/b[contains(.,'Author')]/following-sibling::span",
+      "manh_ParUpdate": "//*[contains(concat(' ',normalize-space(@class),' '),' tsinfo ')]//*[contains(concat(' ',normalize-space(@class),' '),' imptdt ')][contains(.,'Status')]/i | //tr[contains(.,'Status')]/td[last()]",
+      "manh_ParList": "(//*[@id='chapterlist']//li | //div[contains(concat(' ',normalize-space(@class),' '),' bxcl ') or contains(concat(' ',normalize-space(@class),' '),' cl ')]//li)[.//a[normalize-space(@href)!='' and not(starts-with(@href,'#'))]][not(@data-locked='1')][not(.//*[contains(concat(' ',normalize-space(@class),' '),' fa-lock ') or contains(concat(' ',normalize-space(@class),' '),' fa-coins ') or contains(concat(' ',normalize-space(@class),' '),' chapter-locked ')])]",
+      "manh_ParChapterName": "(.//*[contains(concat(' ',normalize-space(@class),' '),' chapternum ')] | .//a[not(.//*[contains(concat(' ',normalize-space(@class),' '),' chapternum ')])])[1]",
+      "manh_ParChpaterUrl": ".//a[normalize-space(@href)!='']/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": 1,
+    "manh_PreUrl": "https://violetmanga.com",
+    "manh_ReferType": 1,
+    "manh_ReferUrl": "https://violetmanga.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": 12,
+      "manh_ParCutBegin": "ts_reader.run(",
+      "manh_ParCutEnd": ");",
+      "manh_ParCutRep": {
+        "\\/": "/",
+        "\\u0026": "&"
+      },
+      "manh_ParList": "\"images\"\\s*:\\s*(\\[(?:\\s*\"(?:\\\\.|[^\"\\\\])*\"\\s*,?)*\\s*\\])",
+      "manh_ParImg": "\"(https?://[^\"\\s]+)\"",
+      "manh_ParImgIndex": 1
+    }
+  }
+}

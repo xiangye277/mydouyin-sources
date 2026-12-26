@@ -1,0 +1,94 @@
+{
+  "manh_ConfigName": "Niyaniya",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "405",
+  "manh_ConfigUrl": "https://niyaniya.moe",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "Origin": "https://niyaniya.moe",
+    "Referer": "https://niyaniya.moe/"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "All",
+        "manh_ItemUrl": "https://api.schale.network/books/popular?page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://api.schale.network/books/detail/@/#",
+    "manh_ImgPreUrl": "@",
+    "manh_NodeArr": [
+      "entries"
+    ],
+    "manh_NodeCoverArr": [
+      "thumbnail"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "path",
+      "manh_ParDetailUrl": "id",
+      "manh_ParDetailUrl1": "key"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://api.schale.network/books?s=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://api.schale.network/books/detail/@/#",
+    "manh_ImgPreUrl": "@",
+    "manh_SearchWordParseType": "1",
+    "manh_NodeArr": [
+      "entries"
+    ],
+    "manh_NodeCoverArr": [
+      "thumbnail"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "path",
+      "manh_ParDetailUrl": "id",
+      "manh_ParDetailUrl1": "key"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParChpaterUrlMark": "schale.network"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36",
+      "Origin": "https://niyaniya.moe",
+      "Referer": "https://niyaniya.moe/"
+    },
+    "manh_ParserType": "get",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://niyaniya.moe/",
+    "manh_PreUrl": "base",
+    "manh_NodePreArr": [
+      "thumbnails"
+    ],
+    "manh_NodeArr": [
+      "thumbnails",
+      "entries"
+    ],
+    "manh_ContentParser": {
+      "manh_ParserType": "22",
+      "manh_ParImg": "path",
+      "manh_ParFifterArr": [
+        "niyaniya.moe"
+      ]
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "manh_ConfigName": "土豆小说",
+  "manh_ConfigId": "6075",
+  "manh_ConfigType": "1",
+  "manh_ConfigUrl": "https://spudnovel.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 12; Pixel 6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+    "Accept-Language": "zh-CN,zh;q=0.9"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "首页推荐",
+        "manh_ItemUrl": "https://spudnovel.com/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市高武",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=1&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑脑洞",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=4&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "豪门总裁",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=12&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "传统玄幻",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=19&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "年代",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=24&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻脑洞",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=34&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市脑洞",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=46&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "星光璀璨",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=49&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市修真",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=54&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑灵异",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=58&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宫斗宅斗",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=61&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "抗战谍战",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=73&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史脑洞",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=78&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史古代",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=84&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市日常",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=85&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场婚恋",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=86&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻言情",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=90&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市种田",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=93&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "种田",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=100&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻末世",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=106&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "男频衍生",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=114&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "现言脑洞",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=124&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "游戏体育",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=126&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "双男主",
+        "manh_ItemUrl": "https://spudnovel.com/site/list?cid=129&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://spudnovel.com@",
+    "manh_ImgPreUrl": "https://spudnovel.com@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[contains(concat(' ',normalize-space(@class),' '),' section1 ')]/ul/li[.//h3/a]",
+      "manh_ParName": ".//h3/a",
+      "manh_ParDetailUrl": ".//h3/a/@href&^(?:https?://[^/]+)?(/.*)$#1",
+      "manh_ParAuthor": ".//a[contains(@href,'list?q=')]",
+      "manh_ParImg": ".//*[contains(@class,'book-img')]//img/@src",
+      "manh_ParRepImg": "@"
+    }
+  },
+  "manh_SearchCflareType": "1",
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://spudnovel.com/site/list?q=@",
+    "manh_SearchWordParseType": "1",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://spudnovel.com@",
+    "manh_ImgPreUrl": "https://spudnovel.com@",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[contains(concat(' ',normalize-space(@class),' '),' section1 ')]/ul/li[.//h3/a]",
+      "manh_ParName": ".//h3/a",
+      "manh_ParDetailUrl": ".//h3/a/@href&^(?:https?://[^/]+)?(/.*)$#1",
+      "manh_ParAuthor": ".//a[contains(@href,'list?q=')]",
+      "manh_ParImg": ".//*[contains(@class,'book-img')]//img/@src",
+      "manh_ParRepImg": "@"
+    },
+    "manh_RequestIsHtml": "1",
+    "manh_RequestIsGet": "1"
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://spudnovel.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//*[contains(concat(' ',@class,' '),' book-catalog ')][preceding-sibling::*[contains(concat(' ',@class,' '),' book-catalog ')]]//a[contains(@href,'chapter')]",
+      "manh_ParChpaterUrl": "./@href&^(?:https?://[^/]+)?(/.*)$#1",
+      "manh_ParChapterName": ".",
+      "manh_ParIntro": "//div[contains(@class,'book-detail-info')]/div[@class='intro']",
+      "manh_ParAuthor": "//div[contains(@class,'book-detail-info')]//a[contains(@href,'list?q=')]",
+      "manh_ParImg": "//meta[@property='og:image']/@content"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParList": "//*[contains(concat(' ',@class,' '),' entry-content ')]//text()[not(ancestor::script or ancestor::style)]",
+      "manh_ParContent": ".",
+      "manh_ParNextChapterUrl": "//a[normalize-space(.)='下一页' or normalize-space(.)='下页']/@href",
+      "manh_ParNextSepRex": "[_-][0-9]+\\.s?html?$"
+    },
+    "manh_NextPreUrl": "https://spudnovel.com"
+  }
+}

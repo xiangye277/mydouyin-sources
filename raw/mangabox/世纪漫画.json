@@ -1,0 +1,211 @@
+{
+  "manh_ConfigName": "世纪漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "300",
+  "manh_ConfigUrl": "https://www.sjmanhua.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-1-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-2-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-3-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-4-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-5-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-6-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-7-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-8-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-9-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-10-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-11-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-12-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-13-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-14-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-15-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-16-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-17-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日常",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-18-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-19-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "烧脑",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-20-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "邪恶",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-21-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-22-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-23-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欢乐向",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-24-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其它",
+        "manh_ItemUrl": "https://www.sjmanhua.com/class-0-25-0-0-0-1-@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.sjmanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='contList']/li",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "a/span[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.sjmanhua.com/index/index/search.html?keyboard=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.sjmanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='contList']/li",
+      "manh_ParName": "p/a",
+      "manh_ParUpdateState": "span",
+      "manh_ParIntro": "a/span[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.sjmanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='chapter-body clearfix']/ul/li",
+      "manh_ParAuthor": "//ul[@class='detail-list cf']/li[2]/span[2]/a",
+      "manh_ParUpdate": "//div[@class='cs1y2']",
+      "manh_ParIntro": "//meta[@name='description']/@content",
+      "manh_ParChapterName": "a/span",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.sjmanhua.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//ul[@class='similar-list']/li",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "a/span[2]",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "SinConf.resHost[0].domain",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.sjmanhua.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "1",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "chapterImages.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "sjmanhua.com"
+      ]
+    }
+  }
+}

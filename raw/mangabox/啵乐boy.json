@@ -1,0 +1,198 @@
+{
+  "manh_ConfigName": "啵乐boy",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "311",
+  "manh_ConfigUrl": "https://boysyo.cc",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "兽耳",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=兽耳&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "ABO",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=ABO&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "男孕",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=男孕&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青梅",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=青梅竹马&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "年下",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=年下攻&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "正太",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=正太&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "互换",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=攻受互换&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "调教",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=调教&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "多P",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=多P&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=搞笑&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "腹黑",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=腹黑攻&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=仙侠&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女王",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=女王受&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "高H",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=高H&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋情",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=办公室恋情&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "师生恋",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=师生恋&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=韩漫&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=校园&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "娱乐圈",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=娱乐圈&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=灵异&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "豪门",
+        "manh_ItemUrl": "https://boysyo.cc/tag_result?type=2&query=豪门&search_type=tag&p=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://boysyo.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_Params": {},
+    "manh_NodeArr": [],
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='list_items']/div",
+      "manh_ParName": "div/a",
+      "manh_ParIntro": "div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/@data-bg",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://boysyo.cc/tag_result?type=2&query=@&p=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://boysyo.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsPost": "0",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='list_items']/div",
+      "manh_ParName": "div/a",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "div[3]/div",
+      "manh_ParIntro": "div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/@data-bg",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://boysyo.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='contentBar']/a",
+      "manh_ParAuthor": "//div[@class='info']/@div/a",
+      "manh_ParUpdate": "//div[@class='info']/@div[2]/div[2]",
+      "manh_ParIntro": "//div[@class='summaryMobile']/div",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "https://boysyo.cc@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='grid_items slider']/div",
+      "manh_ParName": "div/a",
+      "manh_ParIntro": "div/a[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/@data-bg",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.4 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://boysyo.cc/",
+    "manh_ContentParser": {
+      "manh_ParserType": "3",
+      "manh_ParCutBegin": "_pics.push(\"first\");",
+      "manh_ParCutEnd": "_pics.push(\"last\");",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "&push\\((.*?)\\);\n        \n        #1",
+      "manh_ParSep": ");\n                _pics.push(",
+      "manh_ParFifterArr": [
+        "boysyo.cc"
+      ]
+    }
+  }
+}

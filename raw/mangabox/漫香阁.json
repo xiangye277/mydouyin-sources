@@ -1,0 +1,96 @@
+{
+  "manh_ConfigName": "漫香阁",
+  "manh_ConfigId": "382",
+  "manh_ConfigUrl": "https://xn--ksp-mxgmxgcom-yp8ve33bkpevz1kpxq.mxgmh.com/",
+  "manh_CflareType": "1",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "单行本",
+        "manh_ItemUrl": "https://xn--ksp-mxgmxgcom-yp8ve33bkpevz1kpxq.mxgmh.com/list-2-0-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同人志",
+        "manh_ItemUrl": "https://xn--ksp-mxgmxgcom-yp8ve33bkpevz1kpxq.mxgmh.com/list-4-0-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://xn--ksp-mxgmxgcom-yp8ve33bkpevz1kpxq.mxgmh.com/list-1-0-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Cosplay",
+        "manh_ItemUrl": "https://xn--ksp-mxgmxgcom-yp8ve33bkpevz1kpxq.mxgmh.com/list-3-0-@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://xn--ksp-mxgmxgcom-yp8ve33bkpevz1kpxq.mxgmh.com/@",
+    "manh_ImgPreUrl": "https@.webp",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='section group']/a",
+      "manh_ParName": "div/div[2]/h3",
+      "manh_ParIntro": "div/div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/@style&https(.*?).webp#1",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://xn--ksp-mxgmxgcom-yp8ve33bkpevz1kpxq.mxgmh.com/search.php?key=@&typeid=0&p=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://xn--ksp-mxgmxgcom-yp8ve33bkpevz1kpxq.mxgmh.com/@",
+    "manh_ImgPreUrl": "https@.webp",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='section group']/a",
+      "manh_ParName": "div/div[2]/h3",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "div/div/div",
+      "manh_ParIntro": "div/div[2]/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/@style&https(.*?).webp#1",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://xn--ksp-mxgmxgcom-yp8ve33bkpevz1kpxq.mxgmh.com/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='listmh']/li",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//div[@class='infoR']/p",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href",
+      "manh_ParChpaterUrlMark": "content-"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://xn--ksp-mxgmxgcom-yp8ve33bkpevz1kpxq.mxgmh.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//ul[@class='contentmh']/li",
+      "manh_ParImg": "img/@data-original",
+      "manh_ParFifterArr": [
+        "mxgmh.com"
+      ]
+    }
+  }
+}

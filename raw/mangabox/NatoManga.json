@@ -1,0 +1,317 @@
+{
+  "manh_ConfigName": "NatoManga",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "440",
+  "manh_ConfigUrl": "https://www.natomanga.com",
+  "manh_CflareType": "1",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "Hot",
+        "manh_ItemUrl": "https://www.natomanga.com/manga-list/hot-manga?page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Latest",
+        "manh_ItemUrl": "https://www.natomanga.com/manga-list/latest-manga?page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "New",
+        "manh_ItemUrl": "https://www.natomanga.com/manga-list/new-manga?page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/comedy?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Supernatural",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/supernatural?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/drama?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/fantasy?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/action?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Josei",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/josei?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/adventure?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Romance",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/romance?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Smut",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/smut?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Manhwa",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/manhwa?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Tragedy",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/tragedy?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Slice of life",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/slice-of-life?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "School life",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/school-life?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Seinen",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/seinen?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Historical",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/historical?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/harem?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/horror?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Psychological",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/psychological?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/mystery?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shounen",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/shounen?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Martial arts",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/martial-arts?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Manhua",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/manhua?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shoujo",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/shoujo?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Isekai",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/isekai?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Erotica",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/erotica?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Gender bender",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/gender-bender?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mature",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/mature?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Webtoons",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/webtoons?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shoujo ai",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/shoujo-ai?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Yaoi",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/yaoi?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Yuri",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/yuri?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Medical",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/medical?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mecha",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/mecha?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shounen ai",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/shounen-ai?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sports",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/sports?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Cooking",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/cooking?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sci fi",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/sci-fi?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "One shot",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/one-shot?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/ecchi?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adult",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/adult?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Pornographic",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/pornographic?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Doujinshi",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/doujinshi?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Survival",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/survival?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adaptation",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/adaptation?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Wuxia",
+        "manh_ItemUrl": "https://www.natomanga.com/genre/wuxia?filter=7&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.natomanga.com/api/@/chapters?limit=-1",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='list-comic-item-wrap']",
+      "manh_ParName": "h3/a",
+      "manh_ParUpdateState": "a[2]",
+      "manh_ParIntro": "p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href&natomanga.com/(.*?)$#1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.natomanga.com/search/story/@?page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.natomanga.com/api/@/chapters?limit=-1",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='panel_story_list']/div",
+      "manh_ParName": "div/h3/a",
+      "manh_ParUpdateState": "div/span[2]",
+      "manh_ParIntro": "div/em/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href&natomanga.com/(.*?)$#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "1",
+    "manh_ChapterNodeArr": [
+      "data",
+      "chapters"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParChpaterRep": "api/",
+      "manh_ParChpaterSep": "chapters?",
+      "manh_ParChapterName": "chapter_name",
+      "manh_ParChpaterUrl": "chapter_slug"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.1 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.natomanga.com/",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "//div[@class='container-chapter-reader']/img",
+      "manh_ParImg": "./@src",
+      "manh_ParFifterArr": [
+        "natomanga.com"
+      ]
+    }
+  }
+}

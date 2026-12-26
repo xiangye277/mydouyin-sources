@@ -1,0 +1,131 @@
+{
+  "manh_ConfigName": "学外漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "307",
+  "manh_ConfigUrl": "https://www.xwmanhua.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "侦探推理",
+        "manh_ItemUrl": "https://www.xwmanhua.com/category/zhentantuili/index-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险热血",
+        "manh_ItemUrl": "https://www.xwmanhua.com/category/maoxianrexue/index-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美爱情",
+        "manh_ItemUrl": "https://www.xwmanhua.com/category/danmeiaiqing/index-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻科幻",
+        "manh_ItemUrl": "https://www.xwmanhua.com/category/xuanhuankehuan/index-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活漫画",
+        "manh_ItemUrl": "https://www.xwmanhua.com/category/shenghuomanhua/index-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠格斗",
+        "manh_ItemUrl": "https://www.xwmanhua.com/category/wuxiagedou/index-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其它",
+        "manh_ItemUrl": "https://www.xwmanhua.com/category/qita/index-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活搞笑",
+        "manh_ItemUrl": "https://www.xwmanhua.com/category/shenghuogaoxiao/index-@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖灵异",
+        "manh_ItemUrl": "https://www.xwmanhua.com/category/kongbulingyi/index-@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//dl[@class='cls alllist']/dt",
+      "manh_ParName": "div[2]/div/a",
+      "manh_ParAuthor": "div[2]/div[2]/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@data-original",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.xwmanhua.com/search?types=comic&searhword=@&page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.xwmanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParCutBegin": "",
+      "manh_ParCutEnd": "",
+      "manh_ParListStr": "//dl[@class='cls alllist']/dt",
+      "manh_ParName": "div[2]/div/a",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@data-original",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@id='ul_chapter1']/li",
+      "manh_ParAuthor": "//div[@class='shuxin']/dl/dd/a",
+      "manh_ParUpdate": "//div[@class='shuxin']/dl[2]/dd[2]",
+      "manh_ParIntro": "//div[@class='bookms']/div[2]/div[@class='ms']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='tkconn']/dl/dt",
+      "manh_ParName": "div/div[2]/div/a",
+      "manh_ParIntro": "div/div[2]/div[2]/div[3]/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/img/@data-original",
+      "manh_ParDetailUrl": "div/div/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "webhtml",
+    "manh_ContentParser": {
+      "manh_ParserType": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "picTree.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "xwmanhua.com"
+      ]
+    }
+  }
+}

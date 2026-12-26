@@ -1,0 +1,208 @@
+{
+  "manh_ConfigName": "Rawkuma",
+  "manh_LanuageType": "1",
+  "manh_ConfigUrl": "https://rawkuma.net",
+  "manh_ConfigId": "458",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "All",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=8&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adult",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=40&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=9&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=10&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=11&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=23&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=12&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Gender Bender",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=60&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=13&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Historical",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=46&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=31&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Isekai",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=193&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Josei",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=305&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mature",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=32&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=37&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Oneshot",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=1433&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Psychological",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=38&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Romance",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=2&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "School Life",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=3&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sci-fi",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=30&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Seinen",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=24&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shotacon",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=680&status=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shoujo",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=47&type=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Yuri",
+        "manh_ItemUrl": "https://rawkuma.net/manga/?page=@&genre%5B%5D=462&type=",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='search-results']/div",
+      "manh_ParName": "div/div[3]/a/h1",
+      "manh_ParIntro": "div/div/a/div/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/div/img/@src",
+      "manh_ParDetailUrl": "div/div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
+      "Content-Type": "application/x-www-form-urlencoded"
+    },
+    "manh_SearchUrl": "https://rawkuma.net/wp-admin/admin-ajax.php?nonce=4c86f9cd6b&action=search",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsPost": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_Params": {
+      "query": "@"
+    },
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='searchResults']/a",
+      "manh_ParName": "./div/h3",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "./div/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "./img/@src",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapter-list']/div",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//div[@class='block text-sm text-text line-clamp-1']",
+      "manh_ParChapterName": "a/div/div[2]/div/span",
+      "manh_ParChpaterUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://rawkuma.net/",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParList": "//section[@class='w-full flex flex-col justify-center items-center text-accent']/img",
+      "manh_ParImg": "./@src",
+      "manh_ParFifterArr": [
+        "rawkuma.net"
+      ],
+      "manh_ParImgUrlRepDic": {
+        "uploads/images//": "uploads/images/%22/"
+      }
+    }
+  }
+}

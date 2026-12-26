@@ -1,0 +1,174 @@
+{
+  "manh_ConfigName": "愛看漫畫",
+  "manh_ConfigId": "487",
+  "manh_ConfigUrl": "https://ikanmanhua.org",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青春",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=青春&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "性感",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=性感&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "长腿",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=长腿&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "御姐",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=御姐&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "巨乳",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=巨乳&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "新婚",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=新婚&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "媳妇",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=媳妇&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "暧昧",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=暧昧&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "清纯",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=清纯&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "调教",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=调教&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少妇",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=少妇&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "风骚",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=风骚&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同居",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=同居&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "淫乱",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=淫乱&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "好友",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=好友&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女神",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=女神&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "诱惑",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=诱惑&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "偷懒",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=偷懒&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "出轨",
+        "manh_ItemUrl": "https://ikanmanhua.org/books?tag=出轨&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://ikanmanhua.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='mt-4 sm:mt-6 grid grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-2 sm:gap-4']/a",
+      "manh_ParName": "div/div[2]/h3",
+      "manh_ParIntro": "div/div[2]/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/div/img/@src",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://ikanmanhua.org/search?keyword=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://ikanmanhua.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='mt-4 sm:mt-6 grid grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-2 sm:gap-4']/a",
+      "manh_ParName": "div/div[2]/h3",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div[2]/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/div/img/@src",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://ikanmanhua.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='grid grid-cols-1 sm:grid-cols-2 gap-1 bg-gray-50/50 rounded-lg p-2']/a",
+      "manh_ParAuthor": "//div[@class='flex flex-col gap-1']/p",
+      "manh_ParUpdate": "//div[@class='grid grid-cols-2 w-full text-sm text-gray-700']/div[2]/span",
+      "manh_ParIntro": "//meta[@name='description']/@content",
+      "manh_ParChapterName": "div/div/span[2]",
+      "manh_ParChpaterUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://ikanmanhua.org/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='relative min-h-[50vh] sm:min-h-[50vh] md:min-h-[200px]']",
+      "manh_ParImg": "img/@src",
+      "manh_ParFifterArr": [
+        "ikanmanhua.org"
+      ]
+    }
+  }
+}

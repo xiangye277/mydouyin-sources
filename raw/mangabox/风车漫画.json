@@ -1,0 +1,84 @@
+{
+  "manh_ConfigName": "风车漫画",
+  "manh_ConfigId": "494",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "https://www.fengchemh.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "国产",
+        "manh_ItemUrl": "https://www.fengchemh.com/category/list/1/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日本",
+        "manh_ItemUrl": "https://www.fengchemh.com/category/list/2/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩国",
+        "manh_ItemUrl": "https://www.fengchemh.com/category/list/3/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美",
+        "manh_ItemUrl": "https://www.fengchemh.com/category/list/4/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.fengchemh.com@",
+    "manh_ImgPreUrl": "https://www.fengchemh.com@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='pic']/a[@title][div[@data-original]]",
+      "manh_ParName": "./@title",
+      "manh_ParImg": "div/@data-original",
+      "manh_ParRepImg": "@",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.fengchemh.com/search?key=@&page=#",
+    "manh_PageN": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_RequestIsGet": "1",
+    "manh_PreUrl": "https://www.fengchemh.com@",
+    "manh_ImgPreUrl": "https://www.fengchemh.com@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='pic']/a[@title][div[@data-original]]",
+      "manh_ParName": "./@title",
+      "manh_ParImg": "div/@data-original",
+      "manh_ParRepImg": "@",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.fengchemh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@id='ewave-playlist-1']/li/a",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href",
+      "manh_ParIntro": "//p[contains(@class,'comic-description')]"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParWebIsFin": "1",
+      "manh_ParList": "document.readyState",
+      "manh_ParImg": "Array.from(document.querySelectorAll('#chapter-images img[data-src]'), img => img.dataset.src)"
+    },
+    "manh_ReferUrl": "https://www.fengchemh.com/"
+  }
+}

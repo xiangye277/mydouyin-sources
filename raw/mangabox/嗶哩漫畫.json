@@ -1,0 +1,141 @@
+{
+  "manh_ConfigName": "嗶哩漫畫",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "https://www.bilimanga.net",
+  "manh_ConfigId": "455",
+  "manh_CflareType": "1",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/lastupdate_0_0_0_0_0_0_0_@_0_0_0.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒險",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/FantasyAdventure/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "熱血",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/Action/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "驚悚",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/SuspenseHorror/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校園",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/SchoolLife/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "愛情",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/Romance/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/Workplace/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "歷史",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/Historical/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/Sci-Fi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇異",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/Supernatural/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治癒",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/Healing/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "末日",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/Survival/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://www.bilimanga.net/filter/Other/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.bilimanga.net/read/@/catalog",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//li[@class='book-li']",
+      "manh_ParName": "a/div[2]/div/h4",
+      "manh_ParIntro": "a/div[2]/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@data-src",
+      "manh_ParDetailUrl": "a/@href&detail/(.*?).html#1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.bilimanga.net/search.html",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.bilimanga.net/read/@/catalog",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "0",
+    "manh_Params": {
+      "searchkey": "@"
+    },
+    "manh_ClassParser": {
+      "manh_ParListStr": "//li[@class='book-li']",
+      "manh_ParName": "a/div[2]/div/h4",
+      "manh_ParUpdateState": "a/div[2]/div[2]/div/span",
+      "manh_ParIntro": "a/div[2]/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@data-src",
+      "manh_ParDetailUrl": "a/@href&detail/(.*?).html#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.bilimanga.net@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//li[@class='chapter-li jsChapter']",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "//h4[@class='chapter-sub-title']",
+      "manh_ParIntro": "//meta[@name='description']/@content",
+      "manh_ParChapterName": "a/span",
+      "manh_ParChpaterUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.bilimanga.net/",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParserType": "10",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParList1": "//div[@id='acontentz']/img",
+      "manh_ParImg": "./@data-src"
+    }
+  }
+}

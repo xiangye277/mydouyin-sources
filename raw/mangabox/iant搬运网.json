@@ -1,0 +1,281 @@
+{
+  "manh_ConfigName": "ant搬运网",
+  "manh_ConfigId": "377",
+  "manh_ConfigUrl": "http://www.antbyw.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=7&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=8&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=9&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=10&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=11&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=12&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=13&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=14&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=15&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=16&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=17&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机战",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=18&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=19&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=20&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "体育",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=21&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=22&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=23&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=24&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=25&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "伪娘",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=26&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宅男",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=27&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "腐女",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=28&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=29&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=30&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=31&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=32&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美食",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=33&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=34&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=35&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=36&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "四格",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=37&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=38&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=39&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "社会",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=40&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "音乐",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=41&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "舞蹈",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=42&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "杂志",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=43&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "黑道",
+        "manh_ItemUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku&category_id=44&odfie=views&order=desc&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "http://www.antbyw.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='row indexrow']/div",
+      "manh_ParName": "a/div[2]",
+      "manh_ParIntro": "a/div[3]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@src",
+      "manh_ParDetailUrl": "a/@href&.(.*?)$#1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "http://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=search&keyword=@&page=1",
+    "manh_PageN": "1",
+    "manh_PreUrl": "http://www.antbyw.com/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='tabul']/li",
+      "manh_ParName": "a/div[2]/div/div",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "a/div[2]/div[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_PreUrl": "http://www.antbyw.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='uk-grid-collapse  uk-child-width-1-4 uk-grid']/div",
+      "manh_ParAuthor": "//ul[@class='list-block pl0']/li[3]/span",
+      "manh_ParUpdate": "//ul[@class='list-block pl0']/li[2]/span[2]",
+      "manh_ParIntro": "//div[@class='summary back-ff mtm mbm']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href&.(.*?)$#1"
+    },
+    "manh_PreUrl_Recom": "http://www.antbyw.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='uk-grid-match uk-child-width-1-5 uk-grid-match uk-grid-small']/div",
+      "manh_ParName": "div[2]/p/a",
+      "manh_ParIntro": "div/a/div",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href&.(.*?)$#1"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.antbyw.com/",
+    "manh_ContentParser": {
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "jamesonmanhua.myphoto.params.photos.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "antbyw.com"
+      ]
+    }
+  }
+}

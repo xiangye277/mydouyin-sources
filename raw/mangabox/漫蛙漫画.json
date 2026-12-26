@@ -1,0 +1,123 @@
+{
+  "manh_ConfigName": "漫蛙漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "239",
+  "manh_ConfigUrl": "https://manwaun.cc",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://manwaun.cc/booklist?tag=&end=&gender=-1&has_full=-1&area=2&sort=-1&level=-1&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://manwaun.cc/booklist?tag=&end=&gender=-1&has_full=-1&area=3&sort=-1&level=-1&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://manwaun.cc/booklist?tag=&end=&gender=-1&has_full=-1&area=4&sort=-1&level=-1&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "台漫",
+        "manh_ItemUrl": "https://manwaun.cc/booklist?tag=&end=&gender=-1&has_full=-1&area=5&sort=-1&level=-1&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://manwaun.cc/booklist?tag=&end=&gender=-1&has_full=-1&area=6&sort=-1&level=-1&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "未分类",
+        "manh_ItemUrl": "https://manwaun.cc/booklist?tag=&end=&gender=-1&has_full=-1&area=1&sort=-1&level=-1&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://manwaun.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='manga-list']/ul/li",
+      "manh_ParName": "p/a",
+      "manh_ParAuthor": "p[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "p/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://manwaun.cc/search?keyword=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://manwaun.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='book-list']/li",
+      "manh_ParName": "div[2]/a/p",
+      "manh_ParAuthor": "div[2]/p/a",
+      "manh_ParIntro": "div[2]/a/p[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://manwaun.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_PreUrl_Recom": "https://manwaun.cc@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParDetailUrl": "",
+      "manh_ParseYes": "0",
+      "manh_ParSep": "",
+      "qkupdate_Replace": "1",
+      "manh_ParList": "//ul[@id='detail-list-select']/li",
+      "manh_ParAuthor": "//div[@class='detail-main-info']/p[2]/span[2]",
+      "manh_ParUpdate": "//div[@class='detail-main-info']/p[3]/span[2]",
+      "manh_ParIntro": "//p[@class='detail-desc']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='buy-manga']",
+      "manh_ParName": "div[2]/a/p",
+      "manh_ParAuthor": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div[2]/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "manh_ImgReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://manwaun.cc"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://manwaun.cc/",
+    "manh_ContentParser": {
+      "manh_ImgLoadParserType": "2",
+      "manh_ParList": "//div[@class='img-content']/img",
+      "manh_ParImg": "./@data-r-src",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "manwaun.cc"
+      ]
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "manh_ConfigName": "精品小说网",
+  "manh_ConfigType": "1",
+  "manh_ConfigId": "6049",
+  "manh_ConfigUrl": "https://jpxs123.top",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "精品小说",
+        "manh_ItemUrl": "https://jpxs123.top/book/index_@.html",
+        "manh_ItemPageN": "2"
+      },
+      {
+        "manh_ItemName": "都市小说",
+        "manh_ItemUrl": "https://jpxs123.top/dsxs/index_@.html",
+        "manh_ItemPageN": "2"
+      },
+      {
+        "manh_ItemName": "玄幻修真",
+        "manh_ItemUrl": "https://jpxs123.top/xuanhuan/index_@.html",
+        "manh_ItemPageN": "2"
+      },
+      {
+        "manh_ItemName": "历史军事",
+        "manh_ItemUrl": "https://jpxs123.top/lishi/index_@.html",
+        "manh_ItemPageN": "2"
+      },
+      {
+        "manh_ItemName": "科幻竞技",
+        "manh_ItemUrl": "https://jpxs123.top/khjj/index_@.html",
+        "manh_ItemPageN": "2"
+      },
+      {
+        "manh_ItemName": "穿越架空",
+        "manh_ItemUrl": "https://jpxs123.top/cyjk/index_@.html",
+        "manh_ItemPageN": "2"
+      },
+      {
+        "manh_ItemName": "鬼话悬疑",
+        "manh_ItemUrl": "https://jpxs123.top/guihua/index_@.html",
+        "manh_ItemPageN": "2"
+      },
+      {
+        "manh_ItemName": "同人小说",
+        "manh_ItemUrl": "https://jpxs123.top/tongren/index_@.html",
+        "manh_ItemPageN": "2"
+      }
+    ],
+    "manh_PreUrl": "https://jpxs123.top@",
+    "manh_ImgPreUrl": "https://jpxs123.top@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParCutBegin": "<body class=\"container\">",
+      "manh_ParListStr": "//div[@class='books m-cols']/div",
+      "manh_ParName": "a/div[2]/h3",
+      "manh_ParIntro": "a/div[2]/p",
+      "manh_ParImg": "a/div/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://jpxs123.top/e/search/indexsearch.php",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://jpxs123.top@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ParamsBody": {
+      "keyboard": "@",
+      "show": "title",
+      "classid": "0"
+    },
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='hotcontent']/div/div",
+      "manh_ParName": "dl/dt/a",
+      "manh_ParUpdateState": "dl/div/a",
+      "manh_ParIntro": "dl/dd",
+      "manh_ParImg": "div/a/img/@data-original",
+      "manh_ParDetailUrl": "div/a/@href&/novel/(.*?)/#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://jpxs123.top@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParCutBegin": "<body class=\"reading\">",
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='book_list clearfix']/ul/li",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParCutBegin": "<body class=\"reading\">",
+      "manh_ParserType": "0",
+      "manh_ParContent": "//div[@class='read_chapterDetail']",
+      "manh_ParFifterArr": [
+        "jpxs123.top"
+      ]
+    }
+  }
+}

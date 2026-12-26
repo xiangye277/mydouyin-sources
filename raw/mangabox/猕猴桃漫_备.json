@@ -1,0 +1,256 @@
+{
+  "manh_ConfigName": "猕猴桃漫_备",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "https://manwayy.cc",
+  "manh_ConfigId": "463",
+  "manh_ReqHeadBody": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
+    "Content-Type": "application/json"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassType": "1",
+    "manh_ClassUrl": "https://manwayy.cc/api/cate",
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": ""
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/hotblooded",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "热血"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/xuanhuan",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "玄幻"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/romance",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "恋爱"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/adventure",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "冒险"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/historical",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "古风"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/urban",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "都市"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/transmigration",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "穿越"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/fantasy",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "奇幻"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/comedy",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "搞笑"
+      },
+      {
+        "manh_ItemName": "少男",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/shounen",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "少男"
+      },
+      {
+        "manh_ItemName": "战斗",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/action",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "战斗"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/rebirth",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "重生"
+      },
+      {
+        "manh_ItemName": "逆袭",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/counterattack",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "逆袭"
+      },
+      {
+        "manh_ItemName": "爆笑",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/hilarious",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "爆笑"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/youth",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "少年"
+      },
+      {
+        "manh_ItemName": "系统",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/system",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "系统"
+      },
+      {
+        "manh_ItemName": "BL",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/bl",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "BL"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/manhwa",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "韩漫"
+      },
+      {
+        "manh_ItemName": "完整版",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/fullversion",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "完整版"
+      },
+      {
+        "manh_ItemName": "19r",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/19plus",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": "19r"
+      },
+      {
+        "manh_ItemName": "台版",
+        "manh_ItemUrl": "https://manwayy.cc/api/cate/taiwanver",
+        "manh_ItemPageN": "1",
+        "manh_ItemType": ""
+      }
+    ],
+    "manh_PreUrl": "https://manwayy.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_ParamsBody": {
+      "category": "comic",
+      "sort": "3",
+      "page": {
+        "page": "#",
+        "pageSize": 36
+      },
+      "comic": {
+        "status": -1,
+        "day": 0,
+        "tag": ""
+      },
+      "video": {
+        "year": 0,
+        "typeId": 0,
+        "typeId1": 0,
+        "area": "",
+        "lang": "",
+        "status": -1,
+        "day": 0
+      },
+      "novel": {
+        "status": -1,
+        "day": 0,
+        "sortId": 0
+      }
+    },
+    "manh_NodeArr": [
+      "data",
+      "list"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParIntro": "intro",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "pic",
+      "manh_ParImgUrlRepDic": {
+        "en_images/": ""
+      },
+      "manh_ParDetailUrl": "url"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    "manh_SearchUrl": "https://manwayy.cc/api/search?type=mh&page=#&pageSize=20&keyword=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://manwayy.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_SearchWordParseType": "1",
+    "manh_NodeArr": [
+      "data",
+      "list"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParUpdateState": "author",
+      "manh_ParIntro": "description",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover",
+      "manh_ParImgUrlRepDic": {
+        "en_images/": ""
+      },
+      "manh_ParDetailUrl": "url"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    "manh_PreUrl": "https://manwayy.cc/api/comic/image/@?page=1&page_size=999&image_source=https://38.246.114.12:8067",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapter-grid-container']/a",
+      "manh_ParAuthor": "//div[@class='comic-meta']/div/a/span",
+      "manh_ParUpdate": "//div[@class='comic-meta']/div[2]/span",
+      "manh_ParIntro": "//p[@class='comic-desc']",
+      "manh_ParChapterName": "./@data-title",
+      "manh_ParChpaterUrl": "./@href&/comic/(.*?)/(.*?)$#2"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://manwayy.cc/",
+    "manh_NodeArr": [
+      "data",
+      "images"
+    ],
+    "manh_ContentParser": {
+      "manh_ParImg": "url",
+      "manh_ParImgUrlRepDic": {
+        "/en_images": ""
+      },
+      "manh_ParFifterArr": [
+        "manwayy.cc"
+      ]
+    }
+  }
+}

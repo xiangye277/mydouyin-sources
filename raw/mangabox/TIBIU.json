@@ -1,0 +1,163 @@
+{
+  "manh_ConfigName": "TIBIU",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "303",
+  "manh_ConfigUrl": "https://comic.tibiu.net",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=6&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=8&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "霸总",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=9&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=10&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=11&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=12&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=13&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=14&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=15&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=16&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=17&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=18&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "黑帮",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=49&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=50&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "年下攻",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=51&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "娱乐圈",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=52&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "高分作",
+        "manh_ItemUrl": "https://comic.tibiu.net/index.php/api/data/category_api?tags=58&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://comic.tibiu.net/index.php/api/data/chapter?mid=@",
+    "manh_ImgPreUrl": "@",
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "name",
+      "manh_ParIntro": "content",
+      "manh_ParImg": "pic",
+      "manh_ParDetailUrl": "id"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://comic.tibiu.net/index.php/api/data/search?key=@&page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://comic.tibiu.net/index.php/api/data/chapter?mid=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "name",
+      "manh_ParUpdateState": "addtime",
+      "manh_ParIntro": "content",
+      "manh_ParImg": "pic",
+      "manh_ParDetailUrl": "id"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://comic.tibiu.net/index.php/api/data/pic?cid=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "1",
+    "manh_ChapterNodeArr": [
+      "data"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParChapterName": "name",
+      "manh_ParChapterUpA": "id"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://comic.tibiu.net/",
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_ContentParser": {
+      "manh_ParImg": "img",
+      "manh_ParFifterArr": [
+        "tibiu.net"
+      ]
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "manh_ConfigName": "拷贝漫画A",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "453",
+  "manh_ConfigUrl": "https://api.copy2000.online",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) iDOKit/1.0.0 RSSX/1.0.0",
+    "Accept-Language": "zh-CN,zh-Hans;q=0.9",
+    "platform": "1",
+    "version": "2026.01.23",
+    "webp": "1",
+    "region": "1",
+    "Connection": "keep-alive"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "男生",
+        "manh_ItemUrl": "https://api.copy2000.online/api/v3/ranks?type=1&date_type=total&audience_type=male&limit=21&offset=@&_update=true",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "女生",
+        "manh_ItemUrl": "https://api.copy2000.online/api/v3/ranks?type=1&date_type=total&limit=21&offset=@&_update=true",
+        "manh_ItemPageN": "0"
+      }
+    ],
+    "manh_PreUrl": "https://api.copy2000.online/api/v3/comic/@/group/default/chapters?limit=500&offset=0&_update=true",
+    "manh_ImgPreUrl": "@",
+    "manh_NodeArr": [
+      "results",
+      "list"
+    ],
+    "manh_NodeInArr": [
+      "comic"
+    ],
+    "manh_ClassParser": {
+      "manh_ParLimitN": "21",
+      "manh_ParName": "name",
+      "manh_ParIntro": "author_alias",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover",
+      "manh_ParDetailUrl": "path_word"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://api.copy2000.online/api/v3/search/comic?platform=1&q=@&limit=21&offset=#&q_type=&_update=true",
+    "manh_PageN": "0",
+    "manh_PreUrl": "https://api.copy2000.online/api/v3/comic/@/group/default/chapters?limit=500&offset=0&_update=true",
+    "manh_ImgPreUrl": "@",
+    "manh_SearchWordParseType": "1",
+    "manh_NodeArr": [
+      "results",
+      "list"
+    ],
+    "manh_ClassParser": {
+      "manh_ParLimitN": "21",
+      "manh_ParName": "name",
+      "manh_ParIntro": "alias",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover",
+      "manh_ParDetailUrl": "path_word"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) iDOKit/1.0.0 RSSX/1.0.0",
+      "Accept-Language": "zh-CN,zh-Hans;q=0.9",
+      "platform": "1",
+      "version": "2026.01.23",
+      "webp": "1",
+      "region": "1",
+      "Connection": "keep-alive",
+      "Cookie": "_ga=GA1.1.2039309226.1755854828; _ga_SS4LL7K6CL=GS2.1.s1755918177$o2$g1$t1755918415$j57$l0$h0"
+    },
+    "manh_PreUrl": "https://api.copy2000.online/api/v3/comic/#/chapter2/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_ChapterNodeArr": [
+      "results",
+      "list"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "name",
+      "manh_ParChapterName": "name",
+      "manh_ParChapterUpA": "uuid",
+      "manh_ParChpaterUpJ": "comic_path_word"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "duoTuoCartoon/3.2.8 (iPhone; iOS 18.5; Scale/3.00) iDOKit/1.0.0 RSSX/1.0.0",
+      "Accept-Language": "zh-Hans-CN;q=1",
+      "platform": "4",
+      "version": "3.2.8",
+      "webp": "0",
+      "region": "1",
+      "Connection": "keep-alive",
+      "Cookie": "_ga=GA1.1.2039309226.1755854828; _ga_SS4LL7K6CL=GS2.1.s1755918177$o2$g1$t1755918415$j57$l0$h0"
+    },
+    "manh_ParserType": "get",
+    "manh_NodeArr": [
+      "results",
+      "chapter",
+      "contents"
+    ],
+    "manh_ContentParser": {
+      "manh_ParImg": "url",
+      "manh_ParFifterArr": [
+        "copy2000.online"
+      ]
+    }
+  }
+}

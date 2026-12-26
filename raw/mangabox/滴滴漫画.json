@@ -1,0 +1,180 @@
+{
+  "manh_ConfigName": "滴滴漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "444",
+  "manh_ConfigUrl": "https://www.didimh.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.didimh.com/sort/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.didimh.com/sort/xiaoyuan/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.didimh.com/sort/gaoxiao/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://www.didimh.com/sort/hougong/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.didimh.com/sort/shenghuo/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.didimh.com/sort/lianai/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "霸总",
+        "manh_ItemUrl": "https://www.didimh.com/sort/bazong/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.didimh.com/sort/rexue/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.didimh.com/sort/kehuan/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://www.didimh.com/sort/gufeng/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "真人",
+        "manh_ItemUrl": "https://www.didimh.com/sort/zhenren/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.didimh.com/sort/xuanyi/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.didimh.com/sort/chuanyue/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.didimh.com/sort/danmei/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.didimh.com/sort/kongbu/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://www.didimh.com/sort/xiuzhen/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://www.didimh.com/sort/baihe/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.didimh.com/sort/hanman/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女主",
+        "manh_ItemUrl": "https://www.didimh.com/sort/nvzhu/@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.didimh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='cate-comic-list clearfix']/div",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "p[2]/a",
+      "manh_ParImg": "a/img/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.didimh.com/$$?searchkey=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.didimh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParSidUrl": "https://www.didimh.com",
+      "manh_ParSidRex": "location\\.href = '//(.*?)/(.*?)\\?searchkey='",
+      "manh_ParSidIdx": "2",
+      "manh_ParListStr": "//div[@class='cate-comic-list clearfix']/div",
+      "manh_ParName": "p/a",
+      "manh_ParUpdateState": "p[2]/a",
+      "manh_ParIntro": "a/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.didimh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='chapter__list-box clearfix']/li",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParUpdate": "//meta[@property='og:novel:update_time']/@content",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.didimh.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='slide-wrapper']/div",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "p[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@data-original",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "//div[@class='imgpic']/img",
+      "manh_ParImg": "./@data-original",
+      "manh_ParFifterArr": [
+        "didimh.com"
+      ]
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "manh_ConfigName": "漫画160",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "89",
+  "manh_ConfigUrl": "https://m.mh160mh.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/rexue/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/gedou/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/kehuan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/jingji/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/gaoxiao/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/tuili/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/kongbu/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/danmei/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/lianai/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/shenghuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/zhanzheng/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "故事",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/gushi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/baihe/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日韩",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/zaixian_rhmh/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "内地",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/zaixian_dlmh/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "港台",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/zaixian_gtmh/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美",
+        "manh_ItemUrl": "https://m.mh160mh.com/kanmanhua/zaixian_ommh/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://m.mh160mh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParCutBegin": "",
+      "manh_ParCutEnd": "",
+      "manh_ParListStr": "//ul[@id='listbody']/li",
+      "manh_ParName": "a[@class='txtA']",
+      "manh_ParAuthor": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://m.mh160mh.com/statics/search.aspx?key=@&page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://m.mh160mh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='listbody']/li",
+      "manh_ParName": "a[@class='txtA']",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://m.mh160mh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_PreUrl_Recom": "https://m.mh160mh.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='chapters']/ul/li",
+      "manh_ParAuthor": "//p[@class='txtItme']",
+      "manh_ParUpdate": "//p[@class='txtItme'][4]",
+      "manh_ParIntro": "//p[@class='txtItme c1']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='manList']/ul/li",
+      "manh_ParName": "p/a",
+      "manh_ParAuthor": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "qTcms.host",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://m.mh160mh.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "qTcms_S_m_murl_e1",
+      "manh_ParSep": "$qingtiandy$",
+      "manh_ParFifterArr": [
+        "mh160mh.com"
+      ]
+    }
+  }
+}

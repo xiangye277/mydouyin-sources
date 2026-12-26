@@ -1,0 +1,114 @@
+{
+  "manh_ConfigName": "妖精漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "326",
+  "manh_ConfigUrl": "https://www.yaojinghanman.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.yaojinghanman.com/category?page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.yaojinghanman.com/category?Id=1&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "BL耽美",
+        "manh_ItemUrl": "https://www.yaojinghanman.com/category?Id=2&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "AI漫画",
+        "manh_ItemUrl": "https://www.yaojinghanman.com/category?Id=3&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "3D漫画",
+        "manh_ItemUrl": "https://www.yaojinghanman.com/category?Id=4&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "汉化",
+        "manh_ItemUrl": "https://www.yaojinghanman.com/category?Id=5&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='book-grid']/article",
+      "manh_ParName": "a/h3",
+      "manh_ParIntro": "p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/span/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.yaojinghanman.com/search?keyword=@&page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='search-results']/article",
+      "manh_ParName": "div/a/h2",
+      "manh_ParUpdateState": "div[2]/a/p[3]",
+      "manh_ParIntro": "div/a[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/span/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapter-list']/a",
+      "manh_ParAuthor": "//p[@class='author']/a",
+      "manh_ParUpdate": "//p[@class='detail-status']",
+      "manh_ParIntro": "//p[@class='comic-summary']",
+      "manh_ParChapterName": "span",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='book-grid four-grid']/article",
+      "manh_ParName": "a/h3",
+      "manh_ParIntro": "p",
+      "manh_ParImg": "a/span/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.yaojinghanman.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//figure[@class='reader-panel']",
+      "manh_ParImg": "span/img/@data-src",
+      "manh_ParFifterArr": [
+        "yaojinghanman.com"
+      ]
+    }
+  }
+}

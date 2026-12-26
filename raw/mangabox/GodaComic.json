@@ -1,0 +1,245 @@
+{
+  "manh_ConfigName": "GodaComic",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "279",
+  "manh_ConfigUrl": "https://manhuascans.org",
+  "manh_DetailIsJson": "2",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/action/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/fantasy/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/adventure/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Magic",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/magic/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/comedy/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adaptation",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/adaptation/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "MartialArts",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/martialarts/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "LongStrip",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/longstrip/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "WebComic",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/webcomic/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "FullColor",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/fullcolor/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "TimeTravel",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/timetravel/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "SchoolLife",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/schoollife/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "SliceofLife",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/sliceoflife/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Isekai",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/isekai/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Reincarnation",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/reincarnation/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/drama/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/harem/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Demons",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/demons/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Supernatural",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/supernatural/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Monsters",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/monsters/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shounen",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/shounen/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Genius MC",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/genius-mc/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Delinquents",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/delinquents/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Martial Arts",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/martial-arts/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Samurai",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/samurai/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Romance",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/romance/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/ecchi/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Gyaru",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/gyaru/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Crossdressing",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/crossdressing/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Psychological",
+        "manh_ItemUrl": "https://manhuascans.org/manga-tag/psychological/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://manhuascans.org/chapterlist/@",
+    "manh_PreUrl1": "https://manhuascans.org/manga/get?mid=@&mode=all",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='container']/div[3]/div",
+      "manh_ParName": "a/div/h3",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/div/img/@src",
+      "manh_ParDetailUrl": "a/@href&https://(.*?).org/(.*?)/(.*?)$#3"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://manhuascans.org/s/@?page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://manhuascans.org/chapterlist/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='md:grid-cols-6 grid-cols-3 cardlist']/div",
+      "manh_ParName": "a/div/h3",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/div/img/@src",
+      "manh_ParDetailUrl": "a/@href&https://(.*?).org/(.*?)/(.*?)$#3"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "Referer": "https://manhuascans.org/"
+    },
+    "manh_PreUrl": "https://manhuascans.org/chapter/getcontent?m=#&c=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_RequestHtml1": "1",
+    "manh_ChapterParserType": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParDetailId": "//div[@id='allchapters']/@data-mid",
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='allchapterlist']/div",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "",
+      "manh_ParChapterName1": "a/div/span",
+      "manh_ParChapterUpA": "a/@data-cs"
+    },
+    "manh_PreUrl_Recom": "https://manhuascans.org/chapterlist/@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='md:grid-cols-5 grid-cols-3 cardlist']/div",
+      "manh_ParName": "a/div/h3",
+      "manh_ParAuthor": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/div/img/@src",
+      "manh_ParDetailUrl": "a/@href&https://(.*?).org/(.*?)/(.*?)$#3"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+      "Referer": "https://manhuascans.org/"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://manhuascans.org/",
+    "manh_ContentParser": {
+      "manh_ParList": "//div[@id='chapcontent']/div",
+      "manh_ParImg": "img/@data-src",
+      "manh_ParFifterArr": [
+        "manhuascans.org"
+      ]
+    }
+  }
+}

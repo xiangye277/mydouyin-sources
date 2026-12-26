@@ -1,0 +1,111 @@
+{
+  "manh_ConfigName": "燃文小说",
+  "manh_ConfigId": "6074",
+  "manh_ConfigType": "1",
+  "manh_ConfigUrl": "https://m.zjrtqs.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 12; Pixel 6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+    "Accept-Language": "zh-CN,zh;q=0.9"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://m.zjrtqs.com/xuanhuan/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://m.zjrtqs.com/xiuzhen/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://m.zjrtqs.com/dushi/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://m.zjrtqs.com/lishi/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游",
+        "manh_ItemUrl": "https://m.zjrtqs.com/wangyou/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://m.zjrtqs.com/kehuan/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "言情",
+        "manh_ItemUrl": "https://m.zjrtqs.com/yanqing/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同人",
+        "manh_ItemUrl": "https://m.zjrtqs.com/tongren/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://m.zjrtqs.com@",
+    "manh_ImgPreUrl": "https://m.zjrtqs.com@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//article[div[@class=\"image\"]/a]",
+      "manh_ParName": "div/a/@title",
+      "manh_ParDetailUrl": "div/a/@href",
+      "manh_ParAuthor": ".//div[@class='info']/p[1]",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParIntro": ".//p[@class='intro']"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://m.zjrtqs.com/user/search.html?q=@",
+    "manh_SearchWordParseType": "1",
+    "manh_PageN": "1",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_PreUrl": "https://m.zjrtqs.com@",
+    "manh_ImgPreUrl": "https://m.zjrtqs.com@",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//*[@id='main']/div[@class='search']/a[@href][div[@class='info']/h2]",
+      "manh_ParName": "div[@class='info']/h2",
+      "manh_ParDetailUrl": "./@href",
+      "manh_ParImg": "preceding-sibling::*[1][self::div[@class='image']]/a/img/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParAuthor": "div[@class='info']/p[1]&^作者[：:]\\s*(.*)$#1",
+      "manh_ParIntro": "div[@class='info']/p[@class='intro']&^简介[：:]\\s*(.*)$#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://m.zjrtqs.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='chapter']/li/a",
+      "manh_ParChpaterUrl": "./@href",
+      "manh_ParChapterName": ".",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParImg": "//meta[@property='og:image']/@content"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParList": "//*[@id='text']//text()[not(ancestor::script or ancestor::style)]",
+      "manh_ParContent": ".",
+      "manh_ParNextChapterUrl": "//a[normalize-space(.)='下一页' or normalize-space(.)='下页']/@href",
+      "manh_ParNextSepRex": "[_-][0-9]+\\.s?html?$"
+    },
+    "manh_NextPreUrl": "https://m.zjrtqs.com"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "manh_ConfigName": "七夕漫画2",
+  "manh_ConfigUrl": "https://www.qiximanhua.com",
+  "manh_ConfigId": "366",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://www.qiximanhua.com/category/list/1/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://www.qiximanhua.com/category/list/2/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.qiximanhua.com/category/list/3/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美漫",
+        "manh_ItemUrl": "https://www.qiximanhua.com/category/list/4/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.qiximanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='category_comic_container']/div",
+      "manh_ParName": "div/div/a/div",
+      "manh_ParIntro": "div/div[2]",
+      "manh_ParImg": "a/div/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.qiximanhua.com/index.php/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.qiximanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_SearchIsNone": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='category_comic_container']/div",
+      "manh_ParName": "div/div/a/div",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.qiximanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='catalog_list row_catalog_list']/a",
+      "manh_ParAuthor": "//span[@class='author_name']",
+      "manh_ParUpdate": "//div[@class='last_time_chapter']/span",
+      "manh_ParIntro": "//div[@class='details']",
+      "manh_ParChapterName": "li/div/div/p",
+      "manh_ParChpaterUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "https://img1.baipiaoguai.org",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.qiximanhua.com/",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParBeforeTime": "3",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "params.images.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "qiximanhua.com"
+      ]
+    }
+  }
+}

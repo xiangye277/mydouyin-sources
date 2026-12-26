@@ -1,0 +1,109 @@
+{
+  "manh_ConfigName": "格格党",
+  "manh_ConfigId": "6072",
+  "manh_ConfigType": "1",
+  "manh_ConfigUrl": "https://www.geged.org",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept-Language": "zh-CN,zh;q=0.9"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.geged.org/sort/1/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.geged.org/sort/2/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.geged.org/sort/3/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.geged.org/sort/5/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "游戏",
+        "manh_ItemUrl": "https://www.geged.org/sort/6/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女生",
+        "manh_ItemUrl": "https://www.geged.org/sort/7/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://www.geged.org/sort/8/@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.geged.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//li[div[@class='img_span'] and div/a/h2]",
+      "manh_ParName": "div/a/h2",
+      "manh_ParDetailUrl": "div/a[h2]/@href",
+      "manh_ParAuthor": ".//a[starts-with(@href,'/author/')]",
+      "manh_ParImg": ".//img/@data-original",
+      "manh_ParRepImg": "@",
+      "manh_ParIntro": ".//p[@class='indent']"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.geged.org/search/",
+    "manh_SearchWordParseType": "0",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.geged.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//li[@class='searchresult']",
+      "manh_ParName": "div/a/h3",
+      "manh_ParDetailUrl": "div/a[h3]/@href",
+      "manh_ParAuthor": "div[2]/p[1]/text()[normalize-space()]",
+      "manh_ParImg": ".//img/@data-original",
+      "manh_ParRepImg": "@",
+      "manh_ParIntro": ".//p[@class='searchresult_p']"
+    },
+    "manh_RequestIsHtml": "1",
+    "manh_RequestIsPost": "1",
+    "manh_Params": {
+      "searchkey": "@"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.geged.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//*[@id='catalog']//li/a",
+      "manh_ParChpaterUrl": "./@href",
+      "manh_ParChapterName": ".",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParImg": "//img[@alt=//h1]/@src"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParList": "//*[@id='article']//text()[not(ancestor::script or ancestor::style)]",
+      "manh_ParContent": ".",
+      "manh_ParNextChapterUrl": "//a[normalize-space(.)='下一页' or normalize-space(.)='下页']/@href",
+      "manh_ParNextSepRex": "[_-][0-9]+\\.s?html?$"
+    },
+    "manh_NextPreUrl": "https://www.geged.org"
+  }
+}

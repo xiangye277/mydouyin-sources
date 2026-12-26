@@ -1,0 +1,88 @@
+{
+  "manh_ConfigName": "万年漫画",
+  "manh_ConfigId": "485",
+  "manh_ConfigUrl": "https://www.san420.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "短篇",
+        "manh_ItemUrl": "https://www.san420.com/item/短篇漫画/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "连载",
+        "manh_ItemUrl": "https://www.san420.com/item/连载/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "完结",
+        "manh_ItemUrl": "https://www.san420.com/item/完结/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='content']/div/div",
+      "manh_ParName": "article/header/h2/a",
+      "manh_ParIntro": "article/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "article/p/a/img/@src",
+      "manh_ParDetailUrl": "article/header/h2/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.san420.com/page/#?s=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='content']/div/div",
+      "manh_ParName": "article/header/h2/a",
+      "manh_ParUpdateState": "article/header/span",
+      "manh_ParIntro": "article/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "article/p/a/img/@src",
+      "manh_ParDetailUrl": "article/header/h2/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='chapter-navigation']/ul/li",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "//ul[@class='article-meta']/li",
+      "manh_ParIntro": "//span[@class='dis']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.san420.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='img-placeholder-wrap']",
+      "manh_ParImg": "img/@data-src",
+      "manh_ParFifterArr": [
+        "san420.com"
+      ]
+    }
+  }
+}

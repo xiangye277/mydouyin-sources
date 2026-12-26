@@ -1,0 +1,136 @@
+{
+  "manh_ConfigName": "yy漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "337",
+  "manh_ConfigUrl": "https://www.yymanhua.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.yymanhua.com/manga-list-0-0-0-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "熱血",
+        "manh_ItemUrl": "https://www.yymanhua.com/manga-list-31-0-0-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "戀愛",
+        "manh_ItemUrl": "https://www.yymanhua.com/manga-list-26-0-0-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校園",
+        "manh_ItemUrl": "https://www.yymanhua.com/manga-list-1-0-0-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒險",
+        "manh_ItemUrl": "https://www.yymanhua.com/manga-list-2-0-0-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.yymanhua.com/manga-list-25-0-0-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.yymanhua.com/manga-list-11-0-0-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "懸疑",
+        "manh_ItemUrl": "https://www.yymanhua.com/manga-list-17-0-0-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://www.yymanhua.com/manga-list-15-0-0-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "運動",
+        "manh_ItemUrl": "https://www.yymanhua.com/manga-list-34-0-0-p@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.yymanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='mh-list']/li",
+      "manh_ParName": "div/div/h2/a",
+      "manh_ParIntro": "div/div/p/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.yymanhua.com/search?title=@&page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.yymanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='mh-list']/li",
+      "manh_ParName": "div/div/h2/a",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div/p/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.yymanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapterlistload']/a",
+      "manh_ParAuthor": "//p[@class='detail-info-tip']/span/a",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//p[@class='detail-info-content']",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "https://www.yymanhua.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='index-manga-list']/div",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "p[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.yymanhua.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "999",
+      "manh_ParNoWait": "1",
+      "manh_WebUserAgent": "1",
+      "manh_ParSep": "image.yymanhua.com",
+      "manh_ParFifterArr": [
+        "yymanhua.com"
+      ]
+    }
+  }
+}

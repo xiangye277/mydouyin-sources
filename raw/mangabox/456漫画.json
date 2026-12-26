@@ -1,0 +1,263 @@
+{
+  "manh_ConfigName": "456漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "274",
+  "manh_ConfigUrl": "https://www.manhua456.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "儿童",
+        "manh_ItemUrl": "https://www.manhua456.com/list/ertong/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://www.manhua456.com/list/shaonian/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少女",
+        "manh_ItemUrl": "https://www.manhua456.com/list/shaonv/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青年",
+        "manh_ItemUrl": "https://www.manhua456.com/list/qingnian/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "https://www.manhua456.com/list/shengui/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欢乐向",
+        "manh_ItemUrl": "https://www.manhua456.com/list/huanlexiang/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://www.manhua456.com/list/zhentan/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.manhua456.com/list/shenghuo/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://www.manhua456.com/list/zhiyu/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.manhua456.com/list/jingji/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美食",
+        "manh_ItemUrl": "https://www.manhua456.com/list/meishi/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://www.manhua456.com/list/aiqing/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.manhua456.com/list/maoxian/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://www.manhua456.com/list/baihe/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.manhua456.com/list/kehuan/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.manhua456.com/list/xuanyi/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.manhua456.com/list/qihuan/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.manhua456.com/list/rexue/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://www.manhua456.com/list/gedou/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "https://www.manhua456.com/list/xianxia/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.manhua456.com/list/danmei/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "性转换",
+        "manh_ItemUrl": "https://www.manhua456.com/list/xingzhuanhuan/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://www.manhua456.com/list/mohuan/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "https://www.manhua456.com/list/mengxi/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://www.manhua456.com/list/mofa/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "颜艺",
+        "manh_ItemUrl": "https://www.manhua456.com/list/yanyi/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "舰娘",
+        "manh_ItemUrl": "https://www.manhua456.com/list/jianniang/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.manhua456.com/list/xuanhuan/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://www.manhua456.com/list/gufeng/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.manhua456.com/list/lianai/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.manhua456.com/list/dushi/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://www.manhua456.com/list/riben/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大陆",
+        "manh_ItemUrl": "https://www.manhua456.com/list/dalu/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美",
+        "manh_ItemUrl": "https://www.manhua456.com/list/oumei/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.manhua456.com/list/hanguo/@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='list-view']/ul/li",
+      "manh_ParName": "span/h3/a",
+      "manh_ParIntro": "span/p/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.manhua456.com/search/?keywords=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParCutBegin": "",
+      "manh_ParCutEnd": "",
+      "manh_ParListStr": "//div[@class='search_con autoHeight']/ul/li",
+      "manh_ParName": "p/a",
+      "manh_ParUpdateState": "p[2]",
+      "manh_ParIntro": "p[3]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://m.manhua456.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='zj_list_con autoHeight']/ul/li",
+      "manh_ParAuthor": "//ul[@class='comic_deCon_liO']/li",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//p[@class='comic_deCon_d']",
+      "manh_ParChapterName": "a/span[2]",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//ul[@class='update_con']/li",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "p[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_PreUrl": "SinConf.resHost1.toString()+'/'+chapterPath",
+    "manh_ReferUrl": "https://m.manhua456.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "chapterImages.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "manhua456.com"
+      ]
+    }
+  }
+}

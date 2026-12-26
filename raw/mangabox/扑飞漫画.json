@@ -1,0 +1,349 @@
+{
+  "manh_ConfigName": "扑飞漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "347",
+  "manh_ConfigUrl": "https://www.pufeimh.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "韩国",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/528/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "咚漫",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/529/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异形",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/532/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "偶像",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/533/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宅向",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/538/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青春",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/539/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "西幻",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/540/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/541/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/542/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/543/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战斗",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/545/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/546/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/547/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/548/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/549/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "现代",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/550/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "总裁",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/551/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/552/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/553/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/554/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/555/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/556/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "逆袭",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/557/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/558/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/559/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/560/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "权谋",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/561/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "复仇",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/563/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/564/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/565/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/568/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "脑洞",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/571/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "社会",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/572/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/573/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女神",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/575/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异能",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/577/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/578/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "浪漫",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/579/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/580/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "惊悚",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/581/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "猎奇",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/589/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/590/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/591/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "虐心",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/592/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "娱乐圈",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/594/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/595/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "高甜",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/596/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修仙",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/598/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "末日",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/600/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/602/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/614/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/617/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "性转",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/619/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "架空",
+        "manh_ItemUrl": "https://www.pufeimh.com/category/tags/630/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.pufeimh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='mh-list']/li",
+      "manh_ParName": "div/div/h2/a",
+      "manh_ParIntro": "div/div/p/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.pufeimh.com/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.pufeimh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParCutBegin": "",
+      "manh_ParCutEnd": "",
+      "manh_ParListStr": "//ul[@class='mh-list']/li",
+      "manh_ParName": "div/div/h2/a",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div/p/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.pufeimh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='detail-list-form-con']/a",
+      "manh_ParAuthor": "//p[@class='detail-info-tip']/span/a",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//p[@class='detail-info-content']",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "https://img1.baipiaoguai.org",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.pufeimh.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "params.images.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "pufeimh.com"
+      ]
+    }
+  }
+}

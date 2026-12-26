@@ -1,0 +1,206 @@
+{
+  "manh_ConfigName": "如漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "http://m.rumanhua2.com",
+  "manh_ConfigId": "324",
+  "manh_DetailIsJson": "2",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,ja;q=0.7,zh-TW;q=0.6",
+    "Upgrade-Insecure-Requests": "1",
+    "Content-Type": "application/x-www-form-urlencoded"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassUrl": "http://m.rumanhua2.com/data/sort",
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "1",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "2",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "3",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "4",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "5",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "6",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "7",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "8",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "9",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "10",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "11",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "12",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女主",
+        "manh_ItemUrl": "13",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "14",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "连载",
+        "manh_ItemUrl": "15",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "完结",
+        "manh_ItemUrl": "16",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "http://m.rumanhua2.com/@/",
+    "manh_PreUrl1": "http://m.rumanhua2.com/morechapter",
+    "manh_ImgPreUrl": "@",
+    "manh_UrlParseType": "1",
+    "manh_Params": {
+      "s": "@",
+      "p": "#"
+    },
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "bookName",
+      "manh_ParIntro": "intro",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "imgurl",
+      "manh_ParDetailUrl": "id"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "http://m.rumanhua2.com/s",
+    "manh_PageN": "1",
+    "manh_PreUrl": "http://m.rumanhua2.com/@/",
+    "manh_ImgPreUrl": "@",
+    "manh_UrlParseType": "1",
+    "manh_RequestIsPost": "1",
+    "manh_Params": {
+      "k": "@"
+    },
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "name",
+      "manh_ParIntro": "remarks",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "imgurl",
+      "manh_ParDetailUrl": "id"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "Accept-Encoding": "gzip, deflate",
+      "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,ja;q=0.7,zh-TW;q=0.6",
+      "Upgrade-Insecure-Requests": "1",
+      "Content-Type": "application/x-www-form-urlencoded",
+      "Referer": "http://m.rumanhua2.com/"
+    },
+    "manh_PreUrl": "http://m.rumanhua2.com@",
+    "manh_PreUrl1": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort1": "1",
+    "manh_Params1": {
+      "id": "###"
+    },
+    "manh_ChapterNodeArr": [
+      "data"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='chaplist-box']/ul/li",
+      "manh_ParAuthor": "//meta[@property='og:author']/@content",
+      "manh_ParUpdate": "//meta[@property='og:date']/@content",
+      "manh_ParIntro": "//p[@class='introduction']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href",
+      "manh_ParChapterName1": "chaptername",
+      "manh_ParChpaterUrl1": "chapterid",
+      "manh_ParDetailId": "//meta[@property='og:url']/@content&com/(.*?)/#1"
+    },
+    "manh_PreUrl_Recom": "http://m.rumanhua2.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='mult-body']/ul/li",
+      "manh_ParName": "a/p",
+      "manh_ParIntro": "a/p[2]",
+      "manh_ParImg": "a/div/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+      "Accept-Encoding": "gzip, deflate",
+      "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,ja;q=0.7,zh-TW;q=0.6",
+      "Upgrade-Insecure-Requests": "1",
+      "Referer": ""
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "http://m.rumanhua2.com/",
+    "manh_ContentParser": {
+      "manh_ParBeforeTime": "3",
+      "manh_WebUserAgent": "1",
+      "manh_ParWebIsFin": "1",
+      "manh_ParserType": "999",
+      "manh_ParSep": "signature",
+      "manh_ParFifterArr": [
+        "m.rumanhua2.com"
+      ]
+    }
+  }
+}

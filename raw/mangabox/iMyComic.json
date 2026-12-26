@@ -1,0 +1,114 @@
+{
+  "manh_ConfigName": "MyComic",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "421",
+  "manh_ConfigUrl": "https://mycomic.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://mycomic.com/comics?sort=-views&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://mycomic.com/comics?filter%5Bcountry%5D=japan&sort=-views&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "港漫",
+        "manh_ItemUrl": "https://mycomic.com/comics?filter%5Bcountry%5D=hongkong&sort=-views&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美漫",
+        "manh_ItemUrl": "https://mycomic.com/comics?filter%5Bcountry%5D=europe&sort=-views&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://mycomic.com/comics?filter%5Bcountry%5D=china&sort=-views&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://mycomic.com/comics?filter%5Bcountry%5D=korea&sort=-views&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://mycomic.com/comics?filter%5Bcountry%5D=other&sort=-views&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='grid grid-cols-3 md:grid-cols-6 gap-x-2 lg:gap-x-4 xl:gap-x-6 gap-y-6 lg:gap-y-8 mb-12']/div",
+      "manh_ParName": "div[2]/div",
+      "manh_ParIntro": "div/a/div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@data-src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://mycomic.com/comics?q=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='grid grid-cols-3 md:grid-cols-6 gap-x-2 lg:gap-x-4 xl:gap-x-6 gap-y-6 lg:gap-y-8 mb-12']/div",
+      "manh_ParName": "div[2]/div",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/a/div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@data-src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_ParseType": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='grid grid-cols-3 gap-4']/a",
+      "manh_ParList1": "document.documentElement.innerHTML",
+      "manh_ParAuthor": "//meta[@name='author']/@content",
+      "manh_ParUpdate": "//div[@class='grid grid-cols-1 sm:grid-cols-2 gap-1 my-4']/div[2]/span/time",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "span",
+      "manh_ParChpaterUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://mycomic.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "//div[@class='-mx-6 sm:mx-0']/img",
+      "manh_ParImg": "./@src",
+      "manh_ParImg1": "./@data-src",
+      "manh_ParFifterArr": [
+        "mycomic.com"
+      ]
+    }
+  }
+}

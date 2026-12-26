@@ -1,0 +1,75 @@
+{
+  "manh_ConfigName": "快看漫画榜单",
+  "manh_ConfigType": "10",
+  "manh_ConfigId": "9000001",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "新作榜·男",
+        "manh_ItemUrl": "https://api.kkmh.com/v2/topic/rank_list?cycle_date_type=0&limit=50&gender=1&need_ranks=1&rank_id=33&since=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "新作榜·女",
+        "manh_ItemUrl": "https://api.kkmh.com/v2/topic/rank_list?cycle_date_type=0&limit=50&gender=0&need_ranks=1&rank_id=33&since=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "人气榜·男",
+        "manh_ItemUrl": "https://api.kkmh.com/v2/topic/rank_list?cycle_date_type=0&limit=50&gender=1&need_ranks=1&rank_id=31&since=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "人气榜·女",
+        "manh_ItemUrl": "https://api.kkmh.com/v2/topic/rank_list?cycle_date_type=0&limit=50&gender=0&need_ranks=1&rank_id=31&since=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "飙升榜",
+        "manh_ItemUrl": "https://api.kkmh.com/v2/topic/rank_list?cycle_date_type=0&limit=50&gender=1&need_ranks=1&rank_id=7&since=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "畅销榜",
+        "manh_ItemUrl": "https://api.kkmh.com/v2/topic/rank_list?cycle_date_type=0&limit=50&gender=1&need_ranks=1&rank_id=4&since=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫榜",
+        "manh_ItemUrl": "https://api.kkmh.com/v2/topic/rank_list?cycle_date_type=0&limit=50&gender=1&need_ranks=1&rank_id=11&since=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫榜",
+        "manh_ItemUrl": "https://api.kkmh.com/v2/topic/rank_list?cycle_date_type=0&limit=50&gender=1&need_ranks=1&rank_id=10&since=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "投稿榜",
+        "manh_ItemUrl": "https://api.kkmh.com/v2/topic/rank_list?cycle_date_type=0&limit=50&gender=1&need_ranks=1&rank_id=13&since=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "完结榜",
+        "manh_ItemUrl": "https://api.kkmh.com/v2/topic/rank_list?cycle_date_type=0&limit=50&gender=1&need_ranks=1&rank_id=12&since=0",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_NodeArr": [
+      "data",
+      "topics"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParIntro": "description",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "image_url",
+      "manh_ParDetailUrl": "id"
+    }
+  }
+}

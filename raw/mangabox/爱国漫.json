@@ -1,0 +1,330 @@
+{
+  "manh_ConfigName": "爱国漫",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "231",
+  "manh_ConfigUrl": "https://www.guoman.net",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2569/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2591/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战斗",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2592/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2593/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "复仇",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2594/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2595/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2596/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "系统",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2597/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2598/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "动作",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2599/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2600/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2601/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宫斗",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2602/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2603/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "撒糖",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2604/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "秀吉",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2605/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "狗血",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2606/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "娱乐圈",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2607/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "占有欲",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2609/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少女",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2612/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2613/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欢乐向",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2614/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2615/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异能",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2616/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2617/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同人",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2618/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2619/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2620/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "非人类",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2621/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日常",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2622/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其它",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2623/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2625/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2626/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异世界",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2627/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2628/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "江湖",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2629/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2631/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2632/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2633/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2634/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "学生",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2635/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "装逼",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2639/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧风",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2641/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宫廷",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2642/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "长条",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2643/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "轻小说",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2644/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "无节操",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2645/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "架空",
+        "manh_ItemUrl": "https://www.guoman.net/category/tags/2648/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.guoman.net@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='mh-list']/li",
+      "manh_ParName": "div/div/h2/a",
+      "manh_ParAuthor": "div/div/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.guoman.net/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.guoman.net@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParCutBegin": "",
+      "manh_ParCutEnd": "",
+      "manh_ParListStr": "//ul[@class='mh-list']/li",
+      "manh_ParName": "div/div/h2/a",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.guoman.net@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapterlistload']/a",
+      "manh_ParAuthor": "//p[@class='detail-info-tip']/span/a",
+      "manh_ParUpdate": "//p[@class='detail-info-tip']/span[2]/a",
+      "manh_ParIntro": "//p[@class='detail-info-content']",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='imgBox']/ul/li",
+      "manh_ParName": "a[2]",
+      "manh_ParAuthor": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "https://img1.baipiaoguai.org",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.guoman.net/",
+    "manh_ContentParser": {
+      "manh_ParBeforeTime": "3",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "guoman.net"
+      ]
+    }
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "manh_ConfigName": "MangaPanda",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "469",
+  "manh_ConfigUrl": "https://mangapanda.onl",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "All",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=all",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=action",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=adventure",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=comedy",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adult",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=adult",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=drama",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Historical",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=historical",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Martial Arts",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=martial-arts",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Romance",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=romance",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=ecchi",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Supernatural",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=supernatural",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Webtoons",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=webtoons",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Manhwa",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=manhwa",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=fantasy",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=harem",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shounen",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=shounen",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Manhua",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=manhua",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mature",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=mature",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Seinen",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=seinen",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sports",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=sports",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "School Life",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=school-life",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Smut",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=smut",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=mystery",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Psychological",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=psychological",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=horror",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Tragedy",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=tragedy",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Doujinshi",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=doujinshi",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Yuri",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=yuri",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Yaoi",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=yaoi",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shoujo",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=shoujo",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "R18",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=r-18",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Violence",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=violence",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Vampires",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=vampires",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Zombies",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=zombies",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Monsters",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=monsters",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Aliens",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=aliens",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Loli",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=loli",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harlequin",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=harlequin",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Crossdressing",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=crossdressing",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Wuxia",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=wuxia",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Crime",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=crime",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Superhero",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=superhero",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Thriller",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=thriller",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Philosophical",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=philosophical",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Isekai",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=isekai",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mecha",
+        "manh_ItemUrl": "https://mangapanda.onl/search/page/@?q=&order=POPULAR&genre=mecha",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='row']/div",
+      "manh_ParName": "div/div[2]/h4/a",
+      "manh_ParIntro": "div/div[2]/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/img/@src",
+      "manh_ParDetailUrl": "div/div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://mangapanda.onl/search?q=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='row']/div",
+      "manh_ParName": "div/div[2]/h4/a",
+      "manh_ParAuthor": "div/div[2]/h4/small",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div[2]/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/img/@src",
+      "manh_ParDetailUrl": "div/div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='MWqeC list-group']/li",
+      "manh_ParAuthor": "//div[@class='_3owCZ col-md-9 col-sm-8 col-xs-6']/div/div/span[2]",
+      "manh_ParUpdate": "//div[@class='_3owCZ col-md-9 col-sm-8 col-xs-6']/div/div[3]/span[2]",
+      "manh_ParIntro": "",
+      "manh_ParChapterName": "span/a[@class='_3pfyN']/span/span",
+      "manh_ParChpaterUrl": "span/a[@class='_3pfyN']/@href"
+    },
+    "manh_PreUrl_Recom": "@",
+    "manh_ImgPreUrl_Recom": "http@.jpg",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='slick-track']/div",
+      "manh_ParName": "div/div/div[2]/strong/a",
+      "manh_ParAuthor": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/div/@style&http(.*?).jpg#1",
+      "manh_ParDetailUrl": "div/div/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://mangapanda.onl/",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParWebIsFin": "1",
+      "manh_ParserType": "1000",
+      "manh_ParSep1": "default_cover,close,logo,facebook"
+    }
+  }
+}

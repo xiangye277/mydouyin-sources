@@ -1,0 +1,118 @@
+{
+  "manh_ConfigName": "乐库小说",
+  "manh_ConfigType": "1",
+  "manh_ConfigId": "6054",
+  "manh_ConfigUrl": "http://www.6lk.la",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "http://www.6lk.la/sort/10/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "http://www.6lk.la/sort/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "http://www.6lk.la/sort/4/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "http://www.6lk.la/sort/5/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "http://www.6lk.la/sort/6/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "http://www.6lk.la/sort/7/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "言情",
+        "manh_ItemUrl": "http://www.6lk.la/sort/1/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "http://www.6lk.la@",
+    "manh_ImgPreUrl": "http://www.6lk.la@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='sitebox']/dl",
+      "manh_ParName": "dd/h3/a",
+      "manh_ParIntro": "dd[@class='book_other']/a",
+      "manh_ParImg": "dt/a/img/@data-original",
+      "manh_ParDetailUrl": "dd/h3/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "http://www.6lk.la/s.php",
+    "manh_PageN": "1",
+    "manh_PreUrl": "http://www.6lk.la@",
+    "manh_ImgPreUrl": "http://www.6lk.la@",
+    "manh_RequestIsPost": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "0",
+    "manh_Params": {
+      "searchkey": "@"
+    },
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='sitembox']/dl",
+      "manh_ParName": "dd/h3/a",
+      "manh_ParUpdateState": "dd[@class='book_other']/a",
+      "manh_ParIntro": "dd[@class='book_des']/a",
+      "manh_ParImg": "dt/a/img/@src",
+      "manh_ParDetailUrl": "dd/h3/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "http://www.6lk.la@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='readerlist']/ul/li",
+      "manh_ParAuthor": "//span[@id='author']",
+      "manh_ParUpdate": "//span[@class='uptime']/span",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "http://www.6lk.la@",
+    "manh_ImgPreUrl_Recom": "http://www.6lk.la/files/article/image/$/@/@s.jpg",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='hotlist']/ul/li",
+      "manh_ParName": "a",
+      "manh_ParIntro": "span",
+      "manh_ParImgType": "2",
+      "manh_ParImg": "a/@href&book/(.*?).html#1",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParContent": "//div[@id='content']",
+      "manh_ParFifterArr": [
+        "6lk.la"
+      ]
+    }
+  }
+}

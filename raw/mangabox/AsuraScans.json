@@ -1,0 +1,96 @@
+{
+  "manh_ConfigName": "Asura Scans",
+  "manh_ConfigId": 17633401,
+  "manh_LanuageType": 1,
+  "manh_ConfigUrl": "https://asurascans.com",
+  "manh_DetailIsJson": 2,
+  "manh_CflareType": 1,
+  "manh_SearchCflareType": 1,
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_PreUrl": "https://asurascans.com/comics/@",
+    "manh_PreUrl1": "https://api.asurascans.com/api/series/@/chapters",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": 1,
+    "manh_RequestIsGet": 1,
+    "manh_ClassParser": {
+      "manh_ParListStr": "//*[@id='series-grid']/*[contains(concat(' ',normalize-space(@class),' '),' series-card ')]",
+      "manh_ParName": ".//h3",
+      "manh_ParImg": ".//img/@src",
+      "manh_ParDetailUrl": ".//a/@href&/comics/([^/?]+)-[^/?-]+/?$#1"
+    },
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "最新更新",
+        "manh_ItemUrl": "https://asurascans.com/browse?page=@&sort=update",
+        "manh_ItemPageN": 1
+      },
+      {
+        "manh_ItemName": "热门",
+        "manh_ItemUrl": "https://asurascans.com/browse?page=@&sort=popular",
+        "manh_ItemPageN": 1
+      },
+      {
+        "manh_ItemName": "评分",
+        "manh_ItemUrl": "https://asurascans.com/browse?page=@&sort=rating",
+        "manh_ItemPageN": 1
+      },
+      {
+        "manh_ItemName": "新作",
+        "manh_ItemUrl": "https://asurascans.com/browse?page=@&sort=newest",
+        "manh_ItemPageN": 1
+      }
+    ]
+  },
+  "manh_SearchConfig": {
+    "manh_PreUrl": "https://asurascans.com/comics/@",
+    "manh_PreUrl1": "https://api.asurascans.com/api/series/@/chapters",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": 1,
+    "manh_RequestIsGet": 1,
+    "manh_ClassParser": {
+      "manh_ParListStr": "//*[@id='series-grid']/*[contains(concat(' ',normalize-space(@class),' '),' series-card ')]",
+      "manh_ParName": ".//h3",
+      "manh_ParImg": ".//img/@src",
+      "manh_ParDetailUrl": ".//a/@href&/comics/([^/?]+)-[^/?-]+/?$#1"
+    },
+    "manh_SearchUrl": "https://asurascans.com/browse?page=#&q=@",
+    "manh_PageN": 1,
+    "manh_SearchWordParseType": 1
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://api.asurascans.com/api/series/#/chapters/@",
+    "manh_RequestIsGet": 1,
+    "manh_RequestHtml": 0,
+    "manh_RequestHtml1": 0,
+    "manh_ChapterParserType": 1,
+    "manh_ChapterNodeArr": [
+      "data"
+    ],
+    "manh_ListSort": 1,
+    "manh_DetailParser": {
+      "manh_ParSep": "/",
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParChapterName1": "Chapter &&number$$$",
+      "manh_ParChapterUpA": "number"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": 1,
+    "manh_ReferType": 1,
+    "manh_ReferUrl": "https://asurascans.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": 12,
+      "manh_ParList": "\"pages\"\\s*:\\s*(\\[(?:[^\\[\\]\"]|\"(?:\\\\.|[^\"\\\\])*\"|\\[(?:[^\\[\\]\"]|\"(?:\\\\.|[^\"\\\\])*\")*\\])*\\])",
+      "manh_ParImg": "\"(https?://[^\"\\s]+)\"",
+      "manh_ParImgIndex": 1,
+      "manh_ParCutRep": {
+        "\\/": "/",
+        "\\u0026": "&"
+      }
+    }
+  }
+}

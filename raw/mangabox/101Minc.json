@@ -1,0 +1,131 @@
+{
+  "manh_ConfigName": "101Minc",
+  "manh_ConfigType": "1",
+  "manh_ConfigId": "6065",
+  "manh_ConfigUrl": "https://www.101minc.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "玄幻小说",
+        "manh_ItemUrl": "https://www.101minc.com/novelsort_1_@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠小说",
+        "manh_ItemUrl": "https://www.101minc.com/novelsort_2_@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市小说",
+        "manh_ItemUrl": "https://www.101minc.com/novelsort_3_@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "军事小说",
+        "manh_ItemUrl": "https://www.101minc.com/novelsort_4_@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游小说",
+        "manh_ItemUrl": "https://www.101minc.com/novelsort_5_@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻小说",
+        "manh_ItemUrl": "https://www.101minc.com/novelsort_6_@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑小说",
+        "manh_ItemUrl": "https://www.101minc.com/novelsort_7_@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女生小说",
+        "manh_ItemUrl": "https://www.101minc.com/novelsort_8_@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他小说",
+        "manh_ItemUrl": "https://www.101minc.com/novelsort_9_@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "完本小说",
+        "manh_ItemUrl": "https://www.101minc.com/novelfull_@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.101minc.com@index.html",
+    "manh_ImgPreUrl": "https://www.101minc.com@",
+    "manh_RequestIsHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[contains(concat(' ', normalize-space(@class), ' '), ' newbox ')]//li",
+      "manh_ParName": "div[@class='newnav']/h3/a",
+      "manh_ParAuthor": "div[@class='newnav']/div[@class='labelbox']/label[1]",
+      "manh_ParUpdateState": "div[@class='newnav']/div[@class='labelbox']/label[3]",
+      "manh_ParIntro": "div[@class='newnav']/ol",
+      "manh_ParImg": "a[@class='imgbox']/img/@src",
+      "manh_ParDetailUrl": "a[@class='imgbox']/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+    },
+    "manh_SearchUrl": "https://www.101minc.com/modules/article/search.php?searchkey=@&searchtype=all&submit=Search",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.101minc.com@index.html",
+    "manh_ImgPreUrl": "https://www.101minc.com@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchIsNone": "99",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[contains(concat(' ', normalize-space(@class), ' '), ' newbox ')]//li",
+      "manh_ParName": "div[@class='newnav']/h3/a",
+      "manh_ParAuthor": "div[@class='newnav']/div[@class='labelbox']/label[1]",
+      "manh_ParUpdateState": "div[@class='newnav']/div[@class='labelbox']/label[3]",
+      "manh_ParIntro": "div[@class='newnav']/ol",
+      "manh_ParImg": "a[@class='imgbox']/img/@src",
+      "manh_ParDetailUrl": "a[@class='imgbox']/@href&'([^']*)'#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.101minc.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='allchapter']/ul/li",
+      "manh_ParAuthor": "//meta[@property='book:tag'][2]/@content",
+      "manh_ParUpdate": "//meta[@property='og:updated_time']/@content",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParImg": "//meta[@property='og:image']/@content",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_PreUrl": "https://www.101minc.com",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParContent": "//div[@id='article']",
+      "manh_ParNextChapterUrl": "//a[@id='next_url']/@href",
+      "manh_ParFifterArr": [
+        "101minc.com"
+      ]
+    }
+  }
+}

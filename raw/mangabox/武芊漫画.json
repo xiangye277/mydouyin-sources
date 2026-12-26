@@ -1,0 +1,155 @@
+{
+  "manh_ConfigName": "武芊漫画",
+  "manh_ConfigId": "351",
+  "manh_ConfigUrl": "https://comic.mkzcdn.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=2",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=3",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=4",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=8",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "架空",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=9",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=10",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=12",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=13",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=14",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=15",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=17",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=19",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://comic.mkzcdn.com/search/filter/?audience=0&order=3&page_num=@&page_size=18&theme_id=20",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://comic.mkzcdn.com/chapter/v1/?comic_id=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "0",
+    "manh_NodeArr": [
+      "data",
+      "list"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParAuthor": "author_title",
+      "manh_ParUpdateState": "chapter_title",
+      "manh_ParIntro": "feature",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover",
+      "manh_ParDetailUrl": "comic_id"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://comic.mkzcdn.com/search/keyword/?keyword=@&page_num=1&page_size=20",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://comic.mkzcdn.com/chapter/v1/?comic_id=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "0",
+    "manh_SearchWordParseType": "1",
+    "manh_NodeArr": [
+      "data",
+      "list"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParAuthor": "author_title",
+      "manh_ParUpdateState": "chapter_title",
+      "manh_ParIntro": "feature",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover",
+      "manh_ParDetailUrl": "comic_id"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://comic.mkzcdn.com/chapter/content/?chapter_id=@&comic_id=$",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "0",
+    "manh_ListSort": "0",
+    "manh_InNodeArr": [
+      "data"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "",
+      "manh_ParChapterName": "title",
+      "manh_ParChapterUpA": "chapter_id",
+      "manh_ParChpaterUpZ": "&comic_id=(.*?)$#1"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "0",
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParImg": "image",
+      "manh_ParFifterArr": [
+        "mkzcdn.com"
+      ]
+    }
+  }
+}

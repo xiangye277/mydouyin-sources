@@ -1,0 +1,238 @@
+{
+  "manh_ConfigName": "优酷漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "348",
+  "manh_CflareType": "1",
+  "manh_ConfigUrl": "https://m.ykmh.net",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://m.ykmh.net/list/rexue/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://m.ykmh.net/list/gedou/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "https://m.ykmh.net/list/xianxia/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://m.ykmh.net/list/wuxia/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://m.ykmh.net/list/maoxian/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://m.ykmh.net/list/qihuan/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://m.ykmh.net/list/gufeng/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://m.ykmh.net/list/lishi/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "霸总",
+        "manh_ItemUrl": "https://m.ykmh.net/list/bazong/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://m.ykmh.net/list/aiqing/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://m.ykmh.net/list/chunai/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://m.ykmh.net/list/xiaoyuan/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://m.ykmh.net/list/jingji/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爆笑",
+        "manh_ItemUrl": "https://m.ykmh.net/list/baoxiao/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://m.ykmh.net/list/baihe/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://m.ykmh.net/list/zhiyu/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "虐心",
+        "manh_ItemUrl": "https://m.ykmh.net/list/nuexin/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "颜艺",
+        "manh_ItemUrl": "https://m.ykmh.net/list/yanyi/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://m.ykmh.net/list/danmei/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://m.ykmh.net/list/kongbu/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://m.ykmh.net/list/lingyi/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "https://m.ykmh.net/list/shengui/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://m.ykmh.net/list/lizhi/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://m.ykmh.net/list/zhichang/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://m.ykmh.net/list/dushi/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国产",
+        "manh_ItemUrl": "https://m.ykmh.net/list/guochanmanhua/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩国",
+        "manh_ItemUrl": "https://m.ykmh.net/list/hanguo/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日本",
+        "manh_ItemUrl": "https://m.ykmh.net/list/riben/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美",
+        "manh_ItemUrl": "https://m.ykmh.net/list/oumeimanhua/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://m.ykmh.net/list/qita/click/@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='comic-items']/li",
+      "manh_ParName": "a[2]",
+      "manh_ParIntro": "span/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://m.ykmh.net/search/?keywords=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='UpdateList']/div",
+      "manh_ParName": "div[2]/a",
+      "manh_ParUpdateState": "div[2]/p/a",
+      "manh_ParIntro": "a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://m.ykmh.net@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='chapter-warp']/mip-showmore/ul/li",
+      "manh_ParAuthor": "//div[@class='sub_r autoHeight']/p/a",
+      "manh_ParUpdate": "//div[@class='sub_r autoHeight']/p[4]/span[2]",
+      "manh_ParIntro": "//div[@class='mip-showmore-abstract']",
+      "manh_ParChapterName": "a/span",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://m.ykmh.net@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='imgBox']/ul/li",
+      "manh_ParName": "a[2]",
+      "manh_ParIntro": "span/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/mip-img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "SinConf.resHost[0].domain",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://m.ykmh.net/",
+    "manh_ContentParser": {
+      "manh_ParserType": "1",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "chapterImages.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "ykmh.net"
+      ]
+    }
+  }
+}

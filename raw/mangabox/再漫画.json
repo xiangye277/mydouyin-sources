@@ -1,0 +1,215 @@
+{
+  "manh_ConfigName": "再漫画",
+  "manh_ConfigId": "360",
+  "manh_ConfigUrl": "https://manhua.zaimanhua.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=0&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=3262&theme=0&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少女",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=3263&theme=0&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青年",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=3264&theme=0&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=1&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=2&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=3&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=4&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=5&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=6&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=7&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=8&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=22&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=9&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=11&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=13&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=14&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=15&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宅系",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=16&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=17&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=18&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=19&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=20&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=21&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=23&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://manhua.zaimanhua.com/api/v1/comic1/filter?timestamp=!!&sortType=0&page=@&size=18&status=0&audience=0&theme=24&cate=0&firstLetter",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://manhua.zaimanhua.com/api/v1/comic1/comic/detail?channel=pc&app_name=zmh&version=1.0.0&timestamp=!!&uid=113119197&comic_py=@",
+    "manh_NodeArr": [
+      "data",
+      "comicList"
+    ],
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_ClassParser": {
+      "manh_ParName": "name",
+      "manh_ParIntro": "last_update_chapter_name",
+      "manh_ParImg": "cover",
+      "manh_ParDetailUrl": "comic_py"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://manhua.zaimanhua.com/dynamic/@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://manhua.zaimanhua.com/api/v1/comic2/comic/detail?channel=pc&app_name=zmh&version=1.0.0&timestamp=!!&uid=0&id=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='update_con autoHeight']/li",
+      "manh_ParName": "p/a",
+      "manh_ParUpdateState": "p[2]",
+      "manh_ParIntro": "a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href&details/(.*?)$#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://manhua.zaimanhua.com/api/v1/comic1/chapter/detail?channel=pc&app_name=zmh&version=1.0.0&timestamp=!!&uid=113119197&comic_id=~~&chapter_id=@",
+    "manh_ImgPreUrl": "@",
+    "manh_ChapterParserType": "1",
+    "manh_ListSort": "1",
+    "manh_DetailNodeArr": [
+      "data",
+      "comicInfo"
+    ],
+    "manh_ChapterNodeArr": [
+      "data",
+      "comicInfo",
+      "chapterList",
+      "data"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParAuthor": "types",
+      "manh_ParUpdate": "status",
+      "manh_ParIntro": "description",
+      "manh_ParDetailId": "id",
+      "manh_ParChapterName": "chapter_title",
+      "manh_ParChapterUpA": "chapter_id"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_NodeArr": [
+      "data",
+      "chapterInfo",
+      "page_url"
+    ],
+    "manh_ContentParser": {
+      "manh_ParserType": "15",
+      "manh_ParFifterArr": [
+        "zaimanhua.com"
+      ]
+    }
+  }
+}

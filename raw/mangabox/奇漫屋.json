@@ -1,0 +1,207 @@
+{
+  "manh_ConfigName": "奇漫屋",
+  "manh_ConfigId": "332",
+  "manh_ConfigUrl": "https://www.qimanwu.app",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "咚漫",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/529/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "原创",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/531/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异形",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/532/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "偶像",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/533/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "歌舞",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/534/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青春",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/539/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "西幻",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/540/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/541/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/543/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战斗",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/545/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/547/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/548/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "总裁",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/551/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/553/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/556/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/558/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/559/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/560/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "复仇",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/tags/563/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/list/1/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/list/3/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/list/3/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美漫",
+        "manh_ItemUrl": "https://www.qimanwu.app/category/list/4/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.qimanwu.app@",
+    "manh_ImgPreUrl": "https://www.qimanwu.app@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='list']/div",
+      "manh_ParName": "div[2]/p/a",
+      "manh_ParIntro": "div/a[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.qimanwu.app/index.php/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.qimanwu.app@",
+    "manh_ImgPreUrl": "https://www.qimanwu.app@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='bookList_2']/div",
+      "manh_ParName": "p/a",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "p[2]/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.qimanwu.app@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ChapterParserType": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapterlistload']/div/a",
+      "manh_ParAuthor": "//div[@class='ib info']/p[2]/span",
+      "manh_ParUpdate": "//div[@class='topBar']/span",
+      "manh_ParIntro": "//p[@class='content']",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "https://www.qimanwu.app@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='bookList_1']/div",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "div/div/a/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/img/@src",
+      "manh_ParDetailUrl": "p/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "https://img1.baipiaoguai.org",
+    "manh_ReferType": "2",
+    "manh_ReferUrl": "https://www.qimanwu.app/",
+    "manh_ContentParser": {
+      "manh_ParBeforeTime": "3",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "qimanwu.app"
+      ]
+    }
+  }
+}

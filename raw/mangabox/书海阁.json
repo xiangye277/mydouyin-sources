@@ -1,0 +1,143 @@
+{
+  "manh_ConfigName": "书海阁",
+  "manh_ConfigId": "6069",
+  "manh_ConfigType": "1",
+  "manh_ConfigUrl": "https://book.washai.net",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部作品",
+        "manh_ItemUrl": "https://book.washai.net/book/bookclass.html?page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "人气榜",
+        "manh_ItemUrl": "https://book.washai.net/book/book_ranking.html?type=0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "新书榜",
+        "manh_ItemUrl": "https://book.washai.net/book/book_ranking.html?type=1",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "更新榜",
+        "manh_ItemUrl": "https://book.washai.net/book/book_ranking.html?type=2",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "评论榜",
+        "manh_ItemUrl": "https://book.washai.net/book/book_ranking.html?type=3",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻奇幻",
+        "manh_ItemUrl": "https://book.washai.net/book/bookclass.html?c=1&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠仙侠",
+        "manh_ItemUrl": "https://book.washai.net/book/bookclass.html?c=2&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市言情",
+        "manh_ItemUrl": "https://book.washai.net/book/bookclass.html?c=3&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史军事",
+        "manh_ItemUrl": "https://book.washai.net/book/bookclass.html?c=4&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻灵异",
+        "manh_ItemUrl": "https://book.washai.net/book/bookclass.html?c=5&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游竞技",
+        "manh_ItemUrl": "https://book.washai.net/book/bookclass.html?c=6&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女生频道",
+        "manh_ItemUrl": "https://book.washai.net/book/bookclass.html?c=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "次元同人",
+        "manh_ItemUrl": "https://book.washai.net/book/bookclass.html?c=8&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://book.washai.net/book/indexList/@/1.html",
+    "manh_ImgPreUrl": "https://book.washai.net@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//article[@class='classBookCard' or @class='rankCard']",
+      "manh_ParName": ".//h3/a",
+      "manh_ParDetailUrl": ".//h3/a/@href&/book/([0-9]+)\\.html#1",
+      "manh_ParAuthor": ".//p[contains(@class,'Author')]/a",
+      "manh_ParImg": ".//img/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParIntro": ".//p[contains(@class,'Desc')]"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://book.washai.net/book/bookclass.html?k=@&page=#",
+    "manh_SearchWordParseType": "1",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://book.washai.net/book/indexList/@/1.html",
+    "manh_ImgPreUrl": "https://book.washai.net@",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//article[@class='classBookCard' or @class='rankCard']",
+      "manh_ParName": ".//h3/a",
+      "manh_ParDetailUrl": ".//h3/a/@href&/book/([0-9]+)\\.html#1",
+      "manh_ParAuthor": ".//p[contains(@class,'Author')]/a",
+      "manh_ParImg": ".//img/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParIntro": ".//p[contains(@class,'Desc')]"
+    },
+    "manh_RequestIsHtml": "1",
+    "manh_RequestIsGet": "1"
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://book.washai.net@",
+    "manh_ImgPreUrl": "https://book.washai.net@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//*[@id='bookIndexList']//li/a",
+      "manh_ParChpaterUrl": "./@href",
+      "manh_ParChapterName": ".&^\\s*(.*?)\\s*(?:\\[免费\\])?\\s*$#1",
+      "manh_ParIntro": "//*[@id='bookDesc']",
+      "manh_ParAuthor": "//*[@id='bookAuthor']",
+      "manh_ParImg": "//*[@id='bookCoverImg']/@src",
+      "manh_ParMoreType": "99",
+      "manh_ParBookMlList": "//nav[@id='reader-pages']/a",
+      "manh_ParMoreMlName": ".",
+      "manh_ParMoreMlUrl": "./@href",
+      "manh_ParList1": "(() => {\n    const pager = document.getElementById('indexPager');\n    if (!pager && document.readyState === 'loading') return '';\n    if (!pager) return document.documentElement.outerHTML;\n    const size = Number(pager.dataset.pageSize);\n    const total = Number(pager.dataset.total);\n    const id = pager.dataset.bookId;\n    if (!id || size <= 0 || !Number.isFinite(total) || !Number.isFinite(size)) return document.documentElement.outerHTML;\n    const pages = document.createElement('nav');\n    pages.id = 'reader-pages';\n    for (let page = 1; page <= Math.ceil(total / size); page++) {\n        const link = pages.appendChild(document.createElement('a'));\n        link.href = new URL('/book/indexList/' + id + '/' + page + '.html', location.origin).href;\n        link.textContent = '第' + page + '页';\n    }\n    const copy = document.documentElement.cloneNode(true);\n    copy.querySelector('body').appendChild(pages);\n    return copy.outerHTML;\n})()"
+    },
+    "manh_ParseType": "1",
+    "manh_MoreMlPreUrl": "@"
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "web",
+    "manh_ContentParser": {
+      "manh_ParFifterArr": [
+        "washai.net"
+      ],
+      "manh_ParWebIsFin": "1",
+      "manh_ParAfterTime": "3",
+      "manh_ParList": "(() => {\n    const body = document.querySelector('#showReading .readChapterPrimaryBlock .readChapterAppendBody');\n    if (!body || body.textContent.trim() === '本章暂无内容') return '';\n    return body.outerHTML;\n})()",
+      "manh_ParContent": "//div[@class='readChapterAppendBody']"
+    }
+  }
+}

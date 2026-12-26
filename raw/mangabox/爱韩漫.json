@@ -1,0 +1,212 @@
+{
+  "manh_ConfigName": "爱韩漫",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "470",
+  "manh_ConfigUrl": "https://www.ihanman.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.ihanman.com/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/rexue/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/xianxia/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/xuanhuan/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/dushi/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/maoxian/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/wuxia/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/gedou/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/kehuan/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异能",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/yineng/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/chongsheng/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/tuili/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/xuanyi/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/jingji/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/gaoxiao/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/kongbu/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/shenghuo/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/xiaoyuan/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/lianai/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/baihe/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.ihanman.com/all/theme/danmei/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://www.ihanman.com/all/area/guonei/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://www.ihanman.com/all/area/riben/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.ihanman.com/all/area/hanguo/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美漫",
+        "manh_ItemUrl": "https://www.ihanman.com/all/area/oumei/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.ihanman.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='columns is-multiline']/div",
+      "manh_ParName": "div/div[2]/a",
+      "manh_ParIntro": "div/div[2]/ul/li[4]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/@data-original",
+      "manh_ParDetailUrl": "div/div[2]/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.ihanman.com/search?q=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.ihanman.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='columns is-multiline']/div",
+      "manh_ParName": "div/div[2]/a",
+      "manh_ParUpdateState": "div/div[2]/ul/li[2]/a/span",
+      "manh_ParIntro": "div/div[2]/ul/li[4]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/@data-original",
+      "manh_ParDetailUrl": "div/div[2]/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.ihanman.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='comic-chapters']/li",
+      "manh_ParAuthor": "//div[@class='metas-body']/span",
+      "manh_ParUpdate": "//div[@class='metas-body']/span[6]/span",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.ihanman.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='cell comic-item']",
+      "manh_ParName": "a/div[2]",
+      "manh_ParIntro": "p",
+      "manh_ParImg": "a/div/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "params.images_domain.toString()",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.ihanman.com/",
+    "manh_ContentParser": {
+      "manh_ParBeforeTime": "3",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "params.chapter_images.join()",
+      "manh_ParSep": ",",
+      "manh_ParSep1": "//",
+      "manh_ParFifterArr": [
+        "ihanman.com"
+      ]
+    }
+  }
+}

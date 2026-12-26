@@ -1,0 +1,244 @@
+{
+  "manh_ConfigName": "MangaFire",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "407",
+  "manh_ConfigUrl": "https://mangafire.to",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "All",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=1&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=78&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Avant Garde",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=3&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Boys Love",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=4&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=5&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Demons",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=77&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=6&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=7&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=79&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Girls Love",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=9&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Gourmet",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=10&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=11&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=530&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Isekai",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=13&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Iyashikei",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=531&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Josei",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=15&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Kids",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=532&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Magic",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=539&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mecha",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=19&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Military",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=535&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Music",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=21&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=22&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Parody",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=23&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Romance",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=26&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "School",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=73&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Seinen",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=537&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shoujo",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=30&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shounen",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=31&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Space",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=33&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sports",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=34&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Suspense",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=37&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Thriller",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=38&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Vampire",
+        "manh_ItemUrl": "https://mangafire.to/filter?keyword=&genre%5B0%5D=39&sort=most_viewed&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://mangafire.to@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='original card-lg']/div",
+      "manh_ParName": "div/div/a",
+      "manh_ParIntro": "div/div/ul/li/a/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://mangafire.to/filter?keyword=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://mangafire.to@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='original card-lg']/div",
+      "manh_ParName": "div/div/a",
+      "manh_ParUpdateState": "div/div/ul/li/a/span[2]",
+      "manh_ParIntro": "div/div/ul/li/a/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://mangafire.to@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='scroll-sm']/li",
+      "manh_ParAuthor": "//div[@class='col box-des']/div[2]/div/span/a",
+      "manh_ParUpdate": "//meat[@property='og:comic:update_time']/@content",
+      "manh_ParIntro": "//meat[@name='description']/@content",
+      "manh_ParChapterName": "a/span",
+      "manh_ParChpaterUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://mangafire.to/",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParWebIsFin": "1",
+      "manh_ParserType": "1000",
+      "manh_ParSep1": "default_cover,close,logo,.svg,favicon",
+      "manh_ParFifterArr": [
+        "mangafire.to"
+      ]
+    }
+  }
+}

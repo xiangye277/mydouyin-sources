@@ -1,0 +1,181 @@
+{
+  "manh_ConfigName": "MangaPark1",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "482",
+  "manh_ConfigUrl": "https://mangapark1.com/",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=action&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=adventure&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "AvantGarde",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=avant-garde&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "BoysLove",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=boys-love&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=comedy&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Demons",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=demons&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=drama&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=ecchi&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=fantasy&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "GirlsLove",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=girls-love&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Gourmet",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=gourmet&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=harem&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=horror&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Isekai",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=isekai&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Iyashikei",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=iyashikei&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Josei",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=josei&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Kids",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=kids&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Magic",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=magic&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=mystery&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "School",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=school&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sports",
+        "manh_ItemUrl": "https://mangapark1.com/filter?keyword=&genre%5B0%5D=sports&sort=recently_updated&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='original card-lg']/div",
+      "manh_ParName": "div/div/a",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div/ul/li/a/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/img/@data-src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://mangapark1.com/filter?keyword=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='original card-lg']/div",
+      "manh_ParName": "div/div/a",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div/ul/li/a/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/img/@data-src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@id='chapter-list']/li",
+      "manh_ParAuthor": "//a[@itemprop='author']",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "a/@title",
+      "manh_ParChpaterUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://mangapark1.com/",
+    "manh_ContentParser": {
+      "manh_ParList": "//div[@class='chapter-images']/div/div",
+      "manh_ParImg": "div/img/@data-src",
+      "manh_ParFifterArr": [
+        "mangapark1.com"
+      ]
+    }
+  }
+}

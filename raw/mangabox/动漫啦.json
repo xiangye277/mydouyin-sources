@@ -1,0 +1,153 @@
+{
+  "manh_ConfigName": "动漫啦",
+  "manh_ConfigId": "496",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "https://m.dongman.la",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "最近更新",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/serial/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日本",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/japan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "港台",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/hongkongtaiwan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/oumei/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国产",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/guochan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/hanguo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "已完结",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/finish/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年热血",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/node/2/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少女爱情",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/node/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠格斗",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/node/4/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻魔法",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/node/8/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探悬疑",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/node/6/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "幽默搞笑",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/node/7/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖灵异",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/node/1/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技体育",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/node/5/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美百合",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/node/10/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他漫画",
+        "manh_ItemUrl": "https://m.dongman.la/manhua/node/9/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://m.dongman.la@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//li[div/h2/a[starts-with(@href,'/manhua/detail/')]]",
+      "manh_ParName": "div/h2/a",
+      "manh_ParIntro": "div/p",
+      "manh_ParImg": "a/div/img[starts-with(@src,'https://')]/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParDetailUrl": "div/h2/a/@href",
+      "manh_ParUpdateState": "div/div/span/a[starts-with(@href,'/manhua/chapter/')]"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://m.dongman.la/manhua/so/@/#.html",
+    "manh_PageN": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_RequestIsGet": "1",
+    "manh_PreUrl": "https://m.dongman.la@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//li[div/h2/a[starts-with(@href,'/manhua/detail/')]]",
+      "manh_ParName": "div/h2/a",
+      "manh_ParIntro": "div/p",
+      "manh_ParImg": "a/div/img[starts-with(@src,'https://')]/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParDetailUrl": "div/h2/a/@href",
+      "manh_ParUpdateState": "div/div/span/a[starts-with(@href,'/manhua/chapter/')]"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://m.dongman.la@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapterList']/a[@href]",
+      "manh_ParAuthor": "//p[@class='detail-meta']/a[starts-with(@href,'/manhua/author/')]",
+      "manh_ParIntro": "//p[@itemprop='description']",
+      "manh_ParUpdate": "//p[@class='detail-meta'][contains(.,'更新于')]",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "2",
+    "manh_ContentParser": {
+      "manh_ParList": "//main[@data-reading]//img[@data-src]",
+      "manh_ParImg": "./@data-src"
+    }
+  }
+}

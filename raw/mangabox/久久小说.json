@@ -1,0 +1,145 @@
+{
+  "manh_ConfigName": "久久小说",
+  "manh_ConfigType": "1",
+  "manh_ConfigId": "6047",
+  "manh_ConfigUrl": "http://www.ddxs99.cc",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/wuxiaxianxia/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "言情",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/yanqing/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/xuanhuan/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/dushi/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/chuanyue/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/kehuanxiaoshuo/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/wangyou/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同人",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/tongren/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/lishi/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "惊悚",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/jingsong/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/chongsheng/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "http://www.ddxs99.cc/class/danmei/@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "http://www.ddxs99.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='category-div']",
+      "manh_ParName": "div/div/a/h3",
+      "manh_ParIntro": "div/div[2]",
+      "manh_ParImg": "a/img/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "http://www.ddxs99.cc/search/",
+    "manh_PageN": "1",
+    "manh_PreUrl": "http://www.ddxs99.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "0",
+    "manh_Params": {
+      "searchkey": "@",
+      "Submit": ""
+    },
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='category-div']",
+      "manh_ParName": "div/div/a/h3",
+      "manh_ParUpdateState": "div/div/span",
+      "manh_ParIntro": "div/div[2]",
+      "manh_ParImg": "a/img/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "http://www.ddxs99.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='info-chapters flex flex-wrap']/a",
+      "manh_ParAuthor": "//meta[@name='og:novel:author']/@content",
+      "manh_ParUpdate": "//meta[@name='og:novel:update_time']/@content",
+      "manh_ParIntro": "//meta[@name='og:description']/@content",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href",
+      "manh_ParChpaterRemoveNum": "9"
+    },
+    "manh_PreUrl_Recom": "http://www.ddxs99.cc@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='info-commend']/a",
+      "manh_ParName": ".",
+      "manh_ParIntro": "",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_NextPreUrl": "http://www.ddxs99.cc",
+    "manh_ContentParser": {
+      "manh_ParContent": "//article[@class='content']",
+      "manh_ParNextChapterUrl": "//a[@id='next_url']/@href",
+      "manh_ParNextSep": "_",
+      "manh_ParNextSepType": "1",
+      "manh_ParFifterArr": [
+        "ddxs99.cc"
+      ]
+    }
+  }
+}

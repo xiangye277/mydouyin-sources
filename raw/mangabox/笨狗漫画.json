@@ -1,0 +1,228 @@
+{
+  "manh_ConfigName": "笨狗漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "244",
+  "manh_ConfigUrl": "https://m.bengou.co",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.5 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://m.bengou.co/rexue/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://m.bengou.co/kehuan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://m.bengou.co/jingji/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://m.bengou.co/gaoxiao/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://m.bengou.co/tuili/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://m.bengou.co/kongbu/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://m.bengou.co/danmei/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://m.bengou.co/lianai/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://m.bengou.co/shenghuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://m.bengou.co/zhanzheng/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://m.bengou.co/maoxian/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://m.bengou.co/mohuan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://m.bengou.co/xuanhuan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://m.bengou.co/xiaoyuan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://m.bengou.co/xuanyi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://m.bengou.co/chuanyue/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://m.bengou.co/hougong/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://m.bengou.co/dushi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://m.bengou.co/wuxia/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://m.bengou.co/baihe/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "僵尸",
+        "manh_ItemUrl": "https://m.bengou.co/jiangshi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "血腥",
+        "manh_ItemUrl": "https://m.bengou.co/xuexing/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "复仇",
+        "manh_ItemUrl": "https://m.bengou.co/fuchou/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://m.bengou.co/lingyi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://m.bengou.co/gufeng/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "https://m.bengou.co/xianxia/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "暗黑",
+        "manh_ItemUrl": "https://m.bengou.co/anhei/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "节操",
+        "manh_ItemUrl": "https://m.bengou.co/jiecao/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://m.bengou.co@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='listbody']/li",
+      "manh_ParName": "a[2]",
+      "manh_ParAuthor": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://m.bengou.co/statics/search.aspx?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://m.bengou.co@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='listbody']/li",
+      "manh_ParName": "a[2]",
+      "manh_ParAuthor": "",
+      "manh_ParIntro": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://m.bengou.co@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='list']/ul/li",
+      "manh_ParAuthor": "//p[@class='txtItme'][2]",
+      "manh_ParUpdate": "//p[@class='txtItme'][4]/span[2]",
+      "manh_ParIntro": "//p[@class='txtDesc autoHeight']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://m.bengou.co@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='imgBox']/ul/li",
+      "manh_ParName": "a[2]",
+      "manh_ParAuthor": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 16_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.5 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "0",
+    "manh_ContentParser": {
+      "manh_ParserType": "4",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "&qTcms_S_m_murl_e=\"(.*?)\"#1",
+      "manh_ParSep": "$qingtiandy$",
+      "manh_ParImgUrlRepDic": {
+        "manhua.qpic.cn": "manhua.acimg.cn"
+      },
+      "manh_ParFifterArr": [
+        "bengou.co"
+      ]
+    }
+  }
+}

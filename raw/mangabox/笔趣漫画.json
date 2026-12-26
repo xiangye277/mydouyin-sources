@@ -1,0 +1,354 @@
+{
+  "manh_ConfigName": "笔趣漫画",
+  "manh_ConfigId": "353",
+  "manh_ConfigUrl": "https://biqumh.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/6/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/7/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/8/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "霸总",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/9/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/10/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/11/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/12/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/13/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/14/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/15/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/16/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/17/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/18/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/19/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/20/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "动作",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/21/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同人",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/22/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/23/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/24/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "架空",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/25/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/26/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/27/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/28/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/29/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "真人",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/30/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/31/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日常",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/49/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其它",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/50/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/51/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/52/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/53/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/54/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/55/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/56/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "总裁",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/57/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/58/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异能",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/59/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/60/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/61/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒險",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/62/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "熱血",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/63/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "熱血",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/64/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "異能",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/65/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "戀愛",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/66/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古風",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/67/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武俠",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/68/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "劇情",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/69/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韓漫",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/70/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格鬥",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/71/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "戰爭",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/72/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "純愛",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/73/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "懸疑",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/74/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "總裁",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/75/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "後宮",
+        "manh_ItemUrl": "https://biqumh.com/index.php/category/tags/76/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://biqumh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='cate-comic-list clearfix']/div",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "p[2]/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://biqumh.com/index.php/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://biqumh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='cate-comic-list clearfix']/div",
+      "manh_ParName": "p/a",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "p[2]/a",
+      "manh_ParIntro": "a/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://biqumh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='chapter__list clearfix']/ul/li",
+      "manh_ParAuthor": "//div[@class='comic-author']/span/a",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//p[@class='intro-total']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://biqumh.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='slide-wrapper']/div",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "div/div",
+      "manh_ParImg": "div/a/img/@data-original",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='rd-article-wr clearfix']/div",
+      "manh_ParImg": "img/@data-original",
+      "manh_ParImgUrlRepDic": {
+        "meishaonianbangjiashijian-aojianyixi2/0/": ""
+      },
+      "manh_ParFifterArr": [
+        "biqumh.com"
+      ]
+    }
+  }
+}

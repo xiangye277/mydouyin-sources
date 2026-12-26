@@ -1,0 +1,252 @@
+{
+  "manh_ConfigName": "WeebCentral",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "481",
+  "manh_ConfigUrl": "https://weebcentral.com",
+  "manh_CflareType": "1",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Action&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Adult",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Adult&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Adventure&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Comedy&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Doujinshi",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Doujinshi&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Drama&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Ecchi&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Fantasy&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Gender Bender",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Gender+Bender&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Harem&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Hentai",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Hentai&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Historical",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Historical&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Horror&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Isekai",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Isekai&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Josei",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Josei&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Lolicon",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Lolicon&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Martial Arts",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Martial+Arts&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Mature",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Mature&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Mecha",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Mecha&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Mystery&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Psychological",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Psychological&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Romance",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Romance&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "School Life",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=School+Life&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Sci-fi",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Sci-fi&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Seinen",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Seinen&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Shotacon",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Shotacon&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Shoujo",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Shoujo&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Shounen",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Shounen&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Smut",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Smut&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Sports",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Sports&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Supernatural",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Supernatural&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Tragedy",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Tragedy&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Yaoi",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Yaoi&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Yuri",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Yuri&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "Other",
+        "manh_ItemUrl": "https://weebcentral.com/search/data?limit=32&offset=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&excluded_tag=Other&display_mode=Full+Display",
+        "manh_ItemPageN": "0"
+      }
+    ],
+    "manh_PreUrl": "https://weebcentral.com/series/@/full-chapter-list",
+    "manh_ImgPreUrl": "@",
+    "manh_UrlParseType": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParLimitN": "32",
+      "manh_ParListStr": "//article[@class='bg-base-300 flex gap-4 p-4']",
+      "manh_ParName": "section[2]/div/span[3]/a",
+      "manh_ParIntro": "section[2]/div[4]/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "section/a/article/picture/source/@srcset",
+      "manh_ParDetailUrl": "section/a/@href&series/(.*?)/#1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://weebcentral.com/search/data?author=&text=@&sort=Best+Match&order=Descending&official=Any&anime=Any&adult=Any&display_mode=Full+Display",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://weebcentral.com/series/@/full-chapter-list",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//article[@class='bg-base-300 flex gap-4 p-4']",
+      "manh_ParName": "section[2]/div/span[3]/a",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "section[2]/div[4]/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "section/a/article/picture/source/@srcset",
+      "manh_ParDetailUrl": "section/a/@href&series/(.*?)/#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://weebcentral.com@/images?is_prev=False&current_page=1&reading_style=long_strip",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='flex items-center']",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "",
+      "manh_ParChapterName": "a/span[2]/span",
+      "manh_ParChpaterUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.mangakakalot.gg/",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "//section/img",
+      "manh_ParImg": "./@src",
+      "manh_ParFifterArr": [
+        "mangakakalot.gg"
+      ]
+    }
+  }
+}

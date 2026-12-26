@@ -1,0 +1,249 @@
+{
+  "manh_ConfigName": "JF",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "388",
+  "manh_ConfigUrl": "https://jestful.net",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Action&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adult",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Adult&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Adventure&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Comedy&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Drama&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Ecchi&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Fantasy&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Gender Bender",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Gender+Bender&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Harem&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Historical",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Historical&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Horror&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Martial Art",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Martial+Art&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mature",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Mature&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mecha",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Mecha&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Mystery&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Psychological",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Psychological&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Romance",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Romance&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "School Life",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=School+Life&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sci-fi",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Sci-fi&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Seinen",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Seinen&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shoujo",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Shoujo&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shounen",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Shounen&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Slice of Life",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Slice+of+Life&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sports",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Sports&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Supernatural",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Supernatural&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Tragedy",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Tragedy&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Yuri",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Yuri&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Demons",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Demons&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Josei",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Josei&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Magic",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Magic&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Smut",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Smut&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Isekai",
+        "manh_ItemUrl": "https://jestful.net/manga-list.html?listType=pagination&page=@&artist=&author=&group=&m_status=&name=&genre=Isekai&ungenre=&sort=views&sort_type=DESC",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://jestful.net/eNhlt3LaJGaIl6TgkKfH9FbuK.lstc?slug=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='bodythumb']/div",
+      "manh_ParName": "div[2]/a/h3",
+      "manh_ParIntro": "div/div/div/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/div/@data-bg",
+      "manh_ParDetailUrl": "div/a/@href&hwms-(.*?).html#1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://jestful.net/manga-list.html?name=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://jestful.net/eNhlt3LaJGaIl6TgkKfH9FbuK.lstc?slug=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='bodythumb']/div",
+      "manh_ParName": "div[2]/a/h3",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div/div/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/div/@data-bg",
+      "manh_ParDetailUrl": "div/a/@href&hwms-(.*?).html#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "Referer": "https://jestful.net/"
+    },
+    "manh_PreUrl": "https://jestful.net/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//table[@class='table table-hover']/tbody/tr",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "",
+      "manh_ParChapterName": "td/a/b",
+      "manh_ParChpaterUrl": "td/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36",
+      "Referer": "https://jestful.net/"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl1": "https://jestful.net/MqZ1z93iHSWUt9x5LXZKLtZBXSki0T.iog?cid=@",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://jestful.net/",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParserType": "21",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParList1": "//img[@class='chapter-img lazyload']",
+      "manh_ParImg": "./@src",
+      "manh_ParWebContentUrl": "//input[@id='chapter']/@value",
+      "manh_DelSepStr": "olimposcan2_64c3d567c09a6.png",
+      "manh_ParFifterArr": [
+        "jestful.net"
+      ],
+      "manh_ParImgUrlRepDic": {
+        "\n": "",
+        "\r": ""
+      }
+    }
+  }
+}

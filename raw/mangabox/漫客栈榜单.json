@@ -1,0 +1,78 @@
+{
+  "manh_ConfigName": "漫客栈",
+  "manh_ConfigType": "10",
+  "manh_ConfigId": "9000002",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "人气榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/popularity/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "月票榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/ticket/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "收藏榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/collection/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "独家榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/exclusive/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "新作榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/latest/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "上升榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/ascension/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "合作榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/cooperation/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热评榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/comment/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "VIP人气榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/popularity/vip/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "付费人气榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/popularity/pay/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "打赏榜",
+        "manh_ItemUrl": "https://www.mkzhan.com/top/gratuity/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.mkzhan.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='top-list__box clearfix']/div",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "p[3]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  }
+}

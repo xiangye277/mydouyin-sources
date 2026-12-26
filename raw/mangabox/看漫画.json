@@ -1,0 +1,253 @@
+{
+  "manh_ConfigName": "看漫画",
+  "manh_ConfigId": "134",
+  "manh_ConfigUrl": "https://m.kanman.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=rexue&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "运动",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=yundong&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=tuili&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=maoxian&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=gaoxiao&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=zhanzhen&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神魔",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=shenmo&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=jingji&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=xuanyi&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "社会",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=shehui&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=lianai&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宠物",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=chongwu&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "吸血",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=xixue&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萝莉",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=luoli&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=hougong&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "御姐",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=yujie&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "霸总",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=bazong&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=xuanhuan&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=gufeng&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=lishi&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "漫改",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=mangai&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "游戏",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=youxi&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=chuanyue&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=kongbu&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "真人",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=zhenren&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=kehuan&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=wuxia&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=xiuzhen&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=shenghuo&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "动作",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=dongzuo&type=4&size=48",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "防疫",
+        "manh_ItemUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=@&comic_sort=fangyi&type=4&size=48",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://m.kanman.com/api/getcomicinfo_body/?comic_id=@&search_from=&productname=aym&platformname=wap",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "0",
+    "manh_NodeArr": [
+      "data",
+      "data"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "comic_name",
+      "manh_ParAuthor": "comic_author",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "last_chapter_name",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover_img",
+      "manh_ParDetailUrl": "comic_id"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://m.kanman.com/api/getsortlist/?product_id=14&productname=kaimh&platformname=wap&page=#&comic_sort=&orderby=click&search_key=@&size=48",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://m.kanman.com/api/getcomicinfo_body/?comic_id=@&search_from=&productname=aym&platformname=wap",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "0",
+    "manh_SearchWordParseType": "1",
+    "manh_NodeArr": [
+      "data",
+      "data"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "comic_name",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "comic_author",
+      "manh_ParIntro": "last_chapter_name",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover_img",
+      "manh_ParDetailUrl": "comic_id"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://m.kanman.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "0",
+    "manh_ListSort": "1",
+    "manh_DetailNodeArr": [
+      "data"
+    ],
+    "manh_InNodeArr": [
+      "data",
+      "comic_chapter"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "comic_author",
+      "manh_ParIntro": "comic_desc",
+      "manh_ParChapterName": "chapter_name",
+      "manh_ParChapterUpA": "chapter_topic_id"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_1) AppleWebKit/537.73.11 (KHTML, like Gecko) Version/7.0.1 Safari/537.73.11",
+      "Accept-Language": "zh-CN",
+      "Accept-Encoding": "gzip, deflate",
+      "DNT": "1",
+      "Accept": "image/png, image/svg+xml, image/*;q=0.8, */*;q=0.5",
+      "Connection": "Keep-Alive"
+    },
+    "manh_ParserType": "no",
+    "manh_RequestIsHtml": "1",
+    "manh_PreUrl": "https://mhpic.cnmanhua.com",
+    "manh_PreUrl1": "https://mhpic.cnmanhua.com/",
+    "manh_SubUrl": "-smh.middle.webp",
+    "manh_ContentParser": {
+      "manh_ParserType": "2",
+      "manh_ParImg": "&current_chapter:\\{(.*?),rule:\"(.*?)\"#2",
+      "manh_ParImg1": "&current_chapter:\\{(.*?),chapter_domain:\"(.*?)\"#2",
+      "manh_ParRule": "rule",
+      "manh_ParStartPage": "start_num",
+      "manh_ParEndPage": "end_num",
+      "manh_ParSep": "{i}",
+      "manh_ParFifterArr": [
+        "kanman.com"
+      ]
+    }
+  }
+}

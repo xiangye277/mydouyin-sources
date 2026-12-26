@@ -1,0 +1,397 @@
+{
+  "manh_ConfigName": "有度文学",
+  "manh_ConfigType": "1",
+  "manh_ConfigId": "6004",
+  "manh_ConfigUrl": "https://www.youduzw.com",
+  "manh_CflareType": "1",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "百强",
+        "manh_ItemUrl": "https://www.youduzw.com/shijibaiqiang/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "智囊",
+        "manh_ItemUrl": "https://www.youduzw.com/suishenzhinang/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://www.youduzw.com/lishiyanyun/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.youduzw.com/wuxia/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.youduzw.com/xuanyi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "言情",
+        "manh_ItemUrl": "https://www.youduzw.com/yanqing/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.youduzw.com/qihuanxiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "传记",
+        "manh_ItemUrl": "https://www.youduzw.com/zhuanjihuiyi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "英文",
+        "manh_ItemUrl": "https://www.youduzw.com/yingwenduben/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "随笔",
+        "manh_ItemUrl": "https://www.youduzw.com/zawensuibi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "经言情",
+        "manh_ItemUrl": "https://www.youduzw.com/jingdianyanqing/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "经历史",
+        "manh_ItemUrl": "https://www.youduzw.com/jingdianlishi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://www.youduzw.com/zhentantuili/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "惊悚",
+        "manh_ItemUrl": "https://www.youduzw.com/jingsongxuanyi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网络",
+        "manh_ItemUrl": "https://www.youduzw.com/wangluoxuanhuan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "寓言",
+        "manh_ItemUrl": "https://www.youduzw.com/yuyantonghua/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青春",
+        "manh_ItemUrl": "https://www.youduzw.com/qingchundushi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "社会",
+        "manh_ItemUrl": "https://www.youduzw.com/shehuixinli/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "外国",
+        "manh_ItemUrl": "https://www.youduzw.com/waiguoxiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "经科幻",
+        "manh_ItemUrl": "https://www.youduzw.com/jingdiankehuan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "当代",
+        "manh_ItemUrl": "https://www.youduzw.com/dangdaixiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "经武侠",
+        "manh_ItemUrl": "https://www.youduzw.com/jingdianwuxia/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纪实",
+        "manh_ItemUrl": "https://www.youduzw.com/jishibaogao/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "世界史",
+        "manh_ItemUrl": "https://www.youduzw.com/shijielishi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "中国史",
+        "manh_ItemUrl": "https://www.youduzw.com/zhongguolishi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.youduzw.com/kepuxuexi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "诗歌",
+        "manh_ItemUrl": "https://www.youduzw.com/shigexiqu/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宗教",
+        "manh_ItemUrl": "https://www.youduzw.com/zongjiaozhexue/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "文学",
+        "manh_ItemUrl": "https://www.youduzw.com/wenxuelilun/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日语",
+        "manh_ItemUrl": "https://www.youduzw.com/riyuduwu/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "作品集",
+        "manh_ItemUrl": "https://www.youduzw.com/zuopinji/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国学",
+        "manh_ItemUrl": "https://www.youduzw.com/guoxueguji/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://www.youduzw.com/zhanzhengjunshi/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "政治",
+        "manh_ItemUrl": "https://www.youduzw.com/zhengzhijingji/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古文学",
+        "manh_ItemUrl": "https://www.youduzw.com/gudianwenxue/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "现代",
+        "manh_ItemUrl": "https://www.youduzw.com/xiandaixiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "官场",
+        "manh_ItemUrl": "https://www.youduzw.com/guanchangxiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "轻小说",
+        "manh_ItemUrl": "https://www.youduzw.com/qingxiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游",
+        "manh_ItemUrl": "https://www.youduzw.com/wangyouxiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.youduzw.com/xuanhuanxiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.youduzw.com/chuanyuexiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.youduzw.com/kehuanxiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "https://www.youduzw.com/xianxiaxiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.youduzw.com/dushixiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.youduzw.com/wuxiaxiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://www.youduzw.com/lishixiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.youduzw.com/jingjixiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "言情",
+        "manh_ItemUrl": "https://www.youduzw.com/yanqingxiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.youduzw.com/xuanyixiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "军事",
+        "manh_ItemUrl": "https://www.youduzw.com/junshixiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://www.youduzw.com/lingyixiaoshuo/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "电击",
+        "manh_ItemUrl": "https://www.youduzw.com/dianjiwenku/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "富士见",
+        "manh_ItemUrl": "https://www.youduzw.com/fushijianwenku/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "角川",
+        "manh_ItemUrl": "https://www.youduzw.com/jiaochuanwenku/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "MF库",
+        "manh_ItemUrl": "https://www.youduzw.com/MFwenkuJ/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "GA库",
+        "manh_ItemUrl": "https://www.youduzw.com/GAwenku/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "HJ库",
+        "manh_ItemUrl": "https://www.youduzw.com/HJwenku/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "一迅社",
+        "manh_ItemUrl": "https://www.youduzw.com/yixunshe/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "集英社",
+        "manh_ItemUrl": "https://www.youduzw.com/jiyingshe/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "小学馆",
+        "manh_ItemUrl": "https://www.youduzw.com/xiaoxueguan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "讲谈社",
+        "manh_ItemUrl": "https://www.youduzw.com/jiangtanshe/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少女库",
+        "manh_ItemUrl": "https://www.youduzw.com/shaonvwenku/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他库",
+        "manh_ItemUrl": "https://www.youduzw.com/qitawenku/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.youduzw.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='pop-list']/ul/li",
+      "manh_ParName": "div/a/h2",
+      "manh_ParIntro": "div/a[2]",
+      "manh_ParImg": "div/a/i/img/@_src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.youduzw.com/sa?searchkey=@&searchtype=all",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.youduzw.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsPost": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='j_list_container']/ul/li",
+      "manh_ParName": "h3/a",
+      "manh_ParUpdateState": "em/span[2]",
+      "manh_ParIntro": "p/svg/span/a",
+      "manh_ParImg": "a/img/@_src",
+      "manh_ParDetailUrl": "h3/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.youduzw.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ol[@id='chapterList']/li",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParUpdate": "//meta[@property='og:novel:update_time']/@content",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "a/span",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.youduzw.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//ul[@id='imgload']/li",
+      "manh_ParName": "div/a/h3",
+      "manh_ParIntro": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/i/img/@_src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParContent": "//div[@id='TextContent']",
+      "manh_IsComplex": "1",
+      "manh_ParFifterArr": [
+        "youduzw.com"
+      ]
+    }
+  }
+}

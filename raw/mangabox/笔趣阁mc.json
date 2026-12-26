@@ -1,0 +1,126 @@
+{
+  "manh_ConfigName": "笔趣阁mc",
+  "manh_ConfigType": "1",
+  "manh_ConfigId": "6057",
+  "manh_ConfigUrl": "https://www.cdemc.org",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "玄幻魔法",
+        "manh_ItemUrl": "https://www.cdemc.org/sort/1/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠修真",
+        "manh_ItemUrl": "https://www.cdemc.org/sort/2/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市言情",
+        "manh_ItemUrl": "https://www.cdemc.org/sort/3/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史军事",
+        "manh_ItemUrl": "https://www.cdemc.org/sort/4/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探推理",
+        "manh_ItemUrl": "https://www.cdemc.org/sort/5/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游动漫",
+        "manh_ItemUrl": "https://www.cdemc.org/sort/6/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻小说",
+        "manh_ItemUrl": "https://www.cdemc.org/sort/7/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他类型",
+        "manh_ItemUrl": "https://www.cdemc.org/sort/8/@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.cdemc.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='content book']/div",
+      "manh_ParName": "div/div/h4/a",
+      "manh_ParIntro": "div/div/div[@class='cat']/a",
+      "manh_ParImg": "",
+      "manh_ParDetailUrl": "div/div/h4/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.cdemc.org/search/",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.cdemc.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsPost": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "0",
+    "manh_Params": {
+      "searchkey": "@",
+      "submit": ""
+    },
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='content book']/div",
+      "manh_ParName": "div/div/h4/a",
+      "manh_ParUpdateState": "div/div/div[@class='cat']/a",
+      "manh_ParIntro": "div/div/div[@class='update']",
+      "manh_ParImg": "",
+      "manh_ParDetailUrl": "div/div/h4/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.cdemc.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='list-chapterAll']/dd",
+      "manh_ParAuthor": "//p[@class='booktag']/a",
+      "manh_ParUpdate": "//p[@class='booktime']",
+      "manh_ParIntro": "//p[@class='bookintro']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.cdemc.org@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='flex ulcard tuijian']/ul/a",
+      "manh_ParName": ".",
+      "manh_ParIntro": "",
+      "manh_ParImg": "",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_NextPreUrl": "https://www.cdemc.org",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParContent": "//div[@class='readcontent']",
+      "manh_ParNextChapterUrl": "//a[@id='linkNext']/@href",
+      "manh_ParNextSep": "_",
+      "manh_ParFifterArr": [
+        "cdemc.org"
+      ]
+    }
+  }
+}

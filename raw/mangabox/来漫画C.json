@@ -1,0 +1,142 @@
+{
+  "manh_ConfigName": "来漫画C",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "229",
+  "manh_ConfigUrl": "https://www.comemh8.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/rexue/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/gedou/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/kehuan/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/jingji/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/gaoxiao/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/tuili/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/kongbu/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/danmei/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少女",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/shaonv/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/lianai/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.comemh8.com/kanmanhua/shenghuo/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.comemh8.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='dmList clearfix']/ul/li",
+      "manh_ParName": "dl/dt/a",
+      "manh_ParIntro": "p/span/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "p/a/img/@src",
+      "manh_ParDetailUrl": "p/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.comemh8.com/statics/search.aspx?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.comemh8.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='dmList']/ul/li",
+      "manh_ParName": "dl/dt/a",
+      "manh_ParAuthor": "p/span/a",
+      "manh_ParIntro": "dl/dd/p[4]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "p/a/img/@src",
+      "manh_ParDetailUrl": "p/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.comemh8.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='play_0']/ul/li",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParUpdate": "//meta[@property='og:novel:update_time']/@content",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.comemh8.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='mh-l-bord']/ul/li",
+      "manh_ParName": "div[2]/h5/a",
+      "manh_ParIntro": "div[2]/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/div/a/img/@src",
+      "manh_ParDetailUrl": "div/div/div/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_PreUrl": "gethost()",
+    "manh_ReferUrl": "https://www.comemh8.com/",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParserType": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "qTcms_S_m_murl_e1",
+      "manh_ParSep": "$qingtiandy$",
+      "manh_ParFifterArr": [
+        "comemh8.com"
+      ]
+    }
+  }
+}

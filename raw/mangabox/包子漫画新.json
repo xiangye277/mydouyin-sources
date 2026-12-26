@@ -1,0 +1,252 @@
+{
+  "manh_ConfigName": "包子漫画新",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "https://ioscn3.baozimh.com",
+  "manh_ConfigId": "475",
+  "manh_ReqHead": {
+    "User-Agent": "baozimh_ios/1.0.0/gb/",
+    "Referer": "https://app.baozimh.com/",
+    "app-version": "1.0.0",
+    "app-id": "baozimh_ios",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Accept-Language": "zh-CN,zh-Hans;q=0.9",
+    "Connection": "keep-alive",
+    "Accept": "*/*"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=all&region=cn&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=all&region=jp&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=all&region=kr&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美漫",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=all&region=en&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=lianai&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=chunai&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=gufeng&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异能",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=yineng&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=xuanyi&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=juqing&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=kehuan&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=qihuan&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=xuanhuan&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=chuanyue&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=mouxian&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=tuili&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=wuxia&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=gedou&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=zhanzheng&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=rexie&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=gaoxiao&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=danuzhu&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=dushi&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "总裁",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=zongcai&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=hougong&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日常",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=richang&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=shaonian&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://ioscn3.baozimh.com/baozimhapp/classify?type=qita&region=all&state=all&filter=*&page=@&limit=36",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://ioscn3.baozimh.com/baozimhapp/comic/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='pure-g classify-items']/div",
+      "manh_ParName": "div[2]/div/h3",
+      "manh_ParIntro": "div[2]/small",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/div/img/@data-src",
+      "manh_ParDetailUrl": "div/@onclick&\\['comic', '(.*?)'\\]#1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://ioscn3.baozimh.com/baozimhapp/search?q=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://ioscn3.baozimh.com/baozimhapp/comic/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "0",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='pure-g classify-items']/div",
+      "manh_ParName": "div[2]/div/h3",
+      "manh_ParAuthor": "div[2]/small",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "a/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/div/img/@data-src",
+      "manh_ParDetailUrl": "div/@onclick&\\['comic', '(.*?)'\\]#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://ioscn3.baozimh.com/baozimhapp/comic/chapter/@/#_￥.html",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_ChapterParserType": "2",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='pure-g']/div",
+      "manh_ParAuthor": "//meta[@name='og:novel:author']/@content",
+      "manh_ParUpdate": "//meta[@name='og:novel:status']/@content",
+      "manh_ParIntro": "//meta[@name='og:description']/@content",
+      "manh_ParChapterName": "div/div/span",
+      "manh_ParChapterUpA": "div/@onclick&\\['chapter', '(.*?)', (.*?), (.*?)\\]#1",
+      "manh_ParChpaterUpJ": "div/@onclick&\\['chapter', '(.*?)', (.*?), (.*?)\\]#2",
+      "manh_ParChpaterUpQ": "div/@onclick&\\['chapter', '(.*?)', (.*?), (.*?)\\]#3"
+    },
+    "manh_PreUrl_Recom": "https://ioscn3.baozimh.com/baozimhapp/comic/@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='recommend pure-g']/div",
+      "manh_ParName": "a/span",
+      "manh_ParIntro": "",
+      "manh_ParImg": "",
+      "manh_ParDetailUrl": "a/@onclick&\\['comic', '(.*?)'\\]#1"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "baozimh_ios/1.0.0/gb/",
+      "Referer": "https://ioscn.baozimh.com/",
+      "app-version": "1.0.0",
+      "app-id": "baozimh_ios",
+      "Accept-Encoding": "gzip, deflate, br",
+      "Accept-Language": "zh-CN,zh-Hans;q=0.9",
+      "Connection": "keep-alive",
+      "Accept": "*/*"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://ioscn.baozimh.com/",
+    "manh_ContentParser": {
+      "manh_ParList": "//ul[@class='comic-contain']/div",
+      "manh_ParImg": "img/@data-src",
+      "manh_ParImgUrlRepDic": {
+        "//s.baozicdn.com": "//ascn-a1.bzcdn.net",
+        "//s1.baozicdn.com": "//ascn-a1.bzcdn.net",
+        "//s2.baozicdn.com": "//ascn-a1.bzcdn.net"
+      },
+      "manh_ParFifterArr": [
+        "baozimh.com"
+      ]
+    }
+  }
+}

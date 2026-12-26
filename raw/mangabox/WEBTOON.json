@@ -1,0 +1,84 @@
+{
+  "manh_ConfigName": "WEBTOON",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "410",
+  "manh_ConfigUrl": "https://m.webtoons.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "Update",
+        "manh_ItemUrl": "https://m.webtoons.com/en/originals?sortOrder=UPDATE&webtoonCompleteType=ONGOING&webtoon-platform-redirect=true",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_RequestIsHtml": "1",
+    "manh_PreUrl": "https://m.webtoons.com/api/v1/webtoon/@/episodes?pageSize=9999",
+    "manh_ImgPreUrl": "@",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='webtoon_list originals_FRIDAY_list']/li",
+      "manh_ParName": "a/div[2]/strong",
+      "manh_ParIntro": "a/div[2]/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@src",
+      "manh_ParDetailUrl": "a/@href&title_no=(.*?)$#1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_SearchUrl": "https://www.webtoons.com/en/search?keyword=@",
+    "manh_PageN": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_PreUrl": "https://m.webtoons.com/api/v1/webtoon/@/episodes?pageSize=9999",
+    "manh_ImgPreUrl": "@",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='webtoon_list']/li",
+      "manh_ParName": "a/div[2]/strong",
+      "manh_ParUpdateState": "a/div/div",
+      "manh_ParIntro": "a/div/div[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@src",
+      "manh_ParDetailUrl": "a/@href&title_no=(.*?)$#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://m.webtoons.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_ChapterNodeArr": [
+      "result",
+      "episodeList"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParChapterName": "episodeTitle",
+      "manh_ParChapterUpA": "viewerLink"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://m.webtoons.com/",
+    "manh_ContentParser": {
+      "manh_ParRegular": "1",
+      "manh_ParCutRep": {
+        "\n": "",
+        "\t": "",
+        "\\": ""
+      },
+      "manh_ParImg": "\\{url: \"(.*?)\"",
+      "manh_ParImgIndex": "1",
+      "manh_ParFifterArr": [
+        "webtoons.com"
+      ]
+    }
+  }
+}

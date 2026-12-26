@@ -1,0 +1,329 @@
+{
+  "manh_ConfigName": "36漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "273",
+  "manh_ConfigUrl": "https://www.36mh.org",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2569/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2570/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2571/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2572/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2573/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2574/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机甲",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2575/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2576/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "病娇",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2577/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "腹黑",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2578/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "疯批",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2579/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "颜控",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2580/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "反差萌",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2581/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "反派",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2582/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "编剧",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2583/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "双女主",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2584/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2585/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修仙",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2586/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2587/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2588/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2589/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美少女",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2590/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2591/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战斗",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2592/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2593/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "复仇",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2594/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2595/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2596/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "系统",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2597/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2598/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "动作",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2599/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2600/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2601/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宫斗",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2602/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2603/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "撒糖",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2604/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "秀吉",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2605/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "狗血",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2606/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "娱乐圈",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2607/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "占有欲",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2609/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大小姐",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2611/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少女",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2612/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2613/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欢乐向",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2614/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2615/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异能",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2616/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2617/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同人",
+        "manh_ItemUrl": "https://www.36mh.org/category/tags/2618/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.36mh.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='searchResult']/div[2]/div",
+      "manh_ParName": "div[2]/p/a",
+      "manh_ParIntro": "div/a[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.36mh.org/index.php/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.36mh.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParCutBegin": "",
+      "manh_ParCutEnd": "",
+      "manh_ParListStr": "//div[@class='mainSearch']/div[2]/div",
+      "manh_ParName": "p/a",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "p[2]/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.36mh.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapterlistload']/div/a",
+      "manh_ParAuthor": "//div[@class='ib info']/p[2]/span",
+      "manh_ParUpdate": "//div[@class='chapterList']/div[2]/span",
+      "manh_ParIntro": "//p[@class='content']",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "https://www.36mh.org@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='bookList_1']/div",
+      "manh_ParName": "p/a",
+      "manh_ParAuthor": "p[2]/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/img/@src",
+      "manh_ParDetailUrl": "p/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.36mh.org/",
+    "manh_PreUrl": "https://img1.baipiaoguai.org",
+    "manh_ContentParser": {
+      "manh_ParBeforeTime": "3",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "36mh.org"
+      ]
+    }
+  }
+}

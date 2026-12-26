@@ -1,0 +1,112 @@
+{
+  "manh_ConfigName": "51漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "379",
+  "manh_ConfigUrl": "https://www.51manga.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.51manga.com/category/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://www.51manga.com/category/list/1/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://www.51manga.com/category/list/2/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.51manga.com/category/list/3/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美漫",
+        "manh_ItemUrl": "https://www.51manga.com/category/list/4/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.51manga.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='comic-tp-ctn']/ul/li",
+      "manh_ParName": "a/p",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.51manga.com/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.51manga.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='nav-main']/ul/li",
+      "manh_ParName": "a/span",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://m.51manga.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='cnxh-ul']/li",
+      "manh_ParAuthor": "//div[@class='book-main-right']/div[2]/p",
+      "manh_ParUpdate": "//div[@class='book-main-right']/div[4]/p[2]",
+      "manh_ParIntro": "//div[@class='book-desc clearfix']/div/p",
+      "manh_ParChapterName": "div/a",
+      "manh_ParChpaterUrl": "div/a/@href"
+    },
+    "manh_PreUrl_Recom": "https://www.51manga.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//ul[@class='about-yxul']/li",
+      "manh_ParName": "a/span",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "https://img1.baipiaoguai.org",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.51manga.com/",
+    "manh_ContentParser": {
+      "manh_ParBeforeTime": "3",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "params.images.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "51manga.com"
+      ]
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "manh_ConfigName": "31漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "280",
+  "manh_ConfigUrl": "https://m.31mh.cc",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://m.31mh.cc/list/baihe/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://m.31mh.cc/list/xuanyi/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://m.31mh.cc/list/aiqing/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://m.31mh.cc/list/maoxian/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://m.31mh.cc/list/danmei/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://m.31mh.cc/list/qihuan/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://m.31mh.cc/list/lianai/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欢乐向",
+        "manh_ItemUrl": "https://m.31mh.cc/list/huanlexiang/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://m.31mh.cc/list/chuanyue/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异世界",
+        "manh_ItemUrl": "https://m.31mh.cc/list/yishijie/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "轻小说",
+        "manh_ItemUrl": "https://m.31mh.cc/list/qingxiaoshuo/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://m.31mh.cc/list/xiaoyuan/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "节操",
+        "manh_ItemUrl": "https://m.31mh.cc/list/jiecao/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://m.31mh.cc/list/zhiyu/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://m.31mh.cc/list/hougong/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://m.31mh.cc/list/mofa/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://m.31mh.cc/list/zhichang/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "转生",
+        "manh_ItemUrl": "https://m.31mh.cc/list/zhuansheng/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://m.31mh.cc/list/mohuan/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://m.31mh.cc/list/gedou/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "性转换",
+        "manh_ItemUrl": "https://m.31mh.cc/list/xingzhuanhuan/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://m.31mh.cc/list/gaoxiao/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://m.31mh.cc/list/rexue/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "https://m.31mh.cc/list/shengui/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://m.31mh.cc/list/kehuan/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://m.31mh.cc/list/lizhi/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "体育",
+        "manh_ItemUrl": "https://m.31mh.cc/list/tiyu/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://m.31mh.cc/list/jingji/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://m.31mh.cc/list/shaonian/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://m.31mh.cc/list/shenghuo/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "伪娘",
+        "manh_ItemUrl": "https://m.31mh.cc/list/weiniang/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日本",
+        "manh_ItemUrl": "https://m.31mh.cc/list/riben/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大陆",
+        "manh_ItemUrl": "https://m.31mh.cc/list/dalu/click/@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='comic-items']/li",
+      "manh_ParName": "a[2]",
+      "manh_ParIntro": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://m.31mh.cc/search/?keywords=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='UpdateList']/div",
+      "manh_ParName": "div[2]/a",
+      "manh_ParUpdateState": "div[2]/p",
+      "manh_ParIntro": "a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ChapterParserType": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='chapter-warp']/ul/li",
+      "manh_ParAuthor": "//p[@class='txtItme']",
+      "manh_ParUpdate": "//p[@class='txtItme'][4]/span[2]",
+      "manh_ParIntro": "//p[@id='full-des']",
+      "manh_ParChapterName": "a/span",
+      "manh_ParChpaterUrl": "a/@href&https://m.(.*?)$#1"
+    },
+    "manh_PreUrl_Recom": "@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='imgBox']/ul/li",
+      "manh_ParName": "a[2]",
+      "manh_ParIntro": "span",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_RequestIsHtml": "1",
+    "manh_PreUrl": "SinConf.resHost[0].domain[0].toString()",
+    "manh_NextPreUrl": "https://www.31mh.cc",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.31mh.cc/",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParserType": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "chapterImages.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "31mh.cc"
+      ]
+    }
+  }
+}

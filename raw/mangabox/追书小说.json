@@ -1,0 +1,132 @@
+{
+  "manh_ConfigName": "追书小说",
+  "manh_ConfigType": "1",
+  "manh_ConfigId": "6005",
+  "manh_ConfigUrl": "https://www.zssq8.cc",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.zssq8.cc/list1/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.zssq8.cc/list2/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.zssq8.cc/list3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://www.zssq8.cc/list4/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游",
+        "manh_ItemUrl": "https://www.zssq8.cc/list5/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.zssq8.cc/list6/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "言情",
+        "manh_ItemUrl": "https://www.zssq8.cc/list7/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://www.zssq8.cc/list8/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "排行",
+        "manh_ItemUrl": "https://www.zssq8.cc/top/all_0_@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "完本",
+        "manh_ItemUrl": "https://www.zssq8.cc/full/0_@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.zssq8.cc@",
+    "manh_ImgPreUrl": "https://www.zssq8.cc@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='row']/div",
+      "manh_ParName": "dl/dd/h3/a",
+      "manh_ParIntro": "dl/dd[5]/a",
+      "manh_ParImg": "dl/dt/a/img/@src",
+      "manh_ParDetailUrl": "dl/dt/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.zssq8.cc/search.php?q=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.zssq8.cc@",
+    "manh_ImgPreUrl": "https://www.zssq8.cc@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='row']/div",
+      "manh_ParName": "dl/dd/h3/a",
+      "manh_ParUpdateState": "dl/dd[2]/span",
+      "manh_ParIntro": "dl/dd[5]/a",
+      "manh_ParImg": "dl/dt/a/img/@src",
+      "manh_ParDetailUrl": "dl/dt/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.zssq8.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='book_list book_list2']/ul/li",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParUpdate": "//meta[@property='og:novel:update_time']/@content",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href",
+      "manh_ParMoreType": "2",
+      "manh_ParBookMlList": "//li[@class='page-item disabled']/a&/(.*?)$#1",
+      "manh_ParBookMlPreMark": "index_",
+      "manh_ParBookMlSufMark": ".html"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_NextPreUrl": "https://www.zssq8.cc",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParContent": "//article[@class='font_max']",
+      "manh_ParNextChapterUrl": "//a[@id='next1']/@href",
+      "manh_ParNextSep": "_",
+      "manh_ParFifterArr": [
+        "zssq8.cc"
+      ],
+      "manh_ParContentRepStr": [
+        "\n\t",
+        "book chapter list",
+        "\n                \n"
+      ]
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "manh_ConfigName": "177漫畫",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "359",
+  "manh_ConfigUrl": "https://www.177pica.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "中文成人",
+        "manh_ItemUrl": "https://www.177pica.com/html/category/tt/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日本成人",
+        "manh_ItemUrl": "https://www.177pica.com/html/category/jj/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "中文全彩",
+        "manh_ItemUrl": "https://www.177pica.com/html/category/cg/cg-cn/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日文全彩",
+        "manh_ItemUrl": "https://www.177pica.com/html/category/cg/cg-jp/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "全彩纯图",
+        "manh_ItemUrl": "https://www.177pica.com/html/category/cg/cg-no/page/@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//section[@id='picture']/main/article",
+      "manh_ParName": "div/h2/a",
+      "manh_ParIntro": "div/span/span[2]/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/figure/a[3]/img/@src",
+      "manh_ParDetailUrl": "div/h2/a/@href&www.(.*?)$#1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.177pica.com/?s=@&cat=0",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//section[@id='picture']/main/article",
+      "manh_ParName": "div/h2/a",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/span/span[2]/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/figure/a[3]/img/@src",
+      "manh_ParDetailUrl": "div/h2/a/@href&www.(.*?)$#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_ChapterParserType": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='page-links']/a",
+      "manh_ParAuthor": "//div[@class='video-info-main']/div[2]/div/a",
+      "manh_ParUpdate": "//div[@class='video-info-main']/div[3]/div",
+      "manh_ParIntro": "",
+      "manh_ParChapterName": "span",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@id='hot_post_widget']/ul/li",
+      "manh_ParName": "span[2]/a",
+      "manh_ParIntro": "span[3]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "span/a/img/@src",
+      "manh_ParDetailUrl": "span/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.177pica.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='single-content']/p",
+      "manh_ParImg": "img/@src",
+      "manh_ParFifterArr": [
+        "177pica.com"
+      ]
+    }
+  }
+}

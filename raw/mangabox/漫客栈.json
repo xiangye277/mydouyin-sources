@@ -1,0 +1,193 @@
+{
+  "manh_ConfigName": "漫客栈",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "59",
+  "manh_ConfigUrl": "https://www.mkzhan.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "霸总",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=1&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=2&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=3&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=4&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=5&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=6&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=8&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "架空",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=9&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=10&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=12&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=13&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=14&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=15&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "动作",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=16&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=17&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=18&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=19&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=20&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=21&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=23&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同人",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=24&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "真人",
+        "manh_ItemUrl": "https://www.mkzhan.com/category/?theme_id=26&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.mkzhan.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='cate-comic-list clearfix']/div",
+      "manh_ParName": "p[@class='comic__title']/a",
+      "manh_ParAuthor": "p[@class='comic-update']/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.mkzhan.com/search/?keyword=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.mkzhan.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='search-comic-list']/div[@class='common-comic-item']",
+      "manh_ParName": "p/a",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "p[2]/a",
+      "manh_ParIntro": "a/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.mkzhan.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "1",
+    "manh_WwwRepM": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParDetailUrl": "",
+      "manh_ParList": "//div[@class='chapter__list clearfix']/ul/li",
+      "manh_ParAuthor": "//div[@class='comic-author']/span/a",
+      "manh_ParUpdate": "//div[@class='de-chapter__title']/span",
+      "manh_ParIntro": "//p[@class='intro-total']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@data-hreflink"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_1) AppleWebKit/537.73.11 (KHTML, like Gecko) Version/7.0.1 Safari/537.73.11"
+    },
+    "manh_RequestIsGet": "web",
+    "manh_RequestIsHtml": "1",
+    "manh_PreUrl": "",
+    "manh_ContentParser": {
+      "manh_ParserType": "10",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParList1": "//ul[@class='comic-list']/li",
+      "manh_ParImg": "img/@src",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "mkzhan.com"
+      ]
+    }
+  }
+}

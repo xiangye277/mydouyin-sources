@@ -1,0 +1,358 @@
+{
+  "manh_ConfigName": "漫画大全",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "478",
+  "manh_ConfigUrl": "https://manwa.wang",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://manwa.wang/category/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2569/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2570/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2571/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2572/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2573/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2574/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机甲",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2575/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2576/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "腹黑",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2578/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2585/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修仙",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2586/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2587/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2588/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2589/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2591/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战斗",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2592/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2593/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "复仇",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2594/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2595/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少年",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2596/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "系统",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2597/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2598/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "动作",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2599/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2600/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2601/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宫斗",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2602/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2603/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "少女",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2612/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2613/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2615/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异能",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2616/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2617/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同人",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2618/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2619/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2620/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其它",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2623/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2625/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2626/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异世界",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2627/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2628/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2633/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "装逼",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2639/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "架空",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2648/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女强",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2650/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "御姐",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2651/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2654/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "逆袭",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2655/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青春",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2657/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "惊奇",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2661/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "彩虹",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2662/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "暧昧",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2665/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "反差",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2666/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "ゆり",
+        "manh_ItemUrl": "https://manwa.wang/category/tags/2673/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://manwa.wang@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='img-list']/li",
+      "manh_ParName": "a/p",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/span/img/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://manwa.wang/index.php/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://manwa.wang@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='img-list']/li",
+      "manh_ParName": "a/p",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/span/img/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://manwa.wang@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='play_tab_box']/div/a",
+      "manh_ParAuthor": "//p[@class='yplx_c1']/i[2]/span",
+      "manh_ParUpdate": "//p[@class='yplx_c1']/i[5]/span",
+      "manh_ParIntro": "//div[@class='yplx_c3 hidden-mobile']/span",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "https://manwa.wang@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//ul[@class='img-list']/li",
+      "manh_ParName": "a/p",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/span/img/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "https://img1.baipiaoguai.org",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://manwa.wang/",
+    "manh_ImgUrlParseType": "1",
+    "manh_ContentParser": {
+      "manh_ParBeforeTime": "3",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "manwa.wang"
+      ]
+    }
+  }
+}

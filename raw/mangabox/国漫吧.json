@@ -1,0 +1,248 @@
+{
+  "manh_ConfigName": "国漫吧",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "75",
+  "manh_ConfigUrl": "http://m.guoman8.cc",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-1-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-2-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-3-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-4-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-5-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-6-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-7-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神魔",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-8-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-9-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-10-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机战",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-11-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "运动",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-12-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-14-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-16-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "伪娘",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-17-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-18-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-19-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-23-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-24-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-41-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-28-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "幻想",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-29-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-30-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "性转换",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-40-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-36-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-38-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-37-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-42-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/smid-32-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日本",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/area-日本-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "港台",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/area-港台-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/area-欧美-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩国",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/area-韩国-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国产",
+        "manh_ItemUrl": "http://m.guoman8.cc/list/area-国产-order-hits-p-@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "http://m.guoman8.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_UrlParseType": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='contList']/*",
+      "manh_ParName": "p/a",
+      "manh_ParAuthor": "a/span[@class='tt']",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "p/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "http://m.guoman8.cc/search/q_@-p-#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "http://m.guoman8.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='data_list']/*",
+      "manh_ParName": "a/h3",
+      "manh_ParUpdateState": "a/dl[3]",
+      "manh_ParIntro": "a/dl[4]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@data-src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "http://m.guoman8.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapterList']/ul/li",
+      "manh_ParAuthor": "//div[@class='cont-list']/dl[3]/dd",
+      "manh_ParUpdate": "//div[@class='cont-list']/dl[7]/dd",
+      "manh_ParIntro": "//div[@id='bookIntro']/p",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_1_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.1 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "http://m.guoman8.cc/",
+    "manh_PreUrl": "\"http://\"+pageConfig.host.auto",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "cInfo.fs.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "guoman8.cc"
+      ]
+    }
+  }
+}

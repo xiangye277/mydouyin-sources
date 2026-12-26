@@ -1,0 +1,246 @@
+{
+  "manh_ConfigName": "魔兔",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "104",
+  "manh_ConfigUrl": "http://www.damotu.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t2.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "伪娘",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t4.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t5.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t6.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "性转换",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t7.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t8.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t10.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t11.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t12.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t13.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "亲情",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t14.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t15.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t16.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t17.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t18.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t19.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "腐女",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t20.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t21.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t23.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t24.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t27.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t28.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机战",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t29.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t30.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t31.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t32.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t34.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t35.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t36.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t37.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美食",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t38.htm",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "音乐",
+        "manh_ItemUrl": "http://www.damotu.com/list-1-@-t39.htm",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "http://www.damotu.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='list-book-col-box']/li",
+      "manh_ParName": "a/@title",
+      "manh_ParIntro": "a[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/@style&'(.*?)'#1",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "http://www.damotu.com/list-1-#-k@.html",
+    "manh_PageN": "1",
+    "manh_PreUrl": "http://www.damotu.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='list-book-col-box']/li",
+      "manh_ParName": "a/@title",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "a[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/@style&'(.*?)'#1",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "http://m.damotu.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='book-fold-list-box']/a",
+      "manh_ParAuthor": "//div[@class='icon-right']/div",
+      "manh_ParUpdate": "//div[@class='icon-right']/div[2]",
+      "manh_ParIntro": "//div[@class='book-detail-content']",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "http://www.damotu.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//ul[@class='list-book-col-box']/li",
+      "manh_ParName": "a/@title",
+      "manh_ParIntro": "a[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/@style&'(.*?)'#1",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_1) AppleWebKit/537.73.11 (KHTML, like Gecko) Version/7.0.1 Safari/537.73.11"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "http://m.damotu.com/",
+    "manh_PreUrl": "",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='swiper-wrapper']",
+      "manh_ParImg": "div/img/@data-src",
+      "manh_ParFifterArr": [
+        "damotu.com"
+      ]
+    }
+  }
+}

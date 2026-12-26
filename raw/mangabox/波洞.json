@@ -1,0 +1,280 @@
+{
+  "manh_ConfigName": "波洞",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "203",
+  "manh_ConfigUrl": "https://ymcdnyfqdapp.ikmmh.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "长条",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/长条/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/大女主/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/百合/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/耽美/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/纯爱/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "後宫",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/後宫/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/韩漫/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/奇幻/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "轻小说",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/轻小说/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/生活/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/悬疑/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/格斗/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/搞笑/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "伪娘",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/伪娘/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/竞技/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/职场/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/萌系/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/冒险/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/治愈/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/都市/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "霸总",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/霸总/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/神鬼/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/侦探/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/爱情/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/古风/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欢乐向",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/欢乐向/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/科幻/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/穿越/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "性转换",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/性转换/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/校园/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美食",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/美食/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/悬疑/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/剧情/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/热血/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "节操",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/节操/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异世界",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/异世界/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/9/恐怖/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/1/全部/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/4/全部/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://ymcdnyfqdapp.ikmmh.com/booklists/5/全部/3/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://ymcdnyfqdapp.ikmmh.com/api/comic/zyz/chapters?ph=1&tempid=3&zpid=@&page=0&line=48&orderby=asc",
+    "manh_ImgPreUrl": "@",
+    "manh_UrlParseType": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='js_comicSortList']/li",
+      "manh_ParName": "a/p",
+      "manh_ParIntro": "a/div/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@src",
+      "manh_ParDetailUrl": "a/@href&book/(.*?)/#1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://ymcdnyfqdapp.ikmmh.com/search?searchkey=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://ymcdnyfqdapp.ikmmh.com/api/comic/zyz/chapters?ph=1&tempid=3&zpid=@&page=0&line=48&orderby=asc",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='js_comicSortList']/li",
+      "manh_ParName": "a/p",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "a/div/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@src",
+      "manh_ParDetailUrl": "a/@href&book/(.*?)/#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://ymcdnyfqdapp.ikmmh.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "0",
+    "manh_InNodeArr": [
+      "length"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParChapterName": "name",
+      "manh_ParChapterUpA": "url",
+      "manh_ParCutRep": {
+        "\\": ""
+      }
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://ymcdnyfqdapp.ikmmh.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "1000",
+      "manh_WebUserAgent": "1",
+      "manh_ParWebIsFin": "1",
+      "manh_Par_webCheckCnt": "2",
+      "manh_ParSep1": "default_cover,close,logo,tongzhi/tongzhis,.gif,static/appdl",
+      "manh_ParFifterArr": [
+        "ikmmh.com"
+      ]
+    }
+  }
+}

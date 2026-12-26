@@ -1,0 +1,159 @@
+{
+  "manh_ConfigName": "90漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "345",
+  "manh_ConfigUrl": "https://www.90mh.cc",
+  "manh_CflareType": "1",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.90mh.cc/list/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://www.90mh.cc/list/aiqing/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "TL",
+        "manh_ItemUrl": "https://www.90mh.cc/list/TL/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.90mh.cc/list/danmei/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.90mh.cc/list/maoxian/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.90mh.cc/list/lianai/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.90mh.cc/list/qihuan/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欢乐向",
+        "manh_ItemUrl": "https://www.90mh.cc/list/huanlexiang/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "轻小说",
+        "manh_ItemUrl": "https://www.90mh.cc/list/qingxiaoshuo/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.90mh.cc/list/xiaoyuan/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "节操",
+        "manh_ItemUrl": "https://www.90mh.cc/list/jiecao/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.90mh.cc/list/rexue/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://www.90mh.cc/list/riben/click/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://www.90mh.cc/list/dalu/click/@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='contList']/li",
+      "manh_ParName": "p/a",
+      "manh_ParIntro": "a/span[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.90mh.cc/search/?keywords=@&page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@id='contList']/li",
+      "manh_ParName": "p/a",
+      "manh_ParUpdateState": "span",
+      "manh_ParIntro": "a/span[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.90mh.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='chapter-body clearfix']/ul/li",
+      "manh_ParAuthor": "//ul[@class='detail-list cf']/li[3]/span[2]/a",
+      "manh_ParUpdate": "//ul[@class='detail-list cf']/li[2]/span/span",
+      "manh_ParIntro": "//div[@id='intro-all']/p",
+      "manh_ParChapterName": "a/span",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//ul[@class='similar-list']/li",
+      "manh_ParName": "p/a",
+      "manh_ParAuthor": "a/span[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.90mh.cc/",
+    "manh_PreUrl": "SinConf.resHost[0].domain[0].toString()+'/'+chapterPath",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParserType": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "chapterImages.join()",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "90mh.cc"
+      ]
+    }
+  }
+}

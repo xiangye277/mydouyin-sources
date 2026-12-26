@@ -1,0 +1,88 @@
+{
+  "manh_ConfigName": "AsuraComic",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "430",
+  "manh_ConfigUrl": "https://asurascans.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "All",
+        "manh_ItemUrl": "https://asurascans.com/browse?sort=popular&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://asurascans.com/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='series-grid']/div",
+      "manh_ParName": "div/a/h3",
+      "manh_ParIntro": "div/div/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://asurascans.com/browse?q=@&page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://asurascans.com/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@id='series-grid']/div",
+      "manh_ParName": "div/a/h3",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://asurascans.com/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='divide-y divide-white/5']/a",
+      "manh_ParAuthor": "//div[@class='flex flex-col gap-2 pt-4 border-t border-white/10 mt-4']/div/a",
+      "manh_ParUpdate": "//div[@class='flex gap-3 pt-4 border-t border-white/10']/div/div[2]/span[2]",
+      "manh_ParIntro": "//div[@id='description-text']/p",
+      "manh_ParChapterName": "div/div/div/span",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "https://asurascans.com/@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='grid grid-cols-2 gap-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6']/a",
+      "manh_ParName": "div[2]/span",
+      "manh_ParIntro": "div[2]/span[2]",
+      "manh_ParImg": "div/img/@src",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://asuracomic.com/",
+    "manh_ContentParser": {
+      "manh_ParRegular": "1",
+      "manh_ParImg": "&quot;url&quot;:\\[0,&quot;(.*?)&quot;\\]",
+      "manh_ParImgIndex": "1",
+      "manh_ParFifterArr": [
+        "asuracomic.com"
+      ]
+    }
+  }
+}

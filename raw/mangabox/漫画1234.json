@@ -1,0 +1,240 @@
+{
+  "manh_ConfigName": "漫画1234",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "12",
+  "manh_ConfigUrl": "https://www.wmh1234.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/48/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/49/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/50/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/51/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爆笑",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/52/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/53/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/54/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/55/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/56/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/57/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/58/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/59/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/61/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/69/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "节操",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/71/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "轻小说",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/79/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/84/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "脑洞",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/90/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "蔷薇",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/93/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/94/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/95/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/96/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异能",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/108/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "惊奇",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/110/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "权谋",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/137/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宫廷",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/136/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机甲",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/133/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "娱乐圈",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/128/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "逆袭",
+        "manh_ItemUrl": "https://www.wmh1234.com/category/tags/126/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.wmh1234.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='comic-grid']/a",
+      "manh_ParName": "div[2]/h3",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/img/@data-original",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.wmh1234.com/index.php/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.wmh1234.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='comic-grid']/a",
+      "manh_ParName": "div[2]/h3",
+      "manh_ParAuthor": "div[2]/p",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/img/@data-original",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.wmh1234.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='mint-chapters']/a",
+      "manh_ParAuthor": "//meta[@property='book:author']/@content",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "https://www.wmh1234.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//aside[@class='mint-panel mint-recommend']/a",
+      "manh_ParName": "div/h3",
+      "manh_ParIntro": "div/p",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "img/@src",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.wmh1234.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "10",
+      "manh_WebUserAgent": "1",
+      "manh_ParWebIsFin": "1",
+      "manh_ParList": "document.documentElement.outerHTML",
+      "manh_ParList1": "//main[@class='reader-content']/img[@data-pic-id]",
+      "manh_ParImg": "./@data-src",
+      "manh_ParImg1": "./@src",
+      "manh_ParFifterArr": [
+        "wmh1234.com",
+        "hqread.cc"
+      ]
+    }
+  }
+}

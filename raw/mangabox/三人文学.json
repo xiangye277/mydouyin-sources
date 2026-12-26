@@ -1,0 +1,109 @@
+{
+  "manh_ConfigName": "三人文学",
+  "manh_ConfigId": "6070",
+  "manh_ConfigType": "1",
+  "manh_ConfigUrl": "https://m.3renwx.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 8.1.0; JKM-AL00b Build/HUAWEIJKM-AL00b; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/142.0.0.0 MQQBrowser/6.2 TBS/044807 Mobile Safari/537.36",
+    "Referer": "https://m.3renwx.com"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://m.3renwx.com/class/1/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修真",
+        "manh_ItemUrl": "https://m.3renwx.com/class/2/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://m.3renwx.com/class/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://m.3renwx.com/class/4/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游",
+        "manh_ItemUrl": "https://m.3renwx.com/class/5/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://m.3renwx.com/class/6/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://m.3renwx.com/class/7/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://m.3renwx.com@",
+    "manh_ImgPreUrl": "https://m.3renwx.com/img/@.jpg",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='lis']/li[span[@class='s2']/a]",
+      "manh_ParName": "span[@class='s2']/a",
+      "manh_ParDetailUrl": "span[@class='s2']/a/@href",
+      "manh_ParAuthor": "span[@class='s3']",
+      "manh_ParImg": "span[@class='s2']/a/@href&/book/(\\d+)/#1",
+      "manh_ParRepImg": "@"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://m.3renwx.com/search.html?s=@",
+    "manh_SearchWordParseType": "1",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://m.3renwx.com@",
+    "manh_ImgPreUrl": "https://m.3renwx.com@",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='bookbox']",
+      "manh_ParName": ".//h4/a",
+      "manh_ParDetailUrl": ".//h4/a/@href",
+      "manh_ParAuthor": ".//div[@class='author']",
+      "manh_ParImg": ".//img/@src",
+      "manh_ParRepImg": "@"
+    },
+    "manh_RequestIsHtml": "1",
+    "manh_RequestIsGet": "1"
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://m.3renwx.com@",
+    "manh_ImgPreUrl": "https://m.3renwx.com@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//dl[dt[contains(.,'本书章节列表')]]/dd[position() <= 99 or not(//a[contains(.,'完整目录')])]/a | //div[@class='book_last']/dl[not(dt[contains(.,'最新章节预览')])][not(dt[contains(.,'本书章节列表')])]/dd/a",
+      "manh_ParChpaterUrl": "./@href",
+      "manh_ParChapterName": ".",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParImg": "//div[@class='cover']/img/@src",
+      "manh_ParBookMlList": "//select/option[@value] | //div[@class='readlink'][not(//select/option)]/a[@class='rl' or @class='rr']",
+      "manh_ParMoreMlName": ".",
+      "manh_ParMoreMlUrl": "./@value | ./@href&(/book/[0-9]+/|/chapters/[0-9]+/[0-9]+\\.html)#1"
+    },
+    "manh_MoreMlPreUrl": "https://m.3renwx.com@"
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_BookParserType": "1",
+      "manh_ParList": "qsbs\\.bb\\('([A-Za-z0-9+/=]+)'\\)",
+      "manh_ParContent": "1",
+      "manh_ParNextChapterUrl": "//a[normalize-space(.)='下一页' or normalize-space(.)='下页']/@href",
+      "manh_ParNextSepRex": "[_-][0-9]+\\.s?html?$"
+    },
+    "manh_NextPreUrl": "https://m.3renwx.com"
+  }
+}

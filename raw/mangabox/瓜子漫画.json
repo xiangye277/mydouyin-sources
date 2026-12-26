@@ -1,0 +1,93 @@
+{
+  "manh_ConfigName": "瓜子漫画",
+  "manh_ConfigId": "490",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "https://www.guazimanhua.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.guazimanhua.com/category.php?page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.guazimanhua.com/category.php?cid=13&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.guazimanhua.com/category.php?cid=9&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.guazimanhua.com/category.php?cid=30&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.guazimanhua.com/category.php?cid=29&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.guazimanhua.com/category.php?cid=31&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.guazimanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//article[@class='card']",
+      "manh_ParName": "h3/a",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParDetailUrl": "h3/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.guazimanhua.com/category.php?keyword=@&page=#",
+    "manh_PageN": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_RequestIsGet": "1",
+    "manh_PreUrl": "https://www.guazimanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//article[@class='card']",
+      "manh_ParName": "h3/a",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParDetailUrl": "h3/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.guazimanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[contains(@class,'mobile-chapter-grid')]/a",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href",
+      "manh_ParIntro": "//p[@class='mobile-comic-desc']",
+      "manh_ParAuthor": "//p[@class='mobile-comic-tags'][contains(.,'作者')]"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "2",
+    "manh_ContentParser": {
+      "manh_ParList": "//section[@data-reader-images]/img[@data-page]",
+      "manh_ParImg": "./@src"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "manh_ConfigName": "MangaDemon",
+  "manh_ConfigId": 17634016,
+  "manh_LanuageType": 1,
+  "manh_ConfigUrl": "https://demonicscans.org",
+  "manh_CflareType": 1,
+  "manh_SearchCflareType": 1,
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_PreUrl": "https://demonicscans.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": 1,
+    "manh_RequestIsHtml": 1,
+    "manh_ClassParser": {
+      "manh_ParListStr": "//*[@id='advanced-content']/div[contains(concat(' ',normalize-space(@class),' '),' advanced-element ')]",
+      "manh_ParName": ".//a/@title",
+      "manh_ParImg": ".//img/@src",
+      "manh_ParDetailUrl": ".//a/@href"
+    },
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "热门",
+        "manh_ItemUrl": "https://demonicscans.org/advanced.php?list=@&orderby=VIEWS%20DESC",
+        "manh_ItemPageN": 1
+      }
+    ]
+  },
+  "manh_SearchConfig": {
+    "manh_PreUrl": "https://demonicscans.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": 1,
+    "manh_RequestIsHtml": 1,
+    "manh_ClassParser": {
+      "manh_ParListStr": "//body/a[.//div[contains(concat(' ',normalize-space(@class),' '),' seach-right ')]]",
+      "manh_ParName": ".//div[contains(concat(' ',normalize-space(@class),' '),' seach-right ')]/div[1]",
+      "manh_ParImg": ".//img/@src",
+      "manh_ParDetailUrl": "@href"
+    },
+    "manh_SearchUrl": "https://demonicscans.org/search.php?manga=@",
+    "manh_PageN": 1,
+    "manh_SearchWordParseType": 1
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://demonicscans.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": 1,
+    "manh_RequestHtml": 1,
+    "manh_ListSort": 1,
+    "manh_DetailParser": {
+      "manh_ParImg": "//*[@id='manga-page']//img/@src",
+      "manh_ParIntro": "//*[@id='manga-info-rightColumn']//div[contains(concat(' ',normalize-space(@class),' '),' white-font ')]",
+      "manh_ParAuthor": "//*[@id='manga-info-stats']/div[contains(.,'Author')]/li[2]",
+      "manh_ParUpdate": "//*[@id='manga-info-stats']/div[contains(.,'Status')]/li[2]",
+      "manh_ParList": "//*[@id='chapters-list']/li/a[contains(concat(' ',normalize-space(@class),' '),' chplinks ')][not(@href=../preceding-sibling::li/a/@href)]",
+      "manh_ParChapterName": "./text()[normalize-space(.)!=''][1]",
+      "manh_ParChpaterUrl": "@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": 1,
+    "manh_PreUrl": "https://demonicscans.org",
+    "manh_ReferType": 1,
+    "manh_ReferUrl": "https://demonicscans.org/",
+    "manh_ContentParser": {
+      "manh_ParList": "//img[contains(concat(' ',normalize-space(@class),' '),' imgholder ')][not(starts-with(@src,'/img/'))]",
+      "manh_ParImg": "@src"
+    }
+  }
+}

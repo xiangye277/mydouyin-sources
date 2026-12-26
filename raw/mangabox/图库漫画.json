@@ -1,0 +1,88 @@
+{
+  "manh_ConfigName": "图库漫画",
+  "manh_ConfigId": "497",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "https://www.tuku.cc",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.tuku.cc/comics-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.tuku.cc/comics-tag1-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://www.tuku.cc/comics-tag2-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.tuku.cc/comics-tag6-p@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.tuku.cc/comics-tag16-p@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.tuku.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//a[@class='swiper-card-item-img']",
+      "manh_ParName": "./@title",
+      "manh_ParImg": "img/@data-original",
+      "manh_ParRepImg": "@",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.tuku.cc/search?title=@&page=#",
+    "manh_PageN": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_RequestIsGet": "1",
+    "manh_PreUrl": "https://www.tuku.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//a[@class='manga-bg']",
+      "manh_ParName": "./@title",
+      "manh_ParImg": "img/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.tuku.cc@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='chapter-wrap']/a[@class='chapter-item']",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href",
+      "manh_ParIntro": "//div[contains(@class,'manga-desc')]",
+      "manh_ParAuthor": "//p[@class='author']"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "2",
+    "manh_ContentParser": {
+      "manh_ParList": "//img[@data-original and contains(@class,'no-drag')]",
+      "manh_ParImg": "./@data-original"
+    }
+  }
+}

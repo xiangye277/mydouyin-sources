@@ -1,0 +1,109 @@
+{
+  "manh_ConfigName": "开心看漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "250",
+  "manh_ConfigUrl": "https://kxmanhua1.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://kxmanhua1.com/manga/library?type=0&complete=1&page=@&orderby=1",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://kxmanhua1.com/manga/library?type=2&complete=1&page=@&orderby=1",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://kxmanhua1.com/manga/library?type=3&complete=1&page=@&orderby=1",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://kxmanhua1.com/manga/library?type=1&complete=1&page=@&orderby=1",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://kxmanhua1.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//section[@class='product-page spad']/div/div/div/div/div",
+      "manh_ParName": "div/div[2]/h6/a",
+      "manh_ParAuthor": "div/div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/@data-setbg",
+      "manh_ParDetailUrl": "div/div[2]/h6/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://kxmanhua1.com/manga/search?keyword=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://kxmanhua1.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//section[@class='product-page spad']/div/div/div/div/div",
+      "manh_ParName": "div/div[2]/h6/a",
+      "manh_ParUpdateState": "div/div/div[2]",
+      "manh_ParIntro": "div/div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/@data-setbg",
+      "manh_ParDetailUrl": "div/div[2]/h6/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://kxmanhua1.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='chapter_list']/a",
+      "manh_ParAuthor": "//div[@class='anime__details__title']/span",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//div[@class='anime__details__text']/p[2]",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "https://kxmanhua1.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='anime__details__sidebar']/div[2]/div",
+      "manh_ParName": "div/p/a",
+      "manh_ParAuthor": "div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/@data-setbg",
+      "manh_ParDetailUrl": "div/p/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://kxmanhua1.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='blog__details__content']/img",
+      "manh_ParImg": "./@src",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "kxmanhua1.com"
+      ],
+      "manh_ParImgUrlRepDic": {
+        "http://": "https://"
+      }
+    }
+  }
+}

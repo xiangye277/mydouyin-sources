@@ -1,0 +1,385 @@
+{
+  "manh_ConfigName": "熱辣漫畫",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "441",
+  "manh_ConfigUrl": "https://www.manga2024.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=@&ordering=-popular&_update=true",
+        "manh_ParLimitN": "1"
+      },
+      {
+        "manh_ItemName": "愛情",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=aiqing&ordering=-popular&_update=true",
+        "manh_ParLimitN": "1"
+      },
+      {
+        "manh_ItemName": "歡樂向",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=huanlexiang&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒險",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=maoxian&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=qihuan&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=baihe&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=xiaoyuan&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=kehuan&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "東方",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=dongfang&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=danmei&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=shenghuo&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格鬥",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=gedou&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "轻小说",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=qingxiaoshuo&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=xuanyi&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=qita&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "神鬼",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=shengui&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=zhichang&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "TL",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=teenslove&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=mengxi&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=zhiyu&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "長條",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=changtiao&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "四格",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=sige&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "节操",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=jiecao&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "舰娘",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=jianniang&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=jingji&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=gaoxiao&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "伪娘",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=weiniang&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=rexue&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "励志",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=lizhi&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "性转换",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=xingzhuanhuan&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "彩色",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=COLOR&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "後宮",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=hougong&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美食",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=meishi&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=zhentan&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "AA",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=aa&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "音乐舞蹈",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=yinyuewudao&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=mohuan&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=zhanzheng&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=lishi&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异世界",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=yishijie&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "惊悚",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=jingsong&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机战",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=jizhan&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=dushi&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=chuanyue&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=kongbu&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "C100",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=comiket100&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=chongsheng&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "C99",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=comiket99&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "C101",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=comiket101&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "C97",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=comiket97&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "C96",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=comiket96&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生存",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=shengcun&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宅系",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=zhaixi&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=wuxia&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "C98",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=C98&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "C95",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=comiket95&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "FATE",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=fate&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "转生",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=zhuansheng&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "無修正",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=Uncensored&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=xianxia&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "LoveLive",
+        "manh_ItemUrl": "https://www.manga2024.com/api/v3/comics?free_type=1&limit=50&offset=0&theme=loveLive&ordering=-popular&_update=true",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.manga2024.com/api/v3/comic/@/group/default/chapters?limit=500&offset=0&_update=true",
+    "manh_ImgPreUrl": "@",
+    "manh_NodeArr": [
+      "results",
+      "list"
+    ],
+    "manh_ClassParser": {
+      "manh_ParLimitN": "50",
+      "manh_ParName": "name",
+      "manh_ParIntro": "datetime_updated",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover",
+      "manh_ParDetailUrl": "path_word"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.manga2024.com/api/v3/search/count?platform=1&limit=30&offset=#&q=@",
+    "manh_PageN": "0",
+    "manh_PreUrl": "https://www.manga2024.com/api/v3/comic/@/group/default/chapters?limit=500&offset=0&_update=true",
+    "manh_ImgPreUrl": "@",
+    "manh_SearchWordParseType": "1",
+    "manh_NodeArr": [
+      "results",
+      "comic",
+      "list"
+    ],
+    "manh_ClassParser": {
+      "manh_ParLimitN": "30",
+      "manh_ParName": "name",
+      "manh_ParIntro": "datetime_updated",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "cover",
+      "manh_ParDetailUrl": "path_word"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.manga2024.com/api/v3/comic/#/chapter/@?platform=1&_update=true",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_ChapterNodeArr": [
+      "results",
+      "list"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "name",
+      "manh_ParChapterName": "name",
+      "manh_ParChapterUpA": "uuid",
+      "manh_ParChpaterUpJ": "comic_path_word"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_NodeArr": [
+      "results",
+      "chapter",
+      "contents"
+    ],
+    "manh_ContentParser": {
+      "manh_ParImg": "url",
+      "manh_ParFifterArr": [
+        "manga2024.com"
+      ]
+    }
+  }
+}

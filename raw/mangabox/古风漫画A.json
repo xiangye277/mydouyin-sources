@@ -1,0 +1,206 @@
+{
+  "manh_ConfigName": "古风漫画A",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "436",
+  "manh_ConfigUrl": "https://gfmh.app",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "韩国",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/528/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "咚漫",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/529/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "原创",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/531/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异形",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/532/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "偶像",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/533/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "歌舞",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/534/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宅斗",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/536/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宅向",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/538/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "青春",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/539/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "西幻",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/540/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/541/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/542/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/543/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其它",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/544/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战斗",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/545/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/546/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/547/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/548/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/549/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "现代",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/550/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "总裁",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/551/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/552/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/553/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://gfmh.app/category/tags/554/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://gfmh.app@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='catagory-list']/li",
+      "manh_ParName": "a[@class='txt']",
+      "manh_ParAuthor": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://gfmh.app/index.php/search?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://gfmh.app@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='u_list']/li",
+      "manh_ParName": "div[2]/a",
+      "manh_ParUpdateState": "div[2]/p/span[2]",
+      "manh_ParIntro": "div[2]/p[3]/span[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://gfmh.app@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='listbox']/ul/li",
+      "manh_ParAuthor": "//div[@class='info']/p[2]",
+      "manh_ParUpdate": "//div[@class='info']/p[4]",
+      "manh_ParIntro": "//div[@class='text']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://gfmh.app@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='likebox']/ul/li",
+      "manh_ParName": "a[2]",
+      "manh_ParAuthor": "span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_PreUrl": "https://img.baipiaoguai.org",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://gfmh.app/",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParImg": "Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)",
+      "manh_ParSep": ",",
+      "manh_ParFifterArr": [
+        "gfmh.app"
+      ]
+    }
+  }
+}

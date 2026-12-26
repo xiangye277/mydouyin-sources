@@ -1,0 +1,164 @@
+{
+  "manh_ConfigName": "Asmodeus Scans",
+  "manh_ConfigId": 17633402,
+  "manh_LanuageType": 1,
+  "manh_ConfigUrl": "https://asmotoon.com",
+  "manh_DetailIsJson": 2,
+  "manh_CflareType": 1,
+  "manh_SearchCflareType": 1,
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_PreUrl": "https://asmotoon.com@",
+    "manh_PreUrl1": "https://asmotoon.com/?_chapters_html=1&series_slug=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": 1,
+    "manh_RequestIsGet": 1,
+    "manh_ClassParser": {
+      "manh_ParListStr": "//a[contains(concat(' ',normalize-space(@class),' '),' group ')][.//h2][not(.//span[translate(normalize-space(.),'abcdefghijklmnopqrstuvwxyz','ABCDEFGHIJKLMNOPQRSTUVWXYZ')='NOVEL'])]",
+      "manh_ParName": ".//h2",
+      "manh_ParImg": ".//img/@data-src",
+      "manh_ParImg1": ".//img/@src",
+      "manh_ParDetailUrl": "@href",
+      "manh_ParIntro": ".//p",
+      "manh_ParAuthor": ".//div[span[normalize-space(.)='Author:']]/span[2]",
+      "manh_ParLimitN": 20,
+      "manh_ParCutBegin": "\"html\":\"",
+      "manh_ParCutEnd": "\",\"has_more\":",
+      "manh_ParCutRep": {
+        "\\/": "/",
+        "\\\"": "\"",
+        "\\n": "\n",
+        "\\r": "\r",
+        "\\t": "\t",
+        "\\u0026": "&#38;",
+        "\\u0027": "&#39;",
+        "\\u003c": "&#60;",
+        "\\u003e": "&#62;",
+        "\\u00a0": "&#160;",
+        "\\u00b7": "&#183;",
+        "\\u00e9": "&#233;",
+        "\\u200b": "&#8203;",
+        "\\u2013": "&#8211;",
+        "\\u2014": "&#8212;",
+        "\\u2018": "&#8216;",
+        "\\u2019": "&#8217;",
+        "\\u201c": "&#8220;",
+        "\\u201d": "&#8221;",
+        "\\u2026": "&#8230;",
+        "\\u3000": "&#12288;"
+      }
+    },
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "最新更新",
+        "manh_ItemUrl": "https://asmotoon.com/?_ajax=search&sort=latest&offset=@",
+        "manh_ItemPageN": 0
+      },
+      {
+        "manh_ItemName": "热门",
+        "manh_ItemUrl": "https://asmotoon.com/?_ajax=search&sort=popular&offset=@",
+        "manh_ItemPageN": 0
+      },
+      {
+        "manh_ItemName": "Manga",
+        "manh_ItemUrl": "https://asmotoon.com/?_ajax=search&type=manga&offset=@",
+        "manh_ItemPageN": 0
+      },
+      {
+        "manh_ItemName": "Manhwa",
+        "manh_ItemUrl": "https://asmotoon.com/?_ajax=search&type=manhwa&offset=@",
+        "manh_ItemPageN": 0
+      },
+      {
+        "manh_ItemName": "Manhua",
+        "manh_ItemUrl": "https://asmotoon.com/?_ajax=search&type=manhua&offset=@",
+        "manh_ItemPageN": 0
+      },
+      {
+        "manh_ItemName": "Mangatoon",
+        "manh_ItemUrl": "https://asmotoon.com/?_ajax=search&type=mangatoon&offset=@",
+        "manh_ItemPageN": 0
+      }
+    ]
+  },
+  "manh_SearchConfig": {
+    "manh_PreUrl": "https://asmotoon.com@",
+    "manh_PreUrl1": "https://asmotoon.com/?_chapters_html=1&series_slug=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": 1,
+    "manh_RequestIsGet": 1,
+    "manh_ClassParser": {
+      "manh_ParListStr": "//a[contains(concat(' ',normalize-space(@class),' '),' group ')][.//h2][not(.//span[translate(normalize-space(.),'abcdefghijklmnopqrstuvwxyz','ABCDEFGHIJKLMNOPQRSTUVWXYZ')='NOVEL'])]",
+      "manh_ParName": ".//h2",
+      "manh_ParImg": ".//img/@data-src",
+      "manh_ParImg1": ".//img/@src",
+      "manh_ParDetailUrl": "@href",
+      "manh_ParIntro": ".//p",
+      "manh_ParAuthor": ".//div[span[normalize-space(.)='Author:']]/span[2]",
+      "manh_ParLimitN": 20,
+      "manh_ParCutBegin": "\"html\":\"",
+      "manh_ParCutEnd": "\",\"has_more\":",
+      "manh_ParCutRep": {
+        "\\/": "/",
+        "\\\"": "\"",
+        "\\n": "\n",
+        "\\r": "\r",
+        "\\t": "\t",
+        "\\u0026": "&#38;",
+        "\\u0027": "&#39;",
+        "\\u003c": "&#60;",
+        "\\u003e": "&#62;",
+        "\\u00a0": "&#160;",
+        "\\u00b7": "&#183;",
+        "\\u00e9": "&#233;",
+        "\\u200b": "&#8203;",
+        "\\u2013": "&#8211;",
+        "\\u2014": "&#8212;",
+        "\\u2018": "&#8216;",
+        "\\u2019": "&#8217;",
+        "\\u201c": "&#8220;",
+        "\\u201d": "&#8221;",
+        "\\u2026": "&#8230;",
+        "\\u3000": "&#12288;"
+      }
+    },
+    "manh_SearchUrl": "https://asmotoon.com/?_ajax=search&q=@&offset=#",
+    "manh_PageN": 0,
+    "manh_SearchWordParseType": 1
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://asmotoon.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": 1,
+    "manh_RequestHtml": 1,
+    "manh_RequestHtml1": 0,
+    "manh_ChapterNodeArr": [
+      "rows_html"
+    ],
+    "manh_ListSort": 1,
+    "manh_DetailParser": {
+      "manh_ParDetailId": "//*[@id='chapters-list']/@data-series-slug",
+      "manh_ParImg": "//meta[@property='og:image']/@content",
+      "manh_ParAuthor": "//p[contains(@class,'l2-by')]",
+      "manh_ParIntro": "//*[@id='series-desc']",
+      "manh_ParUpdate": "//*[contains(@class,'l2-meta')]/span",
+      "manh_ParList": "//a[contains(concat(' ',normalize-space(@class),' '),' chapter-row ')][not(@data-ch-locked='1')]",
+      "manh_ParChapterName": "@data-ch-label",
+      "manh_ParChapterName1": "@data-ch-label",
+      "manh_ParChpaterUrl": "@href",
+      "manh_ParChapterUpA": "@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": 1,
+    "manh_ReferType": 1,
+    "manh_ReferUrl": "https://asmotoon.com/",
+    "manh_ContentParser": {
+      "manh_ParList": "//*[@id='strip-reader']//img[contains(concat(' ',normalize-space(@class),' '),' reader-page ')]",
+      "manh_ParImg": "@src"
+    }
+  }
+}

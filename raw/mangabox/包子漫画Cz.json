@@ -1,0 +1,138 @@
+{
+  "manh_ConfigName": "包子漫画Cz",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "https://cn.dzmanga.com",
+  "manh_ConfigId": "318",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_VerifyType": "1",
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://cn.dzmanga.com/api/bzmhq/amp_comic_list?type=all&region=all&filter=*&page=@&limit=36&language=tw&__amp_source_origin=https://www.twmanga.com",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://cn.dzmanga.com/api/bzmhq/amp_comic_list?type=all&region=cn&filter=*&page=@&limit=36&language=tw&__amp_source_origin=https://www.twmanga.com",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://cn.dzmanga.com/api/bzmhq/amp_comic_list?type=all&region=jp&filter=*&page=@&limit=36&language=tw&__amp_source_origin=https://www.twmanga.com",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://cn.dzmanga.com/api/bzmhq/amp_comic_list?type=all&region=kr&filter=*&page=@&limit=36&language=tw&__amp_source_origin=https://www.twmanga.com",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欧美漫",
+        "manh_ItemUrl": "https://cn.dzmanga.com/api/bzmhq/amp_comic_list?type=all&region=en&filter=*&page=@&limit=36&language=tw&__amp_source_origin=https://www.twmanga.com",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "完本",
+        "manh_ItemUrl": "https://cn.dzmanga.com/api/bzmhq/amp_comic_list?type=all&region=all&state=pub&filter=*&page=@&limit=36&language=tw&__amp_source_origin=https://www.twmanga.com",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://cn.dzmanga.com/comic/@",
+    "manh_ImgPreUrl": "https://static-tw.baozimh.com/cover/@",
+    "manh_NodeArr": [
+      "items"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "name",
+      "manh_ParIntro": "author",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "topic_img",
+      "manh_ParDetailUrl": "comic_id"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchIsNone": "99",
+    "manh_SearchUrl": "https://cn.dzmanga.com/search?q=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://cn.dzmanga.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "0",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='pure-g classify-items']/div",
+      "manh_ParName": "a[2]/div",
+      "manh_ParAuthor": "a[2]/small",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "a/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/amp-img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.61 Safari/537.36",
+      "Referer": "https://cn.dzmanga.com/"
+    },
+    "manh_PreUrl": "https://ioscn3.bzmgapp.com/baozimhapp/comic/chapter/@/#_￥.html",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_ChapterParserType": "2",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='pure-g']/div",
+      "manh_ParAuthor": "//meta[@name='og:novel:author']/@content",
+      "manh_ParUpdate": "//meta[@name='og:novel:status']/@content",
+      "manh_ParIntro": "//meta[@name='og:description']/@content",
+      "manh_ParChapterName": "a/div/span",
+      "manh_ParChapterUpA": "a/@href&comic_id=(.*?)$$$#1",
+      "manh_ParChpaterUpJ": "a/@href&section_slot=(.*?)$$$#1",
+      "manh_ParChpaterUpQ": "a/@href&chapter_slot=(.*?)$#1"
+    },
+    "manh_PreUrl_Recom": "https://cn.dzmanga.com/comic/@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='recommend pure-g']/div",
+      "manh_ParName": "a/span",
+      "manh_ParIntro": "a/div",
+      "manh_ParImg": "a/amp-img/@src",
+      "manh_ParDetailUrl": "a/@href&comic/(.*?)$#1"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "baozimh_ios/1.0.0/gb/",
+      "Referer": "https://appcn.baozimh.com/",
+      "app-version": "1.0.0",
+      "app-id": "baozimh_ios",
+      "Accept-Encoding": "gzip, deflate, br",
+      "Accept-Language": "zh-CN,zh-Hans;q=0.9",
+      "Connection": "keep-alive",
+      "Accept": "*/*"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://appcn.baozimh.com/",
+    "manh_ContentParser": {
+      "manh_ParList": "//ul[@class='comic-contain']/div",
+      "manh_ParImg": "img/@data-src",
+      "manh_ParImgUrlRepDic": {
+        "//s.baozicdn.com": "//ascn-a2.linkdatas.com",
+        "//s1.baozicdn.com": "//ascn-a2.linkdatas.com",
+        "//s2.baozicdn.com": "//ascn-a2.linkdatas.com"
+      },
+      "manh_ParFifterArr": [
+        "baozimhapp.com",
+        "cn.dzmanga.com"
+      ]
+    }
+  }
+}

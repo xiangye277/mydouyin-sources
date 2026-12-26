@@ -1,0 +1,386 @@
+{
+  "manh_ConfigName": "MangaHub",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "483",
+  "manh_ConfigUrl": "https://mangahub.us",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=action",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=adventure",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=comedy",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adult",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=adult",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=drama",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Historical",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=historical",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Martial Arts",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=martial-arts",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Romance",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=romance",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=ecchi",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Supernatural",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=supernatural",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Webtoons",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=webtoons",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Manhwa",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=manhwa",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=fantasy",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=harem",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shounen",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=shounen",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Manhua",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=manhua",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mature",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=mature",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Seinen",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=seinen",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sports",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=sports",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "School Life",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=school-life",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Smut",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=smut",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=mystery",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Psychological",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=psychological",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Cooking",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=cooking",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=horror",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Tragedy",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=tragedy",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Doujinshi",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=doujinshi",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sci-Fi",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=sci-fi",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Shoujo",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=shoujo",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Gender bender",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=gender-bender",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Josei",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=josei",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mecha",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=mecha",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Medical",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=medical",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Magic",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=magic",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "4-Koma",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=4-koma",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Music",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=music",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Game",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=game",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Samurai",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=samurai",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ninja",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=ninja",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Cultivation",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=cultivation",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "R-18",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=r-18",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Demons",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=demons",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Magical Girls",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=magical-girls",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Cartoon",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=cartoon",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Post-Apocalyptic",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=post-apocalyptic",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Anthology",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=anthology",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Delinquents",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=delinquents",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Vampires",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=vampires",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Zombies",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=zombies",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Villainess",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=villainess",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Office Workers",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=office-workers",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Animals",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=animals",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Loli",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=loli",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Aliens",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=aliens",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Monsters",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=monsters",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Time Travel",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=time-travel",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Crime",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=crime",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Military",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=military",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Superhero",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=superhero",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Wuxia",
+        "manh_ItemUrl": "https://mangahub.us/search/page/@?q=&order=POPULAR&genre=wuxia",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='row']/div",
+      "manh_ParName": "div/div[2]/h4/a",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div[2]/h4/small",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/img/@src",
+      "manh_ParDetailUrl": "div/div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://mangahub.us/search?q=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='row']/div",
+      "manh_ParName": "div/div[2]/h4/a",
+      "manh_ParUpdateState": "div/div[2]/h4/small",
+      "manh_ParIntro": "div/div[2]/span/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/img/@src",
+      "manh_ParDetailUrl": "div/div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_RequestIsGet": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//ul[@class='MWqeC list-group']/li",
+      "manh_ParAuthor": "//div[@class='_3owCZ col-md-9 col-sm-8 col-xs-6']/div/div/span[2]",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "a[@class='_3pfyN']/span",
+      "manh_ParChpaterUrl": "a[@class='_3pfyN']/@href",
+      "manh_ParChapterName1": "span/a[@class='_3pfyN']/span",
+      "manh_ParChpaterUrl1": "span/a[@class='_3pfyN']/@href"
+    },
+    "manh_PreUrl_Recom": "@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='slick-list']/div/div",
+      "manh_ParName": "div/div/div[2]/strong/a",
+      "manh_ParIntro": "div/div/div[2]/em/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/div/@style&url((.*?))#1",
+      "manh_ParDetailUrl": "div/div/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.4 Safari/605.1.15"
+    },
+    "manh_ParserType": "web",
+    "manh_ContentParser": {
+      "manh_ParserType": "999",
+      "manh_ParWebIsFin": "1",
+      "manh_ParAfterTime": "2",
+      "manh_ParSep": "imgx.mghcdn.com",
+      "manh_ParFifterArr": [
+        "mangahub.us"
+      ]
+    }
+  }
+}

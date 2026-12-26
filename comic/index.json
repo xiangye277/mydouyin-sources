@@ -1,0 +1,373 @@
+[
+  {
+    "key": "src359",
+    "name": "177漫畫",
+    "fileName": "sources/src359.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "firescans",
+    "name": "FireScans",
+    "fileName": "sources/firescans.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "galaxydegenscans",
+    "name": "GalaxyDegenScans",
+    "fileName": "sources/galaxydegenscans.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "jf",
+    "name": "JF",
+    "fileName": "sources/jf.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "likemanga",
+    "name": "LikeManga",
+    "fileName": "sources/likemanga.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "manga18",
+    "name": "Manga18",
+    "fileName": "sources/manga18.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "mangapark1",
+    "name": "MangaPark1",
+    "fileName": "sources/mangapark1.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "mangaworld",
+    "name": "MangaWorld",
+    "fileName": "sources/mangaworld.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（detail.manh_ParImg；list.manh_ParImg）"
+  },
+  {
+    "key": "mycomic",
+    "name": "MyComic",
+    "fileName": "sources/mycomic.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "p5",
+    "name": "P5韩漫",
+    "fileName": "sources/p5.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "rawkuma",
+    "name": "Rawkuma",
+    "fileName": "sources/rawkuma.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "readcomicsonline",
+    "name": "ReadComicsOnline",
+    "fileName": "sources/readcomicsonline.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "weloma",
+    "name": "WeLoMa",
+    "fileName": "sources/weloma.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "weebcentral",
+    "name": "WeebCentral",
+    "fileName": "sources/weebcentral.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "yyds",
+    "name": "YYDS",
+    "fileName": "sources/yyds.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（search skipped）"
+  },
+  {
+    "key": "mycomic_2",
+    "name": "MyComic",
+    "fileName": "sources/mycomic_2.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src391",
+    "name": "127漫画",
+    "fileName": "sources/src391.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src248",
+    "name": "鸟鸟韩漫",
+    "fileName": "sources/src248.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src373",
+    "name": "鸟鸟韩漫5",
+    "fileName": "sources/src373.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "mb_6c",
+    "name": "鸟鸟韩漫6c",
+    "fileName": "sources/mb_6c.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "mb_6x",
+    "name": "鸟鸟韩漫6x",
+    "fileName": "sources/mb_6x.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "nc6",
+    "name": "鸟鸟韩漫nc6",
+    "fileName": "sources/nc6.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "org",
+    "name": "鸟鸟韩漫org",
+    "fileName": "sources/org.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src326",
+    "name": "妖精漫画",
+    "fileName": "sources/src326.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src487",
+    "name": "愛看漫畫",
+    "fileName": "sources/src487.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src485",
+    "name": "万年漫画",
+    "fileName": "sources/src485.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "gl",
+    "name": "包子漫画GL",
+    "fileName": "sources/gl.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src455",
+    "name": "嗶哩漫畫",
+    "fileName": "sources/src455.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src450",
+    "name": "大人漫画",
+    "fileName": "sources/src450.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src104",
+    "name": "魔兔",
+    "fileName": "sources/src104.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src250",
+    "name": "开心看漫画",
+    "fileName": "sources/src250.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src55",
+    "name": "来漫画8",
+    "fileName": "sources/src55.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "c",
+    "name": "来漫画C",
+    "fileName": "sources/c.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src495",
+    "name": "松子漫画",
+    "fileName": "sources/src495.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src431",
+    "name": "毒牙漫画",
+    "fileName": "sources/src431.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src444",
+    "name": "滴滴漫画",
+    "fileName": "sources/src444.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src59",
+    "name": "漫客栈",
+    "fileName": "sources/src59.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src338",
+    "name": "漫小肆韩漫",
+    "fileName": "sources/src338.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "c_2",
+    "name": "漫小肆韩漫c",
+    "fileName": "sources/c_2.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "i",
+    "name": "漫小肆韩漫i",
+    "fileName": "sources/i.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "w",
+    "name": "漫小肆韩漫w",
+    "fileName": "sources/w.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "x",
+    "name": "漫小肆韩漫x",
+    "fileName": "sources/x.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src89",
+    "name": "漫画160",
+    "fileName": "sources/src89.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src334",
+    "name": "漫画大全网",
+    "fileName": "sources/src334.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src239",
+    "name": "漫蛙漫画",
+    "fileName": "sources/src239.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "gl_2",
+    "name": "漫蛙漫画GL",
+    "fileName": "sources/gl_2.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "da",
+    "name": "漫蛙漫画da",
+    "fileName": "sources/da.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src382",
+    "name": "漫香阁",
+    "fileName": "sources/src382.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src490",
+    "name": "瓜子漫画",
+    "fileName": "sources/src490.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（detail.manh_ParAuthor）"
+  },
+  {
+    "key": "src353",
+    "name": "笔趣漫画",
+    "fileName": "sources/src353.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src224",
+    "name": "艾米免费漫画",
+    "fileName": "sources/src224.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（search skipped）"
+  },
+  {
+    "key": "src283",
+    "name": "野蛮漫画",
+    "fileName": "sources/src283.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（无警告）"
+  },
+  {
+    "key": "src316",
+    "name": "阅漫屋",
+    "fileName": "sources/src316.js",
+    "version": "0.1.0",
+    "description": "MangaBox 规则转换（search skipped）"
+  }
+]

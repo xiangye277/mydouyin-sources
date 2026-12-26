@@ -1,0 +1,112 @@
+{
+  "manh_ConfigName": "饿狼小说",
+  "manh_ConfigType": "1",
+  "manh_ConfigId": "6048",
+  "manh_ConfigUrl": "http://www.elkoparts.net",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "玄幻奇幻",
+        "manh_ItemUrl": "http://www.elkoparts.net/ksl/1/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠仙侠",
+        "manh_ItemUrl": "http://www.elkoparts.net/ksl/2/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市言情",
+        "manh_ItemUrl": "http://www.elkoparts.net/ksl/3/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史军事",
+        "manh_ItemUrl": "http://www.elkoparts.net/ksl/4/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游竞技",
+        "manh_ItemUrl": "http://www.elkoparts.net/ksl/5/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻灵异",
+        "manh_ItemUrl": "http://www.elkoparts.net/ksl/6/@.html",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女生频道",
+        "manh_ItemUrl": "http://www.elkoparts.net/ksl/7/@.html",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "http://www.elkoparts.net@",
+    "manh_ImgPreUrl": "http://www.elkoparts.net/files/article/image/@s.jpg",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='txt-list txt-list-row5']/li",
+      "manh_ParName": "span[2]/a",
+      "manh_ParIntro": "span[3]/a",
+      "manh_ParImgType": "1",
+      "manh_ParDetailUrl": "span[2]/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "http://www.elkoparts.net/search.php?keyWord=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "http://www.elkoparts.net@",
+    "manh_ImgPreUrl": "http://www.elkoparts.net/files/article/image/@s.jpg",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//ul[@class='txt-list txt-list-row5']/li",
+      "manh_ParName": "span[2]/a",
+      "manh_ParUpdateState": "span[4]",
+      "manh_ParIntro": "span[3]/a",
+      "manh_ParImgType": "1",
+      "manh_ParDetailUrl": "span[2]/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "http://www.elkoparts.net@",
+    "manh_ImgPreUrl": "@",
+    "manh_MoreMlPreUrl": "http://www.elkoparts.net@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='row row-section']/div/div[2]/ul/li",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParUpdate": "//meta[@property='og:novel:update_time']/@content",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href",
+      "manh_ParBookMlList": "//select[@name='pageselect']/option",
+      "manh_ParMoreMlName": ".",
+      "manh_ParMoreMlUrl": "./@value"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParserType": "1",
+      "manh_ParContent": "//div[@id='content']",
+      "manh_ParFifterArr": [
+        "elkoparts.net"
+      ],
+      "manh_ParContentRepStr": [
+        "\n                        read2();"
+      ]
+    }
+  }
+}

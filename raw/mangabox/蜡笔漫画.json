@@ -1,0 +1,83 @@
+{
+  "manh_ConfigName": "蜡笔漫画",
+  "manh_ConfigId": "493",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "https://www.labimanhua.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.labimanhua.com/category/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国内",
+        "manh_ItemUrl": "https://www.labimanhua.com/category/area/guonei/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日本",
+        "manh_ItemUrl": "https://www.labimanhua.com/category/area/riben/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩国",
+        "manh_ItemUrl": "https://www.labimanhua.com/category/area/hanguo/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.labimanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//li/a[@title][div/img][div/h3]",
+      "manh_ParName": "./@title",
+      "manh_ParImg": "div/img/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.labimanhua.com/search?q=@&page=#",
+    "manh_PageN": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_RequestIsGet": "1",
+    "manh_PreUrl": "https://www.labimanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//li/a[@title][div/img][div/h3]",
+      "manh_ParName": "./@title",
+      "manh_ParImg": "div/img/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.labimanhua.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//*[@id='chapter-grid']/li/a",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href",
+      "manh_ParIntro": "//meta[@name='description']/@content"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "web",
+    "manh_ReferType": "0",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParWebIsFin": "1",
+      "manh_ParList": "document.readyState",
+      "manh_ParImg": "Array.isArray(window.params?.chapter_images) ? window.params.chapter_images.filter(url => typeof url === 'string' && /^https?:\\/\\//i.test(url)) : []"
+    }
+  }
+}

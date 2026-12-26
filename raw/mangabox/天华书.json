@@ -1,0 +1,171 @@
+{
+  "manh_ConfigName": "天华书",
+  "manh_ConfigType": "1",
+  "manh_ConfigId": "6067",
+  "manh_ConfigUrl": "https://m.tianhuabooks.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+    "Accept-Language": "zh-CN,zh;q=0.9",
+    "Referer": "https://m.tianhuabooks.com/"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "玄幻魔法",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/dirfen/categories-1/@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠修真",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/dirfen/categories-2/@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市言情",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/dirfen/categories-3/@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "历史军事",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/dirfen/categories-4/@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游竞技",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/dirfen/categories-5/@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻小说",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/dirfen/categories-6/@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖灵异",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/dirfen/categories-7/@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "其他小说",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/dirfen/categories-8/@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日点击",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/dayvisit/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "周点击",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/weekvisit/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "月点击",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/monthvisit/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "总点击",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/allvisit/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日推荐",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/dayvote/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "周推荐",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/weekvote/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "月推荐",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/monthvote/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "总推荐",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/allvote/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "总收藏",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/goodnum/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "字数榜",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/size/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "最新入库",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/postdate/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "最近更新",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/bestcharts/charts/lastupdate/p@.asp",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "完本",
+        "manh_ItemUrl": "https://m.tianhuabooks.com/finishread/wb_@.asp",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='sort_list_con'][.//div[@class='con_d1']/a] | //div[@class='full_content'][p[@class='p2']/a]",
+      "manh_ParName": ".//div[@class='con_d1']/a | ./p[@class='p2']/a",
+      "manh_ParDetailUrl": ".//div[@class='con_d1']/a/@href | ./p[@class='p2']/a/@href",
+      "manh_ParAuthor": ".//div[@class='con_d2']/p/a | ./p[@class='p3']/a",
+      "manh_ParImg": "./div[@class='img']/a/img/@src",
+      "manh_ParRepImg": "@",
+      "manh_ParIntro": ".//div[@class='con_d3']",
+      "manh_ParUpdateState": ".//div[@class='con_d2']/span"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://m.tianhuabooks.com/s.php?keyword=@",
+    "manh_SearchWordParseType": "1",
+    "manh_SearchIsNone": "1"
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_MoreMlPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='info_list']/ul/li/a[@href]",
+      "manh_ParChapterName": ".",
+      "manh_ParChpaterUrl": "./@href",
+      "manh_ParMoreType": "99",
+      "manh_ParBookMlList": "//select[@name='pageselect']/option[@value]",
+      "manh_ParMoreMlName": ".",
+      "manh_ParMoreMlUrl": "./@value",
+      "manh_ParAuthor": "//meta[@property='og:novel:author']/@content",
+      "manh_ParImg": "//meta[@property='og:image']/@content",
+      "manh_ParUpdate": "//meta[@property='og:novel:update_time']/@content",
+      "manh_ParIntro": "//meta[@property='og:description']/@content"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "netone",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParList": "//div[@id='chapter_con']//text()[not(ancestor::script or ancestor::style or ancestor::center or ancestor::*[@id='p-cache-provider'])]",
+      "manh_ParContent": ".",
+      "manh_ParNextChapterUrl": "//div[@class='chaper_na5']/a[normalize-space(.)='下一页']/@href",
+      "manh_ParNextIsNull": "1"
+    }
+  }
+}

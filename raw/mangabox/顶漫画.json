@@ -1,0 +1,358 @@
+{
+  "manh_ConfigName": "顶漫画",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "227",
+  "manh_ConfigUrl": "https://www.dingmanhua.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=0&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=1&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "欢乐",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=2&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "搞笑",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=3&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=4&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=5&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "爱情",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=6&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "百合",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=7&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=8&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=9&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异界",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=10&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=12&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=13&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "妹控",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=14&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生活",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=15&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "竞技",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=16&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "同人",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=17&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "伪娘",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=18&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "东方",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=19&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美食",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=20&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "格斗",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=21&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战争",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=22&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "舰娘",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=23&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=24&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=25&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "职场",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=26&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "性转",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=27&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "萌系",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=28&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "后宫",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=29&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "节操",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=30&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔法",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=31&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=32&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=33&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "仙侠",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=34&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=35&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异能",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=36&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "网游",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=37&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女主",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=39&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恐怖",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=40&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=41&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日常",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=42&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "侦探",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=43&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "言情",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=44&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "生存",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=45&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "武侠",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=46&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "系统",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=47&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "末世",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=49&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修仙",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=52&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=54&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "机战",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=61&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "耽美",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=0&tag=73&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=1&tag=&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=3&tag=&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://www.dingmanhua.com/sort/?category=4&tag=&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://www.dingmanhua.com/comic/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='manga-grid']/article",
+      "manh_ParName": "a/div[2]/div",
+      "manh_ParIntro": "a/div/span",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@data-src",
+      "manh_ParDetailUrl": "a/@href&/comic/(.*?).html#1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.dingmanhua.com/search?query=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.dingmanhua.com/comic/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='manga-grid']/div",
+      "manh_ParName": "a/div[2]/div",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/img/@data-src",
+      "manh_ParDetailUrl": "a/@href&/comic/(.*?).html#1"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.dingmanhua.com/chapter/@-#.html",
+    "manh_ImgPreUrl": "@",
+    "manh_ListSort": "1",
+    "manh_Params": {
+      "": ""
+    },
+    "manh_ChapterNodeArr": [
+      "data",
+      "chapters"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "",
+      "manh_ParChapterName": "chapterName",
+      "manh_ParChapterUpA": "contentId",
+      "manh_ParChpaterUpJ": "id"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "web",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.dingmanhua.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "10",
+      "manh_WebUserAgent": "1",
+      "manh_ParBeforeTime": "3",
+      "manh_ParList": "imagesDiv.innerHTML",
+      "manh_ParList1": "//img",
+      "manh_ParImg": "./@data-src",
+      "manh_ParImgUrlRepDic": {
+        "4d1416e8-c2a7-48d8-97f1-fc65a6193738/1": "1",
+        "4d1416e8-c2a7-48d8-97f1-fc65a6193738/2": "2"
+      },
+      "manh_ParFifterArr": [
+        "dingmanhua.com"
+      ]
+    }
+  }
+}
