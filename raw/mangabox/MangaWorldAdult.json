@@ -1,0 +1,72 @@
+{
+  "manh_ConfigName": "MangaWorldAdult",
+  "manh_ConfigId": 17634011,
+  "manh_LanuageType": 1,
+  "manh_ConfigUrl": "https://www.mangaworldadult.net",
+  "manh_CflareType": 1,
+  "manh_SearchCflareType": 1,
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": 1,
+    "manh_RequestIsGet": 1,
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[contains(concat(' ',normalize-space(@class),' '),' comics-grid ')]//*[contains(concat(' ',normalize-space(@class),' '),' entry ')]",
+      "manh_ParName": ".//a/@title",
+      "manh_ParImg": "(.//img/@data-lazy-src[normalize-space(.)!=''] | .//img[not(@data-lazy-src) or normalize-space(@data-lazy-src)='']/@data-src[normalize-space(.)!=''] | .//img[(not(@data-lazy-src) or normalize-space(@data-lazy-src)='') and (not(@data-src) or normalize-space(@data-src)='')]/@src)[1]",
+      "manh_ParDetailUrl": ".//a/@href"
+    },
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部作品",
+        "manh_ItemUrl": "https://www.mangaworldadult.net/archive?page=@",
+        "manh_ItemPageN": 1
+      }
+    ]
+  },
+  "manh_SearchConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": 1,
+    "manh_RequestIsGet": 1,
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[contains(concat(' ',normalize-space(@class),' '),' comics-grid ')]//*[contains(concat(' ',normalize-space(@class),' '),' entry ')]",
+      "manh_ParName": ".//a/@title",
+      "manh_ParImg": "(.//img/@data-lazy-src[normalize-space(.)!=''] | .//img[not(@data-lazy-src) or normalize-space(@data-lazy-src)='']/@data-src[normalize-space(.)!=''] | .//img[(not(@data-lazy-src) or normalize-space(@data-lazy-src)='') and (not(@data-src) or normalize-space(@data-src)='')]/@src)[1]",
+      "manh_ParDetailUrl": ".//a/@href"
+    },
+    "manh_SearchUrl": "https://www.mangaworldadult.net/archive?page=#&keyword=@",
+    "manh_PageN": 1,
+    "manh_SearchWordParseType": 1
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@?style=list",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": 1,
+    "manh_RequestHtml": 1,
+    "manh_ListSort": 1,
+    "manh_DetailParser": {
+      "manh_ParImg": "(//div[contains(concat(' ',normalize-space(@class),' '),' comic-info ')]//*[contains(concat(' ',normalize-space(@class),' '),' thumb ')]//img/@data-lazy-src[normalize-space(.)!=''] | //div[contains(concat(' ',normalize-space(@class),' '),' comic-info ')]//*[contains(concat(' ',normalize-space(@class),' '),' thumb ')]//img[not(@data-lazy-src) or normalize-space(@data-lazy-src)='']/@data-src[normalize-space(.)!=''] | //div[contains(concat(' ',normalize-space(@class),' '),' comic-info ')]//*[contains(concat(' ',normalize-space(@class),' '),' thumb ')]//img[(not(@data-lazy-src) or normalize-space(@data-lazy-src)='') and (not(@data-src) or normalize-space(@data-src)='')]/@src)[1]",
+      "manh_ParIntro": "//*[@id='noidungm']",
+      "manh_ParAuthor": "//a[contains(@href,'/archive?author=')]",
+      "manh_ParUpdate": "//a[contains(@href,'/archive?status=')]",
+      "manh_ParList": "//*[contains(concat(' ',normalize-space(@class),' '),' chapters-wrapper ')]//*[contains(concat(' ',normalize-space(@class),' '),' chapter ')]",
+      "manh_ParChapterName": ".//span[contains(concat(' ',normalize-space(@class),' '),' d-inline-block ')]",
+      "manh_ParChpaterUrl": ".//a[contains(concat(' ',normalize-space(@class),' '),' chap ')]/@href&^([^?]+)#1"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": 1,
+    "manh_PreUrl": "https://www.mangaworldadult.net",
+    "manh_ReferType": 1,
+    "manh_ReferUrl": "https://www.mangaworldadult.net/",
+    "manh_ContentParser": {
+      "manh_ParList": "//*[@id='page']//img[contains(concat(' ',normalize-space(@class),' '),' page-image ')]",
+      "manh_ParImg": "@src"
+    }
+  }
+}

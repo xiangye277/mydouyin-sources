@@ -1,0 +1,131 @@
+{
+  "manh_ConfigName": "HentaiHand",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "404",
+  "manh_ConfigUrl": "https://hentaihand.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "big breasts",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=29&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "group",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=6&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "lolicon",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=3&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "nakadashi",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=26&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "blowjob",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=27&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "full color",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=32&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "schoolgirl",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=46&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "rape",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=8&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "shotacon",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=34&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "incest",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=61&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "tankoubon",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=109&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "bondage",
+        "manh_ItemUrl": "https://hentaihand.com/api/comics?per_page=18&tags=66&page=@&lang=en&q=&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://hentaihand.com/api/comics/@/images?lang=en&nsfw=false",
+    "manh_ImgPreUrl": "@",
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParIntro": "uploaded_at",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "image_url",
+      "manh_ParDetailUrl": "slug"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://hentaihand.com/api/comics?page=1&lang=en&q=@&sort=uploaded_at&order=desc&duration=day&nsfw=false",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://hentaihand.com/api/comics/@/images?lang=en&nsfw=false",
+    "manh_ImgPreUrl": "@",
+    "manh_SearchWordParseType": "1",
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "uploaded_at",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "image_url",
+      "manh_ParDetailUrl": "slug"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParChpaterUrlMark": "hentaihand.com"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://hentaihand.com/",
+    "manh_NodeArr": [
+      "images"
+    ],
+    "manh_ContentParser": {
+      "manh_ParImg": "source_url",
+      "manh_ParFifterArr": [
+        "hentaihand.com"
+      ]
+    }
+  }
+}

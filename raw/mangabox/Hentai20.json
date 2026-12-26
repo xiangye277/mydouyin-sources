@@ -1,0 +1,179 @@
+{
+  "manh_ConfigName": "Hentai20",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "429",
+  "manh_ConfigUrl": "https://hentai20.io",
+  "manh_CflareType": "1",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "All",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Action",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=16&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adult",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=2274&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Adventure",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=2232&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comedy",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=3&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Comics",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=3594&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Doujinshi",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=4647&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Drama",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=4&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ecchi",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=2285&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Fantasy",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=5&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "GL",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=2297&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Harem",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=6&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Hentai",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=3351&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Historical",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=3348&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Horror",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=3349&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Isekai",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=2891&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Josei",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=2250&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Kimono",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=4694&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mystery",
+        "manh_ItemUrl": "https://hentai20.io/manga/?page=@&genre%5B%5D=2236&status=&type=&order=",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='listupd']/div",
+      "manh_ParName": "div/a/div[2]/div",
+      "manh_ParIntro": "div/a/div[2]/div[2]/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://hentai20.io/?s=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='listupd']/div",
+      "manh_ParName": "div/a/div[2]/div",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/a/div[2]/div[2]/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_InReqIsPost": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@id='chapterlist']/ul/li",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "//meta[@property='og:updated_time']/@content",
+      "manh_ParIntro": "//meta[@name='description']/@content",
+      "manh_ParChapterName": "div/div/a/span",
+      "manh_ParChpaterUrl": "div/div/a/@href"
+    },
+    "manh_PreUrl_Recom": "@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='listupd']/div",
+      "manh_ParName": "div/a/div[2]/div",
+      "manh_ParIntro": "div/a/div[2]/div[2]/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a/div/img/@src",
+      "manh_ParDetailUrl": "div/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.4 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "web",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://hentai20.io/",
+    "manh_ContentParser": {
+      "manh_ParserType": "10",
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "document.documentElement.innerHTML",
+      "manh_ParList1": "//div[@id='readerarea']/img",
+      "manh_ParImg": "./@src"
+    }
+  }
+}

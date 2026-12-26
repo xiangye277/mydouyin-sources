@@ -1,0 +1,269 @@
+{
+  "manh_ConfigName": "GoDa漫画",
+  "manh_ConfigId": "230",
+  "manh_ConfigUrl": "https://godamh.com",
+  "manh_DetailIsJson": "2",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "复仇",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/fuchou/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "古风",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/gufeng/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "奇幻",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/qihuan/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "逆袭",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/nixi/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异能",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/yineng/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "宅向",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/zhaixiang/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "穿越",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/chuanyue/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "热血",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/rexue/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "纯爱",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/chunai/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "系统",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/xitong/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/zhongsheng/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "冒险",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/maoxian/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "灵异",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/lingyi/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "大女主",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/danvzhu/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "剧情",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/juqing/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "恋爱",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/lianai/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "玄幻",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/xuanhuan/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女神",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/nvshen/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "科幻",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/kehuan/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "魔幻",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/mohuan/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "推理",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/tuili/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "猎奇",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/lieqi/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "治愈",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/zhiyu/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "都市",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/doushi/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "异形",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/yixing/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "末日",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/mori/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "悬疑",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/xuanyi/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "修仙",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/xiuxian/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "战斗",
+        "manh_ItemUrl": "https://godamh.com/manga-tag/zhandou/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://godamh.com/manga-genre/kr/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "国漫",
+        "manh_ItemUrl": "https://godamh.com/manga-genre/cn/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://godamh.com/manga-genre/jp/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://godamh.com/@",
+    "manh_PreUrl1": "https://v2.apikk.top/api/manga/get?mid=@&mode=all",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='md:grid-cols-6 grid-cols-3 cardlist']/div",
+      "manh_ParName": "a/div/h3",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/div/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://godamh.com/s/@?page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://godamh.com/@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='md:grid-cols-6 grid-cols-3 cardlist']/div",
+      "manh_ParName": "a/div/h3",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/div/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_ReqHeadJson": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
+      "Referer": "https://godamh.com/"
+    },
+    "manh_PreUrl": "https://v2.apikk.top/api/v2/chapter/getinfo?m=#&c=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ChapterParserType": "1",
+    "manh_ListSort": "0",
+    "manh_ChapterNodeArr": [
+      "data",
+      "chapters"
+    ],
+    "manh_InNameNodeArr": [
+      "attributes"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList1": "document.documentElement.innerHTML",
+      "manh_ParList": "//div[@id='allchapterlist']/div",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "",
+      "manh_ParChapterName1": "title",
+      "manh_ParChapterUpA": "id",
+      "manh_ParDetailId": "//div[@id='mangachapters']/@data-mid"
+    },
+    "manh_PreUrl_Recom": "https://godamh.com/@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='md:grid-cols-5 grid-cols-3 cardlist']/div",
+      "manh_ParName": "a/div/h3",
+      "manh_ParAuthor": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/div/div/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36",
+      "Referer": "https://godamh.com/"
+    },
+    "manh_ParserType": "get",
+    "manh_ReferType": "1",
+    "manh_PreUrl": "https://c-nd2-1.6wm.top",
+    "manh_PreUrl1": "https://c-nd3-1.6wm.top",
+    "manh_ReferUrl": "https://godamh.com/",
+    "manh_NodeArr": [
+      "data",
+      "info",
+      "images",
+      "images"
+    ],
+    "manh_ContentParser": {
+      "manh_ParserType": "29",
+      "manh_ParImg": "url",
+      "manh_ParFifterArr": [
+        "cocolamanhua.com",
+        "godamh.com"
+      ]
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "manh_ConfigName": "3Hentaic",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "468",
+  "manh_ConfigUrl": "https://3hentai.club",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "All",
+        "manh_ItemUrl": "https://3hentai.club/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Ahegao",
+        "manh_ItemUrl": "https://3hentai.club/tag/ahegao/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Yuri",
+        "manh_ItemUrl": "https://3hentai.club/tag/yuri/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Anal",
+        "manh_ItemUrl": "https://3hentai.club/tag/anal/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Group",
+        "manh_ItemUrl": "https://3hentai.club/tag/group/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Netorare",
+        "manh_ItemUrl": "https://3hentai.club/tag/netorare/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Milf",
+        "manh_ItemUrl": "https://3hentai.club/tag/milf/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Dark Skin",
+        "manh_ItemUrl": "https://3hentai.club/tag/dark-skin/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Dilf",
+        "manh_ItemUrl": "https://3hentai.club/tag/dilf/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Gyaru",
+        "manh_ItemUrl": "https://3hentai.club/tag/gyaru/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Incest",
+        "manh_ItemUrl": "https://3hentai.club/tag/incest/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Handjob",
+        "manh_ItemUrl": "https://3hentai.club/tag/handjob/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sex Toys",
+        "manh_ItemUrl": "https://3hentai.club/tag/sex-toys/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Full Color",
+        "manh_ItemUrl": "https://3hentai.club/tag/full-color/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Uncensored",
+        "manh_ItemUrl": "https://3hentai.club/tag/uncensored/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Doujinshi",
+        "manh_ItemUrl": "https://3hentai.club/tag/doujinshi/page/@/",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Hentai",
+        "manh_ItemUrl": "https://3hentai.club/tag/hentai/page/@/",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='lista']/ul/li",
+      "manh_ParName": "div/a[2]/span[2]/span",
+      "manh_ParIntro": "div/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a[2]/span/img/@src",
+      "manh_ParDetailUrl": "div/a[2]/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://3hentai.club/page/#/?s=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='lista']/ul/li",
+      "manh_ParName": "div/a[2]/span[2]/span",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/a",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/a[2]/span/img/@src",
+      "manh_ParDetailUrl": "div/a[2]/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParChpaterUrlMark": "3hentai.club"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_5) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/74.0.3729.169 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://3hentai.club/",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParList": "//ul[@class='post-fotos']/li",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParFifterArr": [
+        "3hentai.club"
+      ]
+    }
+  }
+}

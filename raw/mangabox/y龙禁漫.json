@@ -1,0 +1,114 @@
+{
+  "manh_ConfigName": "龙禁漫",
+  "manh_ConfigId": "480",
+  "manh_ConfigUrl": "https://long91.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://long91.com/bookcata/all/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://long91.com/bookcata/韩漫/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://long91.com/bookcata/日漫/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "3D漫画",
+        "manh_ItemUrl": "https://long91.com/bookcata/3D漫画/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美女",
+        "manh_ItemUrl": "https://long91.com/bookcata/美女/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "单本",
+        "manh_ItemUrl": "https://long91.com/bookcata/单本/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://long91.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='module']/a",
+      "manh_ParName": "div[2]/div",
+      "manh_ParIntro": "div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div[2]/img/@data-original",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://long91.com/cata.php?key=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://long91.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='module']/a",
+      "manh_ParName": "div[2]/div",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div[2]/img/@data-original",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://long91.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='module-play-list']/div/a",
+      "manh_ParAuthor": "//header[@class='product-header']/div/span/a",
+      "manh_ParUpdate": "//header[@class='product-header']/div[3]/span",
+      "manh_ParIntro": "//meta[@property='og:description']/@content",
+      "manh_ParChapterName": "span",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "https://long91.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='module-items module-poster-items-base']/a",
+      "manh_ParName": "div[2]/div",
+      "manh_ParIntro": "div/div",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div[2]/img/@data-original",
+      "manh_ParDetailUrl": "./@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://long91.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='img-wrap']",
+      "manh_ParImg": "img/@data-src",
+      "manh_ParFifterArr": [
+        "long91.com"
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "manh_ConfigName": "禁漫岛",
+  "manh_ConfigType": "0",
+  "manh_ConfigId": "358",
+  "manh_ConfigUrl": "https://91jmd.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://91jmd.com/catalog/韩漫/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://91jmd.com/catalog/日漫/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "3D漫画",
+        "manh_ItemUrl": "https://91jmd.com/catalog/3D漫画/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "真人",
+        "manh_ItemUrl": "https://91jmd.com/catalog/真人/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "短篇",
+        "manh_ItemUrl": "https://91jmd.com/catalog/短篇/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://91jmd.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='module-items']/div",
+      "manh_ParName": "div[2]/a",
+      "manh_ParIntro": "div[3]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/img/@data-original",
+      "manh_ParDetailUrl": "div[2]/a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://91jmd.com/cata.php",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://91jmd.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsPost": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "0",
+    "manh_Params": {
+      "key": "@"
+    },
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='module-items']/div",
+      "manh_ParName": "div[2]/a",
+      "manh_ParAuthor": "",
+      "manh_ParUpdateState": "div/div[2]/span",
+      "manh_ParIntro": "div[3]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/img/@data-original",
+      "manh_ParDetailUrl": "div[2]/a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://91jmd.com@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='scroll-content']/a",
+      "manh_ParAuthor": "//div[@class='video-info-main']/div[2]/div/a",
+      "manh_ParUpdate": "//div[@class='video-info-main']/div[3]/div",
+      "manh_ParIntro": "",
+      "manh_ParChapterName": "span",
+      "manh_ParChpaterUrl": "./@href"
+    },
+    "manh_PreUrl_Recom": "https://91jmd.com@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='module-items']/div",
+      "manh_ParName": "div[2]/a",
+      "manh_ParIntro": "div[3]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "div/div/a/img/@data-original",
+      "manh_ParDetailUrl": "div[2]/a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://91jmd.com/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@class='img-wrap']",
+      "manh_ParImg": "img/@data-src",
+      "manh_ParFifterArr": [
+        "91jmd.com"
+      ]
+    }
+  }
+}

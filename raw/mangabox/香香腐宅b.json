@@ -1,0 +1,100 @@
+{
+  "manh_ConfigName": "香香腐宅b",
+  "manh_ConfigId": "448",
+  "manh_ConfigUrl": "https://fuloveboy5.com",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://fuloveboy5.com/home/api/getpage/tp/1-topestmh-@",
+        "manh_ItemPageN": "0"
+      },
+      {
+        "manh_ItemName": "清水",
+        "manh_ItemUrl": "https://fuloveboy5.com/home/api/cate/tp/1-0-2-1-@-1-1-0",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "有肉",
+        "manh_ItemUrl": "https://fuloveboy5.com/home/api/cate/tp/1-0-2-1-@-2-1-0",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://fuloveboy5.com/home/book/index/id/@",
+    "manh_ImgPreUrl": "https://fuloveboy5.com@",
+    "manh_NodeArr": [
+      "result",
+      "list"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParIntro": "desc",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "image",
+      "manh_ParDetailUrl": "id"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://fuloveboy5.com/home/api/searchk?keyword=@&type=1&pageNo=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://fuloveboy5.com/home/book/index/id/@",
+    "manh_ImgPreUrl": "https://fuloveboy5.com@",
+    "manh_SearchWordParseType": "1",
+    "manh_NodeArr": [
+      "result",
+      "list"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "title",
+      "manh_ParUpdateState": "update_time",
+      "manh_ParIntro": "desc",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "image",
+      "manh_ParDetailUrl": "id"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://fuloveboy5.com/home/book/capter/id/@",
+    "manh_ImgPreUrl": "@",
+    "manh_ChapterNodeArr": [
+      "list"
+    ],
+    "manh_DetailParser": {
+      "manh_ParCutBegin": "getChapterList(asc) {\n        let data = JSON.parse(\"",
+      "manh_ParCutEnd": "\");\n        var listStr",
+      "manh_ParCutRep": {
+        "\\\"": "\"",
+        "\\\\": "\\"
+      },
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParChapterName": "title",
+      "manh_ParChapterUpA": "id"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_PreUrl": "https://img.fuloveboy5.com",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://fuloveboy5.com/",
+    "manh_ContentParser": {
+      "manh_WebUserAgent": "1",
+      "manh_ParList": "//div[@class='reader-cartoon-image loaded']",
+      "manh_ParImg": "img/@data-original",
+      "manh_ParSep": "?",
+      "manh_ParImgCutCnt": "13",
+      "manh_ParFifterArr": [
+        "fuloveboy5.com"
+      ],
+      "manh_ParImgUrlRepDic": {
+        " ": ""
+      }
+    }
+  }
+}

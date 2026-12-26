@@ -1,0 +1,214 @@
+{
+  "manh_ConfigName": "一耽女孩",
+  "manh_ConfigType": "0",
+  "manh_ConfigUrl": "https://www.yidan17.club",
+  "manh_ConfigId": "434",
+  "manh_DetailIsJson": "1",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassUrl": "https://www.yidan17.club/api/getByComicCategoryId",
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "青梅竹马",
+        "manh_ItemUrl": "18",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "办公室",
+        "manh_ItemUrl": "19",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "娱乐圈",
+        "manh_ItemUrl": "20",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "高H",
+        "manh_ItemUrl": "21",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩国版单",
+        "manh_ItemUrl": "22",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "NP/SM",
+        "manh_ItemUrl": "23",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "校园",
+        "manh_ItemUrl": "24",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "财阀",
+        "manh_ItemUrl": "25",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "重生/重逢",
+        "manh_ItemUrl": "26",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "ABO",
+        "manh_ItemUrl": "27",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "调教",
+        "manh_ItemUrl": "28",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "骨科",
+        "manh_ItemUrl": "29",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "诱受",
+        "manh_ItemUrl": "30",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "年下攻",
+        "manh_ItemUrl": "31",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "强强",
+        "manh_ItemUrl": "32",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "甜漫",
+        "manh_ItemUrl": "33",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "短漫",
+        "manh_ItemUrl": "34",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "女王受",
+        "manh_ItemUrl": "35",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "健身受",
+        "manh_ItemUrl": "36",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "架空",
+        "manh_ItemUrl": "37",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "@",
+    "manh_PreUrl1": "https://www.yidan17.club/api/getComicInfo",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsPost": "1",
+    "manh_Params": {
+      "categoryId": "@",
+      "page": "#",
+      "orderType": "1",
+      "overType": "0",
+      "limit": "9"
+    },
+    "manh_NodeArr": [
+      "result",
+      "list"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "novelTitle",
+      "manh_ParIntro": "introduction",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "imgUrl",
+      "manh_ParDetailUrl": "id",
+      "manh_ImgLoadParserType": "1"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.yidan17.club/api/searchNovel",
+    "manh_PageN": "1",
+    "manh_PreUrl": "@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsPost": "1",
+    "manh_Params": {
+      "key": "@",
+      "type": "1"
+    },
+    "manh_NodeArr": [
+      "result"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "novelTitle",
+      "manh_ParUpdateState": "author",
+      "manh_ParIntro": "introduction",
+      "manh_ParImg": "imgUrl",
+      "manh_ParDetailUrl": "id"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "@",
+    "manh_PreUrl1": "https://www.yidan17.club/api/getComicChapter",
+    "manh_ImgPreUrl": "@",
+    "manh_ChapterParserType": "1",
+    "manh_ListSort1": "1",
+    "manh_Params1": {
+      "comicId": "###",
+      "limit": "5",
+      "userId": "t8krGN963E4Ge/GWbl0GCqJPbn8="
+    },
+    "manh_DetailNodeArr": [
+      "result",
+      "comic"
+    ],
+    "manh_ChapterNodeArr": [
+      "result",
+      "chapterList"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParAuthor": "author",
+      "manh_ParUpdate": "lastUpdateTime",
+      "manh_ParIntro": "introduction",
+      "manh_ParChapterName1": "chapterName",
+      "manh_ParChapterUpA": "id"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestPost_Y": "1",
+    "manh_ContentReqType": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://www.yidan17.club/",
+    "manh_Params": {
+      "chapterId": "###",
+      "autoPay": "0",
+      "type": "1",
+      "userId": "t8krGN963E4Ge/GWbl0GCqJPbn8="
+    },
+    "manh_NodeArr": [
+      "result",
+      "content"
+    ],
+    "manh_ContentParser": {
+      "manh_ImgLoadParserType": "1",
+      "manh_ParImg": "url",
+      "manh_ParFifterArr": [
+        "yidan17.club"
+      ]
+    }
+  }
+}

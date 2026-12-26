@@ -1,0 +1,114 @@
+{
+  "manh_ConfigName": "A漫",
+  "manh_ConfigId": "486",
+  "manh_ConfigUrl": "https://aman5.org",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "全部",
+        "manh_ItemUrl": "https://aman5.org/bookcata/all/ob/hits/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "韩漫",
+        "manh_ItemUrl": "https://aman5.org/bookcata/韩漫/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日漫",
+        "manh_ItemUrl": "https://aman5.org/bookcata/日漫/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "3D漫画",
+        "manh_ItemUrl": "https://aman5.org/bookcata/3D漫画/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "美女",
+        "manh_ItemUrl": "https://aman5.org/bookcata/美女/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "单本",
+        "manh_ItemUrl": "https://aman5.org/bookcata/单本/ob/time/st/all/page/@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://aman5.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_UrlParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='hl-list-wrap']/ul/li",
+      "manh_ParName": "div/div/a",
+      "manh_ParIntro": "div/div[2]",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://aman5.org/cata.php?key=@&submit=",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://aman5.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='hl-list-wrap']/ul/li",
+      "manh_ParName": "div/div/a",
+      "manh_ParUpdateState": "div/div[2]",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://aman5.org@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "0",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "//div[@class='hl-list-wrap']/ul/li",
+      "manh_ParAuthor": "//div[@class='hl-full-box clearfix']/ul/li[4]/a",
+      "manh_ParUpdate": "//div[@class='hl-full-box clearfix']/ul/li[2]/span",
+      "manh_ParIntro": "//li[@class='hl-col-xs-12 blurb']",
+      "manh_ParChapterName": "a",
+      "manh_ParChpaterUrl": "a/@href"
+    },
+    "manh_PreUrl_Recom": "https://aman5.org@",
+    "manh_ImgPreUrl_Recom": "@",
+    "manh_Parser_Recom": {
+      "manh_ParListStr": "//div[@class='hl-change-box1']/ul/li",
+      "manh_ParName": "div/div/a",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/@data-original",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+    },
+    "manh_ParserType": "get",
+    "manh_RequestIsHtml": "1",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://aman5.org/",
+    "manh_ContentParser": {
+      "manh_ParserType": "0",
+      "manh_ParList": "//div[@id='m_r_imgbox_0']/div",
+      "manh_ParImg": "img/@data-src",
+      "manh_ParFifterArr": [
+        "aman5.org"
+      ]
+    }
+  }
+}

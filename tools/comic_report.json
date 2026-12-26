@@ -8,85 +8,86 @@
   {
     "file": "31漫画.json",
     "name": "31漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'chapterImages.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "36漫画.json",
     "name": "36漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: javascript selector \"Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)\"; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "3Hentaic.json",
     "name": "3Hentaic",
-    "status": "skip-adult"
+    "status": "incomplete",
+    "reason": "chapters: no list rule"
   },
   {
     "file": "43漫画.json",
     "name": "43漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'params.images.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "456漫画.json",
     "name": "456漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'chapterImages.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "51漫画.json",
     "name": "51漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'params.images.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "90漫画.json",
     "name": "90漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'chapterImages.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "92漫画.json",
     "name": "92漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'chapterImages.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "AHottie.json",
     "name": "AHottie",
     "status": "incomplete",
-    "reason": "no chapter list selector"
+    "reason": "chapters: no list rule"
   },
   {
     "file": "AsmodeusScans.json",
     "name": "Asmodeus Scans",
-    "status": "unsupported",
-    "reason": "list selector: predicate './/h2'"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "AsuraComic.json",
     "name": "AsuraComic",
-    "status": "incomplete",
-    "reason": "no content list selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "AsuraScans.json",
     "name": "Asura Scans",
     "status": "incomplete",
-    "reason": "no chapter list selector; content list unsupported: step '\"pages\"\\\\s*:\\\\s*(\\\\[(?:[^\\\\[\\\\]\"]|\"(?:\\\\\\\\.|[^\"\\\\\\\\])*\"|\\\\[(?:[^\\\\[\\\\]\"]|\"(?:\\\\\\\\.|[^\"\\\\\\\\])*\")*\\\\])*\\\\])'; content list not parseable"
+    "reason": "chapters: no list rule"
   },
   {
     "file": "AthreaScans.json",
     "name": "AthreaScans",
-    "status": "unsupported",
-    "reason": "list selector: predicate \"(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "Everia.json",
     "name": "Everia",
     "status": "incomplete",
-    "reason": "no chapter list selector"
+    "reason": "chapters: no list rule"
   },
   {
     "file": "FireScans.json",
@@ -103,39 +104,44 @@
   {
     "file": "GoDa漫画.json",
     "name": "GoDa漫画",
-    "status": "skip-adult"
+    "status": "incomplete",
+    "reason": "chapters: no url rule"
   },
   {
     "file": "GoDa漫畫free.json",
     "name": "GoDa漫畫free",
-    "status": "skip-adult"
+    "status": "incomplete",
+    "reason": "chapters: no url rule"
   },
   {
     "file": "GoManga.json",
     "name": "GoManga",
-    "status": "unsupported",
-    "reason": "list selector: predicate \"(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "GodaComic.json",
     "name": "GodaComic",
     "status": "incomplete",
-    "reason": "missing parts"
+    "reason": "chapters: no url rule"
   },
   {
     "file": "Hentai20.json",
     "name": "Hentai20",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "HentaiHand.json",
     "name": "HentaiHand",
-    "status": "skip-adult"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "H漫.json",
     "name": "H漫",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "JF.json",
@@ -146,14 +152,14 @@
   {
     "file": "KingOfShojo.json",
     "name": "KingOfShojo",
-    "status": "unsupported",
-    "reason": "list selector: predicate \"(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "LagoonScans.json",
     "name": "LagoonScans",
-    "status": "unsupported",
-    "reason": "list selector: predicate \"(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "LikeManga.json",
@@ -164,8 +170,8 @@
   {
     "file": "MadaraScans.json",
     "name": "MadaraScans",
-    "status": "unsupported",
-    "reason": "list selector: predicate \"(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "Manga18.json",
@@ -176,32 +182,32 @@
   {
     "file": "MangaDemon.json",
     "name": "MangaDemon",
-    "status": "incomplete",
-    "reason": "search skipped: list selector: predicate \".//div[contains(concat(' ',normalize-space(@class),' '),' seach-right ')]\"; detail list unsupported: xpath axis \"//*[@id='chapters-list']/li/a[contains(concat(' ',normalize-space(@class),' '),' chplinks ')][not(@href=../preceding-sibling::li/a/@href)]\"; detail.manh_ParAuthor: predicate \"contains(.,'Author')\"; detail.manh_ParUpdate: predicate \"contains(.,'Status')\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "MangaFire.json",
     "name": "MangaFire",
     "status": "incomplete",
-    "reason": "no content list selector"
+    "reason": "no content rule"
   },
   {
     "file": "MangaHub.json",
     "name": "MangaHub",
     "status": "incomplete",
-    "reason": "no content list selector"
+    "reason": "no content rule"
   },
   {
     "file": "MangaKakalot.json",
     "name": "MangaKakalot",
     "status": "incomplete",
-    "reason": "no chapter list selector"
+    "reason": "chapters: no list rule"
   },
   {
     "file": "MangaPanda.json",
     "name": "MangaPanda",
     "status": "incomplete",
-    "reason": "no content list selector"
+    "reason": "no content rule"
   },
   {
     "file": "MangaPark1.json",
@@ -210,25 +216,16 @@
     "warnings": []
   },
   {
-    "file": "MangaParkRank.json",
-    "name": "MangaPark",
-    "status": "unsupported",
-    "reason": "no base url"
-  },
-  {
     "file": "MangaWorld.json",
     "name": "MangaWorld",
-    "status": "ok-with-warnings",
-    "warnings": [
-      "list.manh_ParImg: step \"(.//img/@data-lazy-src[normalize-space(.)!=''] | .//img[not(@data-lazy-src) or normalize-space(@data-lazy-src)='']/@data-src[normalize-space(.)!=''] | .//img[(not(@data-lazy-src) or normalize-space(@data-lazy-src)='') and (not(@data-src) or normalize-space(@data-src)='')]/@src)[1]\"",
-      "list.manh_ParImg: step \"(.//img/@data-lazy-src[normalize-space(.)!=''] | .//img[not(@data-lazy-src) or normalize-space(@data-lazy-src)='']/@data-src[normalize-space(.)!=''] | .//img[(not(@data-lazy-src) or normalize-space(@data-lazy-src)='') and (not(@data-src) or normalize-space(@data-src)='')]/@src)[1]\"",
-      "detail.manh_ParImg: step \"(//div[contains(concat(' ',normalize-space(@class),' '),' comic-info ')]//*[contains(concat(' ',normalize-space(@class),' '),' thumb ')]//img/@data-lazy-src[normalize-space(.)!=''] | //div[contains(concat(' ',normalize-space(@class),' '),' comic-info ')]//*[contains(concat(' ',normalize-space(@class),' '),' thumb ')]//img[not(@data-lazy-src) or normalize-space(@data-lazy-src)='']/@data-src[normalize-space(.)!=''] | //div[contains(concat(' ',normalize-space(@class),' '),' comic-info ')]//*[contains(concat(' ',normalize-space(@class),' '),' thumb ')]//img[(not(@data-lazy-src) or normalize-space(@data-lazy-src)='') and (not(@data-src) or normalize-space(@data-src)='')]/@src)[1]\""
-    ]
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "MangaWorldAdult.json",
     "name": "MangaWorldAdult",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "MyComic.json",
@@ -240,13 +237,13 @@
     "file": "NatoManga.json",
     "name": "NatoManga",
     "status": "incomplete",
-    "reason": "no chapter list selector"
+    "reason": "chapters: no list rule"
   },
   {
     "file": "Niyaniya.json",
     "name": "Niyaniya",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "P5韩漫.json",
@@ -269,38 +266,38 @@
   {
     "file": "RokariComics.json",
     "name": "RokariComics",
-    "status": "unsupported",
-    "reason": "list selector: predicate \"(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "TIBIU.json",
     "name": "TIBIU",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "ThunderScans.json",
     "name": "ThunderScans",
-    "status": "unsupported",
-    "reason": "list selector: predicate \"(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "UpManga.json",
     "name": "UpManga",
-    "status": "unsupported",
-    "reason": "list selector: predicate \"(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "VioletScans.json",
     "name": "VioletScans",
-    "status": "unsupported",
-    "reason": "list selector: predicate \"(contains(concat(' ',normalize-space(@class),' '),' listupd ') or contains(concat(' ',normalize-space(@class),' '),' listo '))\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "WEBTOON.json",
     "name": "WEBTOON",
     "status": "incomplete",
-    "reason": "no chapter list selector; no content list selector"
+    "reason": "chapters: no list rule; no content rule"
   },
   {
     "file": "WeLoMa.json",
@@ -317,7 +314,8 @@
   {
     "file": "X禁漫.json",
     "name": "X禁漫",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "YYDS.json",
@@ -330,8 +328,8 @@
   {
     "file": "iKomiic.json",
     "name": "Komiic",
-    "status": "unsupported",
-    "reason": "nothing usable in rule"
+    "status": "incomplete",
+    "reason": "search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "iMyComic.json",
@@ -342,8 +340,8 @@
   {
     "file": "iant搬运网.json",
     "name": "ant搬运网",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'jamesonmanhua.myphoto.params.photos.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "k127漫画.json",
@@ -355,12 +353,13 @@
     "file": "mangabz.json",
     "name": "mangabz",
     "status": "incomplete",
-    "reason": "no content list selector"
+    "reason": "no content rule"
   },
   {
     "file": "nHentai.json",
     "name": "nHentai",
-    "status": "skip-adult"
+    "status": "incomplete",
+    "reason": "chapters: no list rule"
   },
   {
     "file": "n鸟鸟韩漫.json",
@@ -407,34 +406,38 @@
   {
     "file": "x漫画.json",
     "name": "x漫画",
-    "status": "skip-adult"
+    "status": "incomplete",
+    "reason": "no content rule"
   },
   {
     "file": "yy漫画.json",
     "name": "yy漫画",
     "status": "incomplete",
-    "reason": "no content list selector"
+    "reason": "no content rule"
   },
   {
     "file": "y龙禁漫.json",
     "name": "龙禁漫",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "z18禁漫.json",
     "name": "18禁漫",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "zA漫.json",
     "name": "A漫",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "zero搬运网.json",
     "name": "zero搬运网",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'jamesonmanhua.myphoto.params.photos.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "z愛看漫畫.json",
@@ -445,13 +448,14 @@
   {
     "file": "一耽女孩.json",
     "name": "一耽女孩",
-    "status": "skip-adult"
+    "status": "incomplete",
+    "reason": "search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "七夕漫画2.json",
     "name": "七夕漫画2",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'params.images.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "万年漫画.json",
@@ -462,38 +466,38 @@
   {
     "file": "世纪漫画.json",
     "name": "世纪漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'chapterImages.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "优酷漫画.json",
     "name": "优酷漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'chapterImages.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "免费看漫网.json",
     "name": "免费看漫网",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: javascript selector \"Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)\"; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "再漫画.json",
     "name": "再漫画",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; chapters: no list rule; no content rule"
   },
   {
     "file": "动漫啦.json",
     "name": "动漫啦",
-    "status": "unsupported",
-    "reason": "list selector: predicate \"div/h2/a[starts-with(@href,'/manhua/detail/')]\""
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "包子漫画Cz.json",
     "name": "包子漫画Cz",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; chapters: no url rule"
   },
   {
     "file": "包子漫画GL.json",
@@ -505,31 +509,35 @@
     "file": "包子漫画新.json",
     "name": "包子漫画新",
     "status": "incomplete",
-    "reason": "missing parts"
+    "reason": "chapters: no url rule"
   },
   {
     "file": "包子漫畫One.json",
     "name": "包子漫畫One",
     "status": "incomplete",
-    "reason": "no content list selector"
+    "reason": "chapters: no url rule"
   },
   {
     "file": "古风漫画A.json",
     "name": "古风漫画A",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: javascript selector \"Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)\"; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "啵乐.json",
     "name": "啵乐",
-    "status": "incomplete",
-    "reason": "detail.manh_ParAuthor: step '@div'; detail.manh_ParUpdate: step '@div[2]'; content.manh_ParImg: empty selector; no image selector"
+    "status": "ok-with-warnings",
+    "warnings": [
+      "detail.author: attribute step '@div'"
+    ]
   },
   {
     "file": "啵乐boy.json",
     "name": "啵乐boy",
-    "status": "incomplete",
-    "reason": "detail.manh_ParAuthor: step '@div'; detail.manh_ParUpdate: step '@div[2]'; content.manh_ParImg: empty selector; no image selector"
+    "status": "ok-with-warnings",
+    "warnings": [
+      "detail.author: attribute step '@div'"
+    ]
   },
   {
     "file": "嗶哩漫畫.json",
@@ -540,14 +548,14 @@
   {
     "file": "国漫吧.json",
     "name": "国漫吧",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'cInfo.fs.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "图库漫画.json",
     "name": "图库漫画",
-    "status": "incomplete",
-    "reason": "content list unsupported: predicate \"@data-original and contains(@class,'no-drag')\"; content list not parseable"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "大人漫画.json",
@@ -564,38 +572,38 @@
   {
     "file": "奇漫屋.json",
     "name": "奇漫屋",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: javascript selector \"Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)\"; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "好多漫.json",
     "name": "好多漫",
-    "status": "incomplete",
-    "reason": "content list unsupported: javascript selector 'document.readyState'; content list not parseable"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "如漫画.json",
     "name": "如漫画",
     "status": "incomplete",
-    "reason": "search skipped: no list selector; no content list selector"
+    "reason": "search skipped: no list selector; no content rule"
   },
   {
     "file": "嬉皮漫画.json",
     "name": "嬉皮漫画",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector"
   },
   {
     "file": "学外漫画.json",
     "name": "学外漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'picTree.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "开心漫.json",
     "name": "开心漫",
-    "status": "unsupported",
-    "reason": "list selector: predicate 'a[@href]'"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "开心看漫画.json",
@@ -604,22 +612,16 @@
     "warnings": []
   },
   {
-    "file": "快看漫画榜单.json",
-    "name": "快看漫画榜单",
-    "status": "unsupported",
-    "reason": "no base url"
-  },
-  {
     "file": "扑飞漫画.json",
     "name": "扑飞漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'params.images.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "拷贝漫画A.json",
     "name": "拷贝漫画A",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no url rule"
   },
   {
     "file": "来漫画8.json",
@@ -643,13 +645,13 @@
     "file": "次元漫.json",
     "name": "次元漫",
     "status": "incomplete",
-    "reason": "no content list selector"
+    "reason": "no content rule"
   },
   {
     "file": "武芊漫画.json",
     "name": "武芊漫画",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "毒牙漫画.json",
@@ -661,7 +663,7 @@
     "file": "波洞.json",
     "name": "波洞",
     "status": "incomplete",
-    "reason": "no chapter list selector; no content list selector"
+    "reason": "chapters: no list rule; no content rule"
   },
   {
     "file": "滴滴漫画.json",
@@ -672,20 +674,14 @@
   {
     "file": "漫士多.json",
     "name": "漫士多",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: javascript selector \"Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)\"; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "漫客栈.json",
     "name": "漫客栈",
     "status": "ok",
     "warnings": []
-  },
-  {
-    "file": "漫客栈榜单.json",
-    "name": "漫客栈",
-    "status": "unsupported",
-    "reason": "no base url"
   },
   {
     "file": "漫小肆韩漫.json",
@@ -720,8 +716,8 @@
   {
     "file": "漫画1234.json",
     "name": "漫画1234",
-    "status": "incomplete",
-    "reason": "content list unsupported: javascript selector 'document.documentElement.outerHTML'; content list not parseable"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "漫画160.json",
@@ -732,14 +728,14 @@
   {
     "file": "漫画台.json",
     "name": "漫画台",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "漫画大全.json",
     "name": "漫画大全",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: javascript selector \"Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)\"; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "漫画大全网.json",
@@ -751,37 +747,37 @@
     "file": "漫画宝.json",
     "name": "漫画宝",
     "status": "incomplete",
-    "reason": "no content list selector"
+    "reason": "no content rule"
   },
   {
     "file": "漫画客.json",
     "name": "漫画客",
     "status": "incomplete",
-    "reason": "search skipped: no list selector; no content list selector"
+    "reason": "search skipped: no list selector; no content rule"
   },
   {
     "file": "漫画柜.json",
     "name": "漫画柜",
     "status": "incomplete",
-    "reason": "content list unsupported: javascript selector 'document.location.href'; content list not parseable"
+    "reason": "custom JS content extractor not supported"
   },
   {
     "file": "漫画蛙.json",
     "name": "漫画蛙",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'params.chapter_images.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "漫画鱼.json",
     "name": "漫画鱼",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'params.chapter_images.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "漫神.json",
     "name": "漫神",
     "status": "incomplete",
-    "reason": "search skipped: no list selector; no content list selector"
+    "reason": "search skipped: no list selector; no content rule"
   },
   {
     "file": "漫蛙漫画.json",
@@ -810,88 +806,92 @@
   {
     "file": "熱辣漫畫.json",
     "name": "熱辣漫畫",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no url rule"
   },
   {
     "file": "爱国漫.json",
     "name": "爱国漫",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: javascript selector \"Array.from(document.querySelectorAll('#chapter-images img.chapter-image[data-src]'), img => img.dataset.src)\"; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "爱韩漫.json",
     "name": "爱韩漫",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'params.chapter_images.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "猕猴桃漫_备.json",
     "name": "猕猴桃漫_备",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector"
   },
   {
     "file": "猕猴桃漫_稳.json",
     "name": "猕猴桃漫_稳",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector"
   },
   {
     "file": "猕猴桃漫_高速.json",
     "name": "猕猴桃漫_高速",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector"
   },
   {
     "file": "瓜子漫画.json",
     "name": "瓜子漫画",
-    "status": "ok-with-warnings",
-    "warnings": [
-      "detail.manh_ParAuthor: predicate \"contains(.,'作者')\""
-    ]
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "看漫画.json",
     "name": "看漫画",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "神漫画.json",
     "name": "神漫画",
-    "status": "unsupported",
-    "reason": "no list selector"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "禁漫大王.json",
     "name": "禁漫大王",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "禁漫天堂A.json",
     "name": "禁漫天堂A",
-    "status": "skip-adult"
+    "status": "unsupported",
+    "reason": "nothing usable in rule"
   },
   {
     "file": "禁漫天堂B.json",
     "name": "禁漫天堂B",
-    "status": "skip-adult"
+    "status": "unsupported",
+    "reason": "nothing usable in rule"
   },
   {
     "file": "禁漫天堂C.json",
     "name": "禁漫天堂C",
-    "status": "skip-adult"
+    "status": "unsupported",
+    "reason": "nothing usable in rule"
   },
   {
     "file": "禁漫天堂D.json",
     "name": "禁漫天堂D",
-    "status": "skip-adult"
+    "status": "unsupported",
+    "reason": "nothing usable in rule"
   },
   {
     "file": "禁漫岛.json",
     "name": "禁漫岛",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "笔趣漫画.json",
@@ -902,18 +902,20 @@
   {
     "file": "笨狗漫画.json",
     "name": "笨狗漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: empty selector; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "绅士漫画.json",
     "name": "绅士漫画",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "肉漫天堂.json",
     "name": "肉漫天堂",
-    "status": "skip-adult"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "艾米免费漫画.json",
@@ -926,20 +928,20 @@
   {
     "file": "蜡笔漫画.json",
     "name": "蜡笔漫画",
-    "status": "unsupported",
-    "reason": "list selector: predicate 'div/img'"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "读漫屋.json",
     "name": "读漫屋",
     "status": "incomplete",
-    "reason": "search skipped: no list selector; no content list selector"
+    "reason": "search skipped: no list selector; no content rule"
   },
   {
     "file": "追漫画.json",
     "name": "追漫画",
-    "status": "incomplete",
-    "reason": "content.manh_ParImg: step 'params.images.join()'; no image selector"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "野蛮漫画.json",
@@ -959,27 +961,30 @@
     "file": "顶漫画.json",
     "name": "顶漫画",
     "status": "incomplete",
-    "reason": "no chapter list selector; content list unsupported: javascript selector 'imagesDiv.innerHTML'; content list not parseable"
+    "reason": "chapters: no list rule"
   },
   {
     "file": "风车漫画.json",
     "name": "风车漫画",
-    "status": "unsupported",
-    "reason": "list selector: predicate 'div[@data-original]'"
+    "status": "ok",
+    "warnings": []
   },
   {
     "file": "香香腐宅.json",
     "name": "香香腐宅",
-    "status": "skip-adult"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "香香腐宅GL.json",
     "name": "香香腐宅GL",
-    "status": "skip-adult"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no list rule"
   },
   {
     "file": "香香腐宅b.json",
     "name": "香香腐宅b",
-    "status": "skip-adult"
+    "status": "incomplete",
+    "reason": "class list: no list selector; search skipped: no list selector; chapters: no list rule"
   }
 ]

@@ -1,0 +1,147 @@
+{
+  "manh_ConfigName": "禁漫天堂D",
+  "manh_ConfigUrl": "https://www.cdngwc.club",
+  "manh_ConfigId": "474",
+  "manh_Banben": "2.0.11",
+  "manh_Authkey": "18comicAPPContent",
+  "manh_Secret": "185Hcomic3PAPP7R",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.0.0 Mobile Safari/537.36",
+    "Authorization": "Bearer",
+    "token": "$#$",
+    "tokenparam": "#$#",
+    "X-Requested-With": "com.example.app",
+    "Referer": "https:localhost/",
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, br, zstd",
+    "Accept-Language": "zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Origin": "https://localhost"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "最新",
+        "manh_ItemUrl": "https://www.cdngwc.club/categories/filter?o=mr&c=26&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "总排行",
+        "manh_ItemUrl": "https://www.cdngwc.club/categories/filter?o=mv&c=26&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "月排行",
+        "manh_ItemUrl": "https://www.cdngwc.club/categories/filter?o=mv_m&c=26&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "周排行",
+        "manh_ItemUrl": "https://www.cdngwc.club/categories/filter?o=mv_w&c=26&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "日排行",
+        "manh_ItemUrl": "https://www.cdngwc.club/categories/filter?o=mv_t&c=26&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "最多图片",
+        "manh_ItemUrl": "https://www.cdngwc.club/categories/filter?o=mp&c=26&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "最多喜欢",
+        "manh_ItemUrl": "https://www.cdngwc.club/categories/filter?o=tf&c=26&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_NodeJmArr": [
+      "content"
+    ],
+    "manh_PreUrl": "https://www.cdngwc.club/album?id=@",
+    "manh_ImgPreUrl": "https://cdn-msp.jmdanjonproxy.xyz/media/albums/@_3x4.jpg",
+    "manh_ClassParser": {
+      "manh_ParName": "name",
+      "manh_ParIntro": "author",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "id",
+      "manh_ParDetailUrl": "id"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://www.cdngwc.club/search?search_query=@&o=mr&page=#",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://www.cdngwc.club/album?id=@",
+    "manh_ImgPreUrl": "https://cdn-msp.jmdanjonproxy.xyz/media/albums/@_3x4.jpg",
+    "manh_UrlParseType": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_NodeArr": [
+      "data"
+    ],
+    "manh_NodeJmArr": [
+      "content"
+    ],
+    "manh_ClassParser": {
+      "manh_ParName": "name",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "author",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "id",
+      "manh_ParDetailUrl": "id"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://www.cdngwc.club/chapter?&id=@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_DetailIsJm": "1",
+    "manh_NodeJmArr": [
+      "data"
+    ],
+    "manh_ChapterNodeArr": [
+      "series"
+    ],
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "description",
+      "manh_ParChapterName": "name",
+      "manh_ParChapterName1": "sort",
+      "manh_ParChapterUpA": "id",
+      "manh_ParChpaterUrl1": "id"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Linux; Android 10; K; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.0.0 Mobile Safari/537.36",
+      "Authorization": "Bearer",
+      "token": "$#$",
+      "tokenparam": "#$#",
+      "X-Requested-With": "com.example.app",
+      "Referer": "https:localhost/",
+      "Accept": "*/*",
+      "Accept-Encoding": "gzip, deflate, br, zstd",
+      "Accept-Language": "zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7",
+      "Origin": "https://localhost"
+    },
+    "manh_ParserType": "get",
+    "manh_PreUrl": "https://cdn-msp.jmdanjonproxy.xyz/media/photos/",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://localhost/",
+    "manh_NodeJmArr": [
+      "data"
+    ],
+    "manh_NodeArr": [
+      "images"
+    ],
+    "manh_ContentParser": {
+      "manh_ParserType": "55",
+      "manh_ParMidImg": "id",
+      "manh_ParImgCutIsJm": "1"
+    }
+  }
+}

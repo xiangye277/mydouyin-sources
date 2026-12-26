@@ -1,0 +1,203 @@
+{
+  "manh_ConfigName": "nHentai",
+  "manh_LanuageType": "1",
+  "manh_ConfigId": "389",
+  "manh_ConfigUrl": "https://nhentai.net",
+  "manh_ReqHead": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+    "Cookie": "csrftoken=J1KPiuWxTfT8NjvQ9oktKNccPdlXzfHW; cf_clearance=Zs.aPcNxFMs8boPG_6eMyuKkAj4YpA7tKuDmYT2BFaU-1780646961-1.2.1.1-BzX1x38fs4CzY.3Zu2_DZNtrEqr8Byvz1IAWUJpkf07hlch42pEi5n_6jyF1eoLRKGaoxtjqEeA_H7matPEpgKVkYUQRBiuSOxgwsSdLd39JuANY7hC2VQ1swHIi7VKwtR2Gu1RqjCi3shITz6Xv9oPrHVVGCHt83Efh4DLJZufzUHPzbCx7m_RBKxSq_HvCQwrS928s_1rnWfO6g7FCaaZXes_D5WUS_9viysLHRf3F_3n6mFJZRKMVigG4fMG_OULIFNoK7LpfYdU2C0n0epsx14ewIFyq9xxrhudoXsaG8DDjLiX70HwDB_M6zJSjzkDVrFwXt8.VYUn6DBWWMA"
+  },
+  "manh_ClassConfig": {
+    "manh_ClassArr": [
+      {
+        "manh_ItemName": "All",
+        "manh_ItemUrl": "https://nhentai.net/?page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "BigBreasts",
+        "manh_ItemUrl": "https://nhentai.net/tag/big-breasts/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Group",
+        "manh_ItemUrl": "https://nhentai.net/tag/group/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Anal",
+        "manh_ItemUrl": "https://nhentai.net/tag/anal/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Nakadashi",
+        "manh_ItemUrl": "https://nhentai.net/tag/nakadashi/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Lolicon",
+        "manh_ItemUrl": "https://nhentai.net/tag/lolicon/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Stockings",
+        "manh_ItemUrl": "https://nhentai.net/tag/stockings/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "FullColor",
+        "manh_ItemUrl": "https://nhentai.net/tag/full-color/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Bondage",
+        "manh_ItemUrl": "https://nhentai.net/tag/bondage/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Incest",
+        "manh_ItemUrl": "https://nhentai.net/tag/incest/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Milf",
+        "manh_ItemUrl": "https://nhentai.net/tag/milf/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "SexToys",
+        "manh_ItemUrl": "https://nhentai.net/tag/sex-toys/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Yuri",
+        "manh_ItemUrl": "https://nhentai.net/tag/yuri/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Femdom",
+        "manh_ItemUrl": "https://nhentai.net/tag/femdom/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "BigPenis",
+        "manh_ItemUrl": "https://nhentai.net/tag/big-penis/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Bikini",
+        "manh_ItemUrl": "https://nhentai.net/tag/bikini/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Sister",
+        "manh_ItemUrl": "https://nhentai.net/tag/sister/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Exhibitionism",
+        "manh_ItemUrl": "https://nhentai.net/tag/exhibitionism/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Maid",
+        "manh_ItemUrl": "https://nhentai.net/tag/maid/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Group",
+        "manh_ItemUrl": "https://nhentai.net/tag/group/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Mother",
+        "manh_ItemUrl": "https://nhentai.net/tag/mother/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      },
+      {
+        "manh_ItemName": "Uncensored",
+        "manh_ItemUrl": "https://nhentai.net/tag/uncensored/?sort=date&page=@",
+        "manh_ItemPageN": "1"
+      }
+    ],
+    "manh_PreUrl": "https://nhentai.net@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsHtml": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='gallery lang-gb']",
+      "manh_ParName": "a/div",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_SearchConfig": {
+    "manh_SearchUrl": "https://nhentai.net/search/?q=@",
+    "manh_PageN": "1",
+    "manh_PreUrl": "https://nhentai.net@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestIsHtml": "1",
+    "manh_SearchWordParseType": "1",
+    "manh_ClassParser": {
+      "manh_ParListStr": "//div[@class='gallery lang-gb']",
+      "manh_ParName": "a/div",
+      "manh_ParUpdateState": "",
+      "manh_ParIntro": "",
+      "manh_ParRepImg": "@",
+      "manh_ParImg": "a/img/@src",
+      "manh_ParDetailUrl": "a/@href"
+    }
+  },
+  "manh_DetailConfig": {
+    "manh_PreUrl": "https://nhentai.net@",
+    "manh_ImgPreUrl": "@",
+    "manh_RequestIsGet": "1",
+    "manh_RequestHtml": "1",
+    "manh_ListSort": "1",
+    "manh_DetailParser": {
+      "manh_ParRepDetailUrl": "#",
+      "manh_ParList": "",
+      "manh_ParAuthor": "",
+      "manh_ParUpdate": "",
+      "manh_ParIntro": "",
+      "manh_ParChapterName": "",
+      "manh_ParChpaterUrl": "",
+      "manh_ParChpaterUrlMark": "nhentai.net"
+    }
+  },
+  "manh_ContentConfig": {
+    "manh_ReqHead": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+      "Cookie": "csrftoken=J1KPiuWxTfT8NjvQ9oktKNccPdlXzfHW; cf_clearance=Zs.aPcNxFMs8boPG_6eMyuKkAj4YpA7tKuDmYT2BFaU-1780646961-1.2.1.1-BzX1x38fs4CzY.3Zu2_DZNtrEqr8Byvz1IAWUJpkf07hlch42pEi5n_6jyF1eoLRKGaoxtjqEeA_H7matPEpgKVkYUQRBiuSOxgwsSdLd39JuANY7hC2VQ1swHIi7VKwtR2Gu1RqjCi3shITz6Xv9oPrHVVGCHt83Efh4DLJZufzUHPzbCx7m_RBKxSq_HvCQwrS928s_1rnWfO6g7FCaaZXes_D5WUS_9viysLHRf3F_3n6mFJZRKMVigG4fMG_OULIFNoK7LpfYdU2C0n0epsx14ewIFyq9xxrhudoXsaG8DDjLiX70HwDB_M6zJSjzkDVrFwXt8.VYUn6DBWWMA"
+    },
+    "manh_ParserType": "get",
+    "manh_PreUrl": "https:",
+    "manh_ReferType": "1",
+    "manh_ReferUrl": "https://nhentai.net/",
+    "manh_RequestIsHtml": "1",
+    "manh_ContentParser": {
+      "manh_ParList": "//img[@class='lazyload']",
+      "manh_ParImg": "./@src",
+      "manh_DelSepStr": "/cover.",
+      "manh_ParFifterArr": [
+        "nhentai.net"
+      ],
+      "manh_ParCutRep": {
+        "t1.nhentai": "i1.nhentai",
+        "t2.nhentai": "i2.nhentai",
+        "t3.nhentai": "i3.nhentai",
+        "t4.nhentai": "i4.nhentai",
+        "t5.nhentai": "i5.nhentai",
+        "t6.nhentai": "i6.nhentai",
+        "t7.nhentai": "i7.nhentai",
+        "t8.nhentai": "i8.nhentai",
+        "t9.nhentai": "i9.nhentai",
+        "t.webp": ".webp",
+        ".webp.webp": ".webp",
+        "t.jpg.webp": ".jpg"
+      }
+    }
+  }
+}
